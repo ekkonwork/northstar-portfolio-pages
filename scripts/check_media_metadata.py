@@ -43,7 +43,7 @@ def check(data):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--assets',type=Path,default=Path(__file__).resolve().parents[1]/'media')
+    parser.add_argument('--assets',type=Path,default=Path(__file__).resolve().parents[1]/'assets')
     args=parser.parse_args();count=0;errors=[]
     for path in sorted(args.assets.rglob('*')):
         if path.suffix.lower() not in {'.png','.webp','.jpg','.jpeg','.gif'}:continue

@@ -12,7 +12,7 @@
   const SECTORS = new Set(['virtual-try-on', 'food-design', 'jewelry-watch', 'furniture']);
   const EVENTS = new Set(['page_view', 'series_view', 'image_open', 'reference_compare', 'contact_click', 'email_copy', 'brief_start', 'brief_submit_success', 'engaged_visit']);
   const APP_BASE_PATH = '/northstar-portfolio-pages/';
-  const APP_ROUTES = new Set(['', 'index.html', 'vton.html', 'food.html', 'jewelry.html', 'furniture.html', 'contact.html', 'privacy.html', 'case-food-campaign.html', 'case-fashion-images.html', 'case-furniture-scenes.html', 'case-watch-detail.html', 'case-cafe-editions.html', 'process.html', 'motion.html', 'workflow.html', 'campaigns.html', 'case-orelle.html', 'case-pli.html', 'case-vyra.html', 'case-vela.html', 'case-tart-oclock.html']);
+  const APP_ROUTES = new Set(['', 'index.html', 'vton.html', 'food.html', 'jewelry.html', 'furniture.html', 'contact.html', 'privacy.html', 'case-food-campaign.html', 'case-fashion-images.html', 'case-furniture-scenes.html']);
   const config = window.PORTFOLIO_CONFIG || {};
   const measurementId = /^G-[A-Z0-9]+$/.test(config.ga4MeasurementId || '') ? config.ga4MeasurementId : '';
   const clarityId = /^[a-z0-9]{10}$/.test(config.clarityProjectId || '') ? config.clarityProjectId : '';
@@ -39,8 +39,7 @@
   function excluded(url) {
     const host = location.hostname.toLowerCase();
     const local = location.protocol === 'file:' || host === 'localhost' || host === '127.0.0.1' || host === '::1';
-    const published = !config.siteOrigin || (url.origin === new URL(config.siteOrigin).origin && url.pathname.startsWith(APP_BASE_PATH));
-    return !published || (!isTestMode(url) && (local || url.searchParams.get('qa') === '1'));
+    return !isTestMode(url) && (local || url.searchParams.get('qa') === '1');
   }
 
   function campaign(url) {
@@ -65,21 +64,6 @@
   }
 
   function safeHash(url, route) {
-    if ((route === '' || route === 'index.html') && ['#work','#approach','#exhibition'].includes(url.hash)) return url.hash;
-    if (['vton.html','food.html','jewelry.html','furniture.html'].includes(route) && url.hash === '#films') return url.hash;
-    if (route === 'campaigns.html' && ['#studies','#selection'].includes(url.hash)) return url.hash;
-    if (route === 'case-vela.html' && ['#vela-02','#finishes','#room'].includes(url.hash)) return url.hash;
-    if (route === 'case-pli.html' && ['#layers','#motion-study'].includes(url.hash)) return url.hash;
-    if (route === 'case-vyra.html' && url.hash === '#sets') return url.hash;
-    if (route === 'case-orelle.html' && url.hash === '#formats') return url.hash;
-    if (route === 'case-tart-oclock.html' && ['#formats','#print'].includes(url.hash)) return url.hash;
-    if (route === 'case-furniture-scenes.html' && url.hash === '#arc-01') return url.hash;
-    if (route === 'case-watch-detail.html' && url.hash === '#meridian-03') return url.hash;
-    if (route === 'case-food-campaign.html' && url.hash === '#pair') return url.hash;
-    if (/^case-/.test(route) && url.hash === '#compare') return url.hash;
-    if (route === 'motion.html' && ['#accessories','#fashion','#food','#furniture','#orelle','#pli','#vyra','#vela','#rollout'].includes(url.hash)) return url.hash;
-    if (route === 'workflow.html' && ['#proof-air','#proof-meringue','#proof-orelle','#proof-pli','#proof-pli-clasp','#proof-vyra-cherry','#proof-vyra-peach','#proof-vela','#open-code'].includes(url.hash)) return url.hash;
-    if (route === 'contact.html' && url.hash === '#projectForm') return url.hash;
     const match = url.hash.match(/^#series-(\d{1,2})$/);
     if (!match) return '';
     const section = { 'vton.html': 'virtual-try-on', 'food.html': 'food-design', 'jewelry.html': 'jewelry-watch', 'furniture.html': 'furniture' }[route];
@@ -103,7 +87,7 @@
     const params = {};
     const source = raw && typeof raw === 'object' ? raw : {};
     const sector = typeof source.sector === 'string' && SECTORS.has(source.sector) ? source.sector : '';
-    const itemIds = new Set((window.PORTFOLIO && window.PORTFOLIO.items || []).concat(window.PORTFOLIO && window.PORTFOLIO.films || []).map(item => item && item.id).filter(id => typeof id === 'string'));
+    const itemIds = new Set((window.PORTFOLIO && window.PORTFOLIO.items || []).map(item => item && item.id).filter(id => typeof id === 'string'));
     const itemId = typeof source.item_id === 'string' && itemIds.has(source.item_id) ? source.item_id : '';
     let series = '';
     if (typeof source.series_id === 'string') {
@@ -240,7 +224,7 @@
     const current = new URL(location.href);
     const safe = campaign(current);
     if (isTestMode(current)) safe.analytics_test = '1';
-    const items = new Set((window.PORTFOLIO && window.PORTFOLIO.items || []).concat(window.PORTFOLIO && window.PORTFOLIO.films || []).map(item => item && item.id).filter(id => typeof id === 'string'));
+    const items = new Set((window.PORTFOLIO && window.PORTFOLIO.items || []).map(item => item && item.id).filter(id => typeof id === 'string'));
     for (const key of ['item', 'item_id', 'project']) {
       const candidate = current.searchParams.get(key);
       if (candidate && items.has(candidate)) { safe.item = candidate; break; }
@@ -309,7 +293,7 @@
     banner.setAttribute('aria-labelledby', 'privacyConsentTitle');
     banner.hidden = choice !== null;
     banner.innerHTML = `<div class="privacy-consent-copy"><strong id="privacyConsentTitle"></strong><p></p><a href="privacy.html" data-privacy-link></a></div><div class="privacy-consent-actions"><button type="button" data-consent-accept></button><button type="button" data-consent-decline></button></div>`;
-    (document.querySelector('[data-consent-slot]') || document.body).append(banner);
+    document.body.append(banner);
     const update = () => {
       const copy = copyConsentText();
       banner.querySelector('strong').textContent = copy.title;
