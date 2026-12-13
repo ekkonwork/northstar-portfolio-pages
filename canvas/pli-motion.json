@@ -1,0 +1,790 @@
+{
+  "last_node_id": 15,
+  "last_link_id": 13,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "LoadImage",
+      "pos": [
+        64,
+        72
+      ],
+      "size": [
+        365,
+        320
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            2,
+            6
+          ],
+          "slot_index": 0
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null,
+          "slot_index": 1
+        }
+      ],
+      "title": "Sequence · base",
+      "properties": {
+        "Node name for S&R": "LoadImage",
+        "cnr_id": "comfy-core",
+        "ver": "0.48.0"
+      },
+      "widgets_values": [
+        "northstar-pli-sequence-base.png",
+        "image"
+      ],
+      "color": "#1b4848",
+      "bgcolor": "#182e33"
+    },
+    {
+      "id": 2,
+      "type": "LoadImage",
+      "pos": [
+        64,
+        508
+      ],
+      "size": [
+        365,
+        320
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            3
+          ],
+          "slot_index": 0
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null,
+          "slot_index": 1
+        }
+      ],
+      "title": "Sequence · amber",
+      "properties": {
+        "Node name for S&R": "LoadImage",
+        "cnr_id": "comfy-core",
+        "ver": "0.48.0"
+      },
+      "widgets_values": [
+        "northstar-pli-sequence-amber.png",
+        "image"
+      ],
+      "color": "#1b4848",
+      "bgcolor": "#182e33"
+    },
+    {
+      "id": 3,
+      "type": "LoadImage",
+      "pos": [
+        64,
+        944
+      ],
+      "size": [
+        365,
+        320
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            1,
+            8
+          ],
+          "slot_index": 0
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null,
+          "slot_index": 1
+        }
+      ],
+      "title": "Sequence · matte",
+      "properties": {
+        "Node name for S&R": "LoadImage",
+        "cnr_id": "comfy-core",
+        "ver": "0.48.0"
+      },
+      "widgets_values": [
+        "northstar-pli-sequence-matte.png",
+        "image"
+      ],
+      "color": "#1b4848",
+      "bgcolor": "#182e33"
+    },
+    {
+      "id": 4,
+      "type": "ImageToMask",
+      "pos": [
+        530,
+        1041
+      ],
+      "size": [
+        314,
+        108
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": [
+            4
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Extract satin coverage",
+      "properties": {
+        "Node name for S&R": "ImageToMask",
+        "cnr_id": "comfy-core",
+        "ver": "0.48.0"
+      },
+      "widgets_values": [
+        "red"
+      ],
+      "color": "#513041",
+      "bgcolor": "#2d1f2c"
+    },
+    {
+      "id": 5,
+      "type": "ImageCompositeMasked",
+      "pos": [
+        960,
+        478
+      ],
+      "size": [
+        324,
+        182
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "destination",
+          "type": "IMAGE",
+          "link": 2
+        },
+        {
+          "name": "source",
+          "type": "IMAGE",
+          "link": 3
+        },
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            5,
+            10
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Change the satin only",
+      "properties": {
+        "Node name for S&R": "ImageCompositeMasked",
+        "cnr_id": "comfy-core",
+        "ver": "0.48.0"
+      },
+      "widgets_values": [
+        0,
+        0,
+        false
+      ],
+      "color": "#513041",
+      "bgcolor": "#2d1f2c"
+    },
+    {
+      "id": 6,
+      "type": "SaveImage",
+      "pos": [
+        1410,
+        411
+      ],
+      "size": [
+        370,
+        330
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null,
+          "slot_index": 0
+        }
+      ],
+      "title": "Export · master",
+      "properties": {
+        "Node name for S&R": "SaveImage",
+        "cnr_id": "comfy-core",
+        "ver": "0.48.0"
+      },
+      "widgets_values": [
+        "northstar-pli-sequence-master"
+      ],
+      "color": "#583d25",
+      "bgcolor": "#332719"
+    },
+    {
+      "id": 7,
+      "type": "LoadImage",
+      "pos": [
+        64,
+        1380
+      ],
+      "size": [
+        365,
+        320
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            12
+          ],
+          "slot_index": 0
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null,
+          "slot_index": 1
+        }
+      ],
+      "title": "Sequence · depth",
+      "properties": {
+        "Node name for S&R": "LoadImage",
+        "cnr_id": "comfy-core",
+        "ver": "0.48.0"
+      },
+      "widgets_values": [
+        "northstar-pli-sequence-depth.png",
+        "image"
+      ],
+      "color": "#1b4848",
+      "bgcolor": "#182e33"
+    },
+    {
+      "id": 8,
+      "type": "ImageGrid",
+      "pos": [
+        1410,
+        90
+      ],
+      "size": [
+        320,
+        174
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 6
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": [
+            7
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "6 × 4 · base",
+      "properties": {
+        "Node name for S&R": "ImageGrid",
+        "cnr_id": "comfy-core",
+        "ver": "0.48.0"
+      },
+      "widgets_values": [
+        6,
+        270,
+        480,
+        0
+      ],
+      "color": "#1b4848",
+      "bgcolor": "#182e33"
+    },
+    {
+      "id": 9,
+      "type": "SaveImage",
+      "pos": [
+        1908,
+        72
+      ],
+      "size": [
+        374,
+        284
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null,
+          "slot_index": 0
+        }
+      ],
+      "title": "Export · base",
+      "properties": {
+        "Node name for S&R": "SaveImage",
+        "cnr_id": "comfy-core",
+        "ver": "0.48.0"
+      },
+      "widgets_values": [
+        "northstar-pli-sequence-base"
+      ],
+      "color": "#583d25",
+      "bgcolor": "#332719"
+    },
+    {
+      "id": 10,
+      "type": "ImageGrid",
+      "pos": [
+        1410,
+        901
+      ],
+      "size": [
+        320,
+        174
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 8
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": [
+            9
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "6 × 4 · matte",
+      "properties": {
+        "Node name for S&R": "ImageGrid",
+        "cnr_id": "comfy-core",
+        "ver": "0.48.0"
+      },
+      "widgets_values": [
+        6,
+        270,
+        480,
+        0
+      ],
+      "color": "#1b4848",
+      "bgcolor": "#182e33"
+    },
+    {
+      "id": 11,
+      "type": "SaveImage",
+      "pos": [
+        1908,
+        796
+      ],
+      "size": [
+        374,
+        284
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 9
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null,
+          "slot_index": 0
+        }
+      ],
+      "title": "Export · matte",
+      "properties": {
+        "Node name for S&R": "SaveImage",
+        "cnr_id": "comfy-core",
+        "ver": "0.48.0"
+      },
+      "widgets_values": [
+        "northstar-pli-sequence-matte"
+      ],
+      "color": "#583d25",
+      "bgcolor": "#332719"
+    },
+    {
+      "id": 12,
+      "type": "ImageGrid",
+      "pos": [
+        1410,
+        1244
+      ],
+      "size": [
+        320,
+        174
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 10
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": [
+            11
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "6 × 4 · result",
+      "properties": {
+        "Node name for S&R": "ImageGrid",
+        "cnr_id": "comfy-core",
+        "ver": "0.48.0"
+      },
+      "widgets_values": [
+        6,
+        270,
+        480,
+        0
+      ],
+      "color": "#1b4848",
+      "bgcolor": "#182e33"
+    },
+    {
+      "id": 13,
+      "type": "SaveImage",
+      "pos": [
+        1908,
+        1150
+      ],
+      "size": [
+        374,
+        284
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 11
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null,
+          "slot_index": 0
+        }
+      ],
+      "title": "Export · result",
+      "properties": {
+        "Node name for S&R": "SaveImage",
+        "cnr_id": "comfy-core",
+        "ver": "0.48.0"
+      },
+      "widgets_values": [
+        "northstar-pli-sequence-result"
+      ],
+      "color": "#583d25",
+      "bgcolor": "#332719"
+    },
+    {
+      "id": 14,
+      "type": "ImageGrid",
+      "pos": [
+        1410,
+        1600
+      ],
+      "size": [
+        320,
+        174
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 12
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": [
+            13
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "6 × 4 · depth",
+      "properties": {
+        "Node name for S&R": "ImageGrid",
+        "cnr_id": "comfy-core",
+        "ver": "0.48.0"
+      },
+      "widgets_values": [
+        6,
+        270,
+        480,
+        0
+      ],
+      "color": "#1b4848",
+      "bgcolor": "#182e33"
+    },
+    {
+      "id": 15,
+      "type": "SaveImage",
+      "pos": [
+        1908,
+        1502
+      ],
+      "size": [
+        374,
+        284
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 13
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null,
+          "slot_index": 0
+        }
+      ],
+      "title": "Export · depth",
+      "properties": {
+        "Node name for S&R": "SaveImage",
+        "cnr_id": "comfy-core",
+        "ver": "0.48.0"
+      },
+      "widgets_values": [
+        "northstar-pli-sequence-depth"
+      ],
+      "color": "#583d25",
+      "bgcolor": "#332719"
+    }
+  ],
+  "links": [
+    [
+      1,
+      3,
+      0,
+      4,
+      0,
+      "IMAGE"
+    ],
+    [
+      2,
+      1,
+      0,
+      5,
+      0,
+      "IMAGE"
+    ],
+    [
+      3,
+      2,
+      0,
+      5,
+      1,
+      "IMAGE"
+    ],
+    [
+      4,
+      4,
+      0,
+      5,
+      2,
+      "MASK"
+    ],
+    [
+      5,
+      5,
+      0,
+      6,
+      0,
+      "IMAGE"
+    ],
+    [
+      6,
+      1,
+      0,
+      8,
+      0,
+      "IMAGE"
+    ],
+    [
+      7,
+      8,
+      0,
+      9,
+      0,
+      "IMAGE"
+    ],
+    [
+      8,
+      3,
+      0,
+      10,
+      0,
+      "IMAGE"
+    ],
+    [
+      9,
+      10,
+      0,
+      11,
+      0,
+      "IMAGE"
+    ],
+    [
+      10,
+      5,
+      0,
+      12,
+      0,
+      "IMAGE"
+    ],
+    [
+      11,
+      12,
+      0,
+      13,
+      0,
+      "IMAGE"
+    ],
+    [
+      12,
+      7,
+      0,
+      14,
+      0,
+      "IMAGE"
+    ],
+    [
+      13,
+      14,
+      0,
+      15,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.392,
+      "offset": [
+        75,
+        88
+      ]
+    }
+  },
+  "version": 0.4
+}

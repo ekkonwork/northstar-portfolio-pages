@@ -90,7 +90,8 @@
 
   function portfolioItems() {
     const items = window.PORTFOLIO && window.PORTFOLIO.items;
-    return Array.isArray(items) ? items : [];
+    const films = window.PORTFOLIO && window.PORTFOLIO.films;
+    return (Array.isArray(items) ? items : []).concat(Array.isArray(films) ? films : []);
   }
 
   function validatedItem(raw) {

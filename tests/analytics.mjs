@@ -8,15 +8,19 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const source = fs.readFileSync(path.join(root, 'js/analytics.js'), 'utf8');
 const contactHtml = fs.readFileSync(path.join(root, 'contact.html'), 'utf8');
 const contactScripts = [...contactHtml.matchAll(/<script\b[^>]*src="js\/([^"?]+)[^>]*>/g)].map(match => match[1]);
-assert(contactScripts.indexOf('curated.js') >= 0 && contactScripts.indexOf('portfolio-additions.js') > contactScripts.indexOf('curated.js'), 'The contact route loads the complete portfolio item map.');
-assert(contactScripts.indexOf('contact.js') > contactScripts.indexOf('portfolio-additions.js'), 'Form item context is validated after the portfolio map loads.');
+assert(contactScripts.indexOf('curated.js') >= 0, 'The contact route loads the complete generated portfolio map.');
+assert(contactScripts.indexOf('contact.js') > contactScripts.indexOf('curated.js'), 'Form item context is validated after the portfolio map loads.');
 assert(contactHtml.includes('action="https://formspree.io/f/xqpeylrq"'), 'The no-JavaScript form fallback targets the configured Formspree endpoint.');
-for (const [file, itemId] of [['case-food-campaign.html', 'northstar_food_01_2'], ['case-fashion-images.html', '01_outerwear_umbrella_rain_night'], ['case-furniture-scenes.html', '11_furniture_walnut_chair_hotel_lounge']]) {
+const curation={window:{}};
+vm.runInNewContext(fs.readFileSync(path.join(root,'js/curated.js'),'utf8'),curation);
+const validItems = new Set(curation.window.PORTFOLIO.items.map(i=>i.id));
+for (const [file,itemId] of [['case-food-campaign.html','food-table'],['case-fashion-images.html','fashion-fit'],['case-furniture-scenes.html','furniture-apartment'],['case-watch-detail.html','accessories-hero'],['case-cafe-editions.html','food-collection']]) {
   const html = fs.readFileSync(path.join(root, file), 'utf8');
   const scripts = [...html.matchAll(/<script\b[^>]*src="js\/([^"?]+)[^>]*>/g)].map(match => match[1]);
-  assert(scripts.indexOf('portfolio-additions.js') > scripts.indexOf('curated.js'), `${file} loads all curated item data before contact tracking.`);
-  assert(scripts.indexOf('contact.js') > scripts.indexOf('portfolio-additions.js'), `${file} validates contact context after loading portfolio data.`);
-  assert(html.includes(`data-item-id="${itemId}"`) && html.includes(`data-contact-link`), `${file} CTA carries a validated work ID into the contact event.`);
+  assert(scripts.indexOf('curated.js')>=0 && scripts.indexOf('contact.js')>scripts.indexOf('curated.js'), file+' validates contact context after loading portfolio data.');
+  assert(validItems.has(itemId),file+' has a valid item');
+  const ctas=[...html.matchAll(/<a [^>]+data-contact-link[^>]+>/g)].map(m=>m[0]);
+  assert(ctas.some(link=>link.includes('href="contact.html?item='+itemId+'"')&&link.includes('data-item-id="'+itemId+'"')),file+' CTA carries a validated work ID into the contact event.');
 }
 
 class Target {

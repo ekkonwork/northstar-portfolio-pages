@@ -1,95 +1,64 @@
-/* Small bilingual layer and practical contact paths around the image work. */
+/* Local bilingual content. Neither free-form query values nor form text become HTML. */
 (() => {
   'use strict';
-
-  const root = document.documentElement;
-  const body = document.body;
-  const isEditorialPage = Boolean(document.getElementById('gallery') && document.getElementById('langSwitch'));
-  let lang = root.lang.toLowerCase().startsWith('ru') ? 'ru' : 'en';
-  try { if (localStorage.getItem('northstar-lang') === 'ru') lang = 'ru'; } catch (_) {}
-
-  function setLanguage(next) {
-    lang = next === 'ru' ? 'ru' : 'en';
-    root.lang = lang;
-    document.querySelectorAll('[data-en][data-ru]').forEach(node => {
-      const content = node.dataset[lang];
-      if (content !== undefined) node.innerHTML = content;
-    });
-    document.querySelectorAll('[data-alt-en][data-alt-ru]').forEach(node => { node.alt = node.dataset[lang === 'ru' ? 'altRu' : 'altEn']; });
-    document.querySelectorAll('[data-placeholder-en][data-placeholder-ru]').forEach(node => { node.placeholder = node.dataset[lang === 'ru' ? 'placeholderRu' : 'placeholderEn']; });
-    document.querySelectorAll('[data-submit-label-en][data-submit-label-ru]').forEach(node => { node.textContent = node.dataset[lang === 'ru' ? 'submitLabelRu' : 'submitLabelEn']; });
-    const button = document.getElementById('langSwitch');
-    if (button && !isEditorialPage) {
-      button.textContent = lang === 'ru' ? 'EN' : 'RU';
-      button.setAttribute('aria-label', lang === 'ru' ? 'Switch to English' : 'Переключить на русский');
+  const root=document.documentElement;
+  const toggle=document.getElementById('langSwitch');
+  const params=new URLSearchParams(location.search);
+  let lang=root.lang==='ru'?'ru':'en';
+  try {
+    const saved=localStorage.getItem('northstar-lang');
+    if(saved==='ru'||saved==='en')lang=saved;
+    else if((navigator.language||'').toLowerCase().startsWith('ru'))lang='ru';
+  }catch(_){}
+  if(['ru','en'].includes(params.get('lang')))lang=params.get('lang');
+  const pick=(node,prefix)=>node.dataset[prefix+(lang==='ru'?'Ru':'En')];
+  const chosen=document.querySelector('[data-chosen]');
+  const wanted=params.get('item_id')||params.get('item')||params.get('project');
+  const valid=window.PORTFOLIO?.items.concat(window.PORTFOLIO.films||[]).find(i=>i.id===wanted);
+  function paint(){
+    root.lang=lang;
+    for(const node of document.querySelectorAll('[data-en][data-ru]'))node.textContent=node.dataset[lang];
+    for(const [attr,prefix] of [['alt','alt'],['placeholder','placeholder'],['aria-label','label'],['href','href'],['poster','poster'],['src','src']]){
+      for(const node of document.querySelectorAll('[data-'+prefix+'-en][data-'+prefix+'-ru]')){
+        const value=pick(node,prefix);
+        if(node.getAttribute(attr)!==value)node.setAttribute(attr,value);
+      }
     }
-    try { localStorage.setItem('northstar-lang', lang); } catch (_) {}
-    document.dispatchEvent(new CustomEvent('portfolio:language', { detail: { language: lang } }));
-  }
-
-  function contactLink(label) {
-    const link = document.createElement('a');
-    link.className = 'conversion-cta';
-    link.href = 'contact.html';
-    link.dataset.ctaPosition = label;
-    link.dataset.contactLink = '';
-    link.dataset.en = 'Discuss a project ↗';
-    link.dataset.ru = 'Обсудить проект ↗';
-    link.textContent = lang === 'ru' ? link.dataset.ru : link.dataset.en;
-    return link;
-  }
-
-  function addCategoryContact() {
-    if (body.dataset.page === 'home' || !document.querySelector('.category-main') || document.querySelector('.category-contact')) return;
-    const block = document.createElement('section');
-    block.className = 'category-contact';
-    const title = document.createElement('h2');
-    title.dataset.en = 'Need a larger image series?';
-    title.dataset.ru = 'Нужна большая серия изображений?';
-    title.textContent = lang === 'ru' ? title.dataset.ru : title.dataset.en;
-    const copy = document.createElement('p');
-    copy.dataset.en = 'I’m available for ongoing image production and larger batches. Share the product, visual direction and approximate scope to start a conversation.';
-    copy.dataset.ru = 'Открыт к долгосрочному сотрудничеству и большим сериям. Расскажите о продукте, визуальном направлении и примерном объёме, чтобы обсудить проект.';
-    copy.textContent = lang === 'ru' ? copy.dataset.ru : copy.dataset.en;
-    block.append(title, copy, contactLink('category'));
-    const footer = document.querySelector('.category-footer');
-    (footer || document.querySelector('.category-main')).before(block);
-  }
-
-  function addPrivacyFooter() {
-    const footer = document.querySelector('.site-footer,.category-footer,.conversion-footer');
-    if (!footer || footer.querySelector('[data-privacy-settings]')) return;
-    const link = document.createElement('a');
-    link.href = 'privacy.html';
-    link.dataset.en = 'Privacy';
-    link.dataset.ru = 'Конфиденциальность';
-    link.textContent = lang === 'ru' ? link.dataset.ru : link.dataset.en;
-    const button = document.createElement('button');
-    button.type = 'button';
-    button.dataset.privacySettings = '';
-    button.className = 'privacy-settings-link';
-    button.dataset.en = 'Privacy settings';
-    button.dataset.ru = 'Настройки приватности';
-    button.textContent = lang === 'ru' ? button.dataset.ru : button.dataset.en;
-    footer.append(link, button);
-  }
-
-  function init() {
-    if (!isEditorialPage) setLanguage(lang);
-    const button = document.getElementById('langSwitch');
-    if (button && !isEditorialPage) button.addEventListener('click', () => setLanguage(lang === 'en' ? 'ru' : 'en'));
-    addCategoryContact();
-    addPrivacyFooter();
-    document.querySelectorAll('a[href="contact.html"],a[href^="contact.html?"]').forEach(link => { link.dataset.contactLink = ''; });
-    if (body.dataset.page === 'contact') {
-      const params = new URLSearchParams(location.search);
-      const item = params.get('item');
-      const form = document.getElementById('projectForm');
-      if (form && item) form.dataset.itemQuery = item;
+    for(const n of document.querySelectorAll('[data-submit-label-en]')) {
+      if(!n.disabled)n.textContent=pick(n,'submitLabel');
     }
+    // file: localStorage can be scoped to each document rather than to the whole folder.
+    if(location.protocol==='file:'){
+      for(const a of document.querySelectorAll('a[href]')){
+        const href=a.getAttribute('href');
+        if(!/^[a-z0-9-]+\.html(?:[?#]|$)/i.test(href))continue;
+        const url=new URL(href,location.href);
+        url.searchParams.set('lang',lang);
+        a.setAttribute('href',url.pathname.split('/').pop()+url.search+url.hash);
+      }
+    }
+    if(toggle){
+      toggle.textContent=lang==='ru'?'EN':'RU';
+      toggle.setAttribute('aria-label',lang==='ru'?'Switch to English':'Переключить на русский');
+    }
+    if(chosen&&valid){
+      const section=window.PORTFOLIO.sections.find(s=>s.id===valid.section);
+      chosen.querySelector('img').src=valid.poster?(lang==='ru'&&valid.altPoster?valid.altPoster:valid.poster):(lang==='ru'&&valid.altSrc?valid.altSrc:valid.src);
+      chosen.querySelector('strong').textContent=section[lang]+' / '+valid[lang];
+      chosen.hidden=false;
+      const hidden=document.querySelector('input[name="selectedProject"]');
+      if(hidden)hidden.value=valid[lang];
+    }
+    try{localStorage.setItem('northstar-lang',lang);}catch(_){}
+    document.dispatchEvent(new CustomEvent('portfolio:language',{detail:{language:lang}}));
   }
-
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, { once: true });
-  else init();
-  document.addEventListener('portfolio:language', event => { lang = event.detail && event.detail.language === 'ru' ? 'ru' : 'en'; });
+  toggle?.addEventListener('click',()=>{lang=lang==='en'?'ru':'en';paint();});
+  const menu=document.querySelector('.nav-menu');
+  if(menu){
+    const summary=menu.querySelector('summary');
+    document.addEventListener('click',e=>{if(menu.open&&(!menu.contains(e.target)||e.target.closest('a')))menu.open=false;});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.open){menu.open=false;summary.focus();}});
+    document.addEventListener('focusin',e=>{if(menu.open&&!menu.contains(e.target))menu.open=false;});
+  }
+  paint();
 })();

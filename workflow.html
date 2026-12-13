@@ -1,0 +1,2990 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="origin">
+  <meta name="theme-color" content="#f6f6f4">
+  <meta name="description" content="Download the API graph and rerun a model-free proof of product revisions, with Blender plates, native ComfyUI nodes and pixel checks.">
+  <title data-en="ComfyUI · Local revision workflow | Mikhail" data-ru="ComfyUI · Проверка правок | Михаил">ComfyUI · Local revision workflow | Mikhail</title>
+  <link rel="canonical" href="https://ekkonwork.github.io/northstar-portfolio-pages/workflow.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mikhail · Product imagery &amp; ComfyUI">
+  <meta property="og:title" content="ComfyUI · Local revision workflow | Mikhail">
+  <meta property="og:description" content="Download the API graph and rerun a model-free proof of product revisions, with Blender plates, native ComfyUI nodes and pixel checks.">
+  <meta property="og:url" content="https://ekkonwork.github.io/northstar-portfolio-pages/workflow.html">
+  <meta property="og:image" content="https://ekkonwork.github.io/northstar-portfolio-pages/media/fashion/after.webp">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:width" content="784">
+  <meta property="og:image:height" content="980">
+  <meta property="og:image:alt" content="The revised pull and cord at the same camera angle.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://ekkonwork.github.io/northstar-portfolio-pages/media/fashion/after.webp">
+  <meta name="twitter:image:alt" content="The revised pull and cord at the same camera angle.">
+  <link rel="icon" href="favicon.svg?v=ns-studio-20261212-03" type="image/svg+xml">
+  <link rel="preload" href="fonts/Manrope-Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="fonts/Cormorant-Italic.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/editorial.css?v=ns-studio-20261212-03">
+  
+  
+  
+  
+  <link rel="stylesheet" href="css/lab.css?v=ns-studio-20261212-03">
+  <link rel="stylesheet" href="css/wiring.css?v=ns-studio-20261212-03">
+  
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/site-config.js?v=ns-studio-20261212-03" defer></script>
+  <script src="js/curated.js?v=ns-studio-20261212-03" defer></script>
+  <script src="js/conversion.js?v=ns-studio-20261212-03" defer></script>
+  <script src="js/analytics.js?v=ns-studio-20261212-03" defer></script>
+  <script src="js/contact.js?v=ns-studio-20261212-03" defer></script>
+  <script src="js/probe.js?v=ns-studio-20261212-03" defer></script>
+  <script src="js/lab.js?v=ns-studio-20261212-03" defer></script>
+  <script src="js/wiring.js?v=ns-studio-20261212-03" defer></script>
+</head>
+<body id="top" data-page="workflow" >
+  <a class="skip" href="#main"><span data-en="Skip to content" data-ru="К содержанию">Skip to content</span></a>
+  <header class="mast ">
+    <div class="wrap mast-inner">
+      <a class="brand" href="index.html" aria-label="Mikhail">mikhail<svg class="mark" aria-hidden="true" viewBox="0 0 40 40"><g fill="currentColor"><path transform="rotate(0 20 20)" d="M18 1h4l-1 18 1 20h-4l1-20Z"/><path transform="rotate(30 20 20)" d="M18 1h4l-1 18 1 20h-4l1-20Z"/><path transform="rotate(60 20 20)" d="M18 1h4l-1 18 1 20h-4l1-20Z"/><path transform="rotate(90 20 20)" d="M18 1h4l-1 18 1 20h-4l1-20Z"/><path transform="rotate(120 20 20)" d="M18 1h4l-1 18 1 20h-4l1-20Z"/><path transform="rotate(150 20 20)" d="M18 1h4l-1 18 1 20h-4l1-20Z"/></g></svg></a>
+      <nav class="major-nav" aria-label="Main navigation" data-label-en="Main navigation" data-label-ru="Основная навигация">
+        <a class="nav-link" href="campaigns.html" ><span data-en="Projects" data-ru="Проекты">Projects</span></a>
+        <a class="nav-link" href="motion.html" ><span data-en="Animation" data-ru="Анимация">Animation</span></a>
+        <a class="nav-link" href="workflow.html" ><span data-en="ComfyUI" data-ru="ComfyUI">ComfyUI</span></a>
+        <a class="nav-link" href="process.html" ><span data-en="Process" data-ru="Процесс">Process</span></a>
+      </nav>
+      <div class="utilities">
+        <button id="langSwitch" type="button" class="js-only" aria-label="Переключить на русский">RU</button>
+        <a class="button nav-cta" href="contact.html" data-contact-link data-cta-position="header"><span data-en="Get in touch" data-ru="Связаться">Get in touch</span></a>
+        <details class="nav-menu"><summary aria-label="Open menu" data-label-en="Open menu" data-label-ru="Открыть меню"><i></i><i></i></summary>
+          <nav aria-label="All pages" data-label-en="All pages" data-label-ru="Все разделы">
+            <a class="text-link" href="campaigns.html" ><span data-en="All projects" data-ru="Все проекты">All projects</span></a>
+            <a class="sector-link" href="jewelry.html" ><span data-en="Accessories &amp; beauty" data-ru="Аксессуары и красота">Accessories &amp; beauty</span></a><a class="sector-link" href="vton.html" ><span data-en="Fashion &amp; try-on" data-ru="Одежда и примерка">Fashion &amp; try-on</span></a><a class="sector-link" href="food.html" ><span data-en="Food &amp; drink" data-ru="Еда и напитки">Food &amp; drink</span></a><a class="sector-link" href="furniture.html" ><span data-en="Furniture &amp; lighting" data-ru="Мебель и свет">Furniture &amp; lighting</span></a>
+            <a class="text-link" href="motion.html" ><span data-en="All films" data-ru="Все ролики">All films</span></a>
+            <a class="text-link" href="case-cafe-editions.html" ><span data-en="Menus &amp; print" data-ru="Меню и полиграфия">Menus &amp; print</span></a>
+            <a class="text-link" href="workflow.html" ><span data-en="ComfyUI · API" data-ru="ComfyUI · API">ComfyUI · API</span></a>
+            <a class="text-link" href="process.html" ><span data-en="How I work" data-ru="Как я работаю">How I work</span></a>
+            <a class="text-link" href="contact.html" data-contact-link data-cta-position="header"><span data-en="Discuss a project" data-ru="Обсудить проект">Discuss a project</span></a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="lab-intro wrap">
+    <div><p class="eyebrow"><span data-en="ComfyUI · API demonstration" data-ru="ComfyUI · Демонстрация API">ComfyUI · API demonstration</span></p>
+      <h1 class="display"><span><span data-en="One mask." data-ru="Одна маска.">One mask.</span></span> <em><span data-en="Three exports." data-ru="Три файла.">Three exports.</span></em></h1>
+      <p class="lede"><span data-en="A product revision is easier to approve when you can see exactly what changed. Here you can check the pixels and replay the graph." data-ru="Правку проще согласовать, когда видно, какие пиксели изменились. Здесь можно проверить результат и повторить запуск графа.">A product revision is easier to approve when you can see exactly what changed. Here you can check the pixels and replay the graph.</span></p>
+      <div class="actions">
+        <a class="button" href="evidence/air/replay-air.zip" data-no-campaign download><span data-en="Download replay kit" data-ru="Скачать пример">Download replay kit</span> · 1.1 MB</a>
+        <a download class="text-link" href="canvas/air.json" data-no-campaign><span data-en="Editable canvas" data-ru="Редактируемый граф">Editable canvas</span></a>
+        <a class="text-link" href="#proof-air" ><span data-en="Check 9 examples" data-ru="Проверить примеры · 9">Check 9 examples</span></a>
+        <a class="text-link" href="case-pli.html#motion-study" ><span data-en="Motion · 24 samples" data-ru="Движение · 24 кадра">Motion · 24 samples</span></a>
+      </div>
+    </div>
+    <figure>
+      <a href="evidence/air/review.png" class="print-link"><img src="evidence/air/review.png" width="1216" height="500" alt="Gilet, zip mask and measured composite." data-alt-en="Gilet, zip mask and measured composite." data-alt-ru="Жилет, маска молнии и проверенный результат." fetchpriority="high"></a>
+      <figcaption class="review-key"><span>01 <span data-en="Base" data-ru="Основа">Base</span></span><span>02 <span data-en="Matte" data-ru="Маска">Matte</span></span><span>03 <span data-en="Output" data-ru="Результат">Output</span></span></figcaption>
+      <p><span data-en="Blender supplies the input renders. ComfyUI composites, resizes and assembles the review strip. This test uses no generative model." data-ru="Рендеры для теста подготовлены в Blender. ComfyUI совмещает слои, меняет размер и собирает лист проверки. В этом тесте нет генеративной модели.">Blender supplies the input renders. ComfyUI composites, resizes and assembles the review strip. This test uses no generative model.</span></p>
+    </figure>
+  </section>
+  <section class="lab-flow"><div class="wrap">
+    <div class="lab-heading"><p class="eyebrow"><span data-en="ComfyUI 0.48.0 · CPU" data-ru="ComfyUI 0.48.0 · CPU">ComfyUI 0.48.0 · CPU</span></p>
+      <h2><span data-en="The working graph" data-ru="Как устроен граф">The working graph</span></h2>
+      <p><span data-en="Fourteen built-in nodes. No model weights, custom nodes or paid APIs." data-ru="Четырнадцать штатных узлов. Без весов моделей, сторонних узлов и платных API.">Fourteen built-in nodes. No model weights, custom nodes or paid APIs.</span></p>
+    </div>
+    <section class="trace" id="wiring" data-trace hidden>
+    <div class="trace-bar">
+      <div>
+        <p class="eyebrow"><span data-en="Trace an output" data-ru="Путь к файлу">Trace an output</span></p>
+        <strong data-trace-title>Air / 04</strong>
+      </div>
+      <div class="trace-destinations" role="group" aria-label="Follow the path to" data-label-en="Follow the path to" data-label-ru="Проследить путь к">
+        <button type="button" data-branch="5" aria-pressed="false"><span data-en="Master" data-ru="Итог">Master</span></button><button type="button" data-branch="7" aria-pressed="false"><span data-en="Preview" data-ru="Превью">Preview</span></button><button type="button" data-branch="14" aria-pressed="false"><span data-en="Review" data-ru="Триптих">Review</span></button>
+      </div>
+    </div>
+    <div class="wire-grid" role="group" aria-label="Select a graph node. Use the arrow keys to step between nodes." data-label-en="Select a graph node. Use the arrow keys to step between nodes." data-label-ru="Выберите узел графа. Для перемещения между узлами используйте стрелки.">
+      <svg viewBox="0 0 1052 386" preserveAspectRatio="none" focusable="false" aria-hidden="true"><g data-from="1" data-to="4"><path d="M139,42 C159.24,42 164.76,233.60000000000002 185,233.60000000000002"/><circle cx="185" cy="233.60000000000002" r="3.2"/></g><g data-from="2" data-to="4"><path d="M139,243.60000000000002 C159.24,243.60000000000002 164.76,243.60000000000002 185,243.60000000000002"/><circle cx="185" cy="243.60000000000002" r="3.2"/></g><g data-from="3" data-to="4"><path d="M139,142.8 C159.24,142.8 164.76,253.60000000000002 185,253.60000000000002"/><circle cx="185" cy="253.60000000000002" r="3.2"/></g><g data-from="4" data-to="5"><path d="M321,243.60000000000002 C341.24,243.60000000000002 346.76,344.4 367,344.4"/><circle cx="367" cy="344.4" r="3.2"/></g><g data-from="4" data-to="6"><path d="M321,243.60000000000002 C341.24,243.60000000000002 346.76,243.60000000000002 367,243.60000000000002"/><circle cx="367" cy="243.60000000000002" r="3.2"/></g><g data-from="6" data-to="7"><path d="M503,243.60000000000002 C523.24,243.60000000000002 528.76,243.60000000000002 549,243.60000000000002"/><circle cx="549" cy="243.60000000000002" r="3.2"/></g><g data-from="3" data-to="8"><path d="M139,142.8 C159.24,142.8 164.76,142.8 185,142.8"/><circle cx="185" cy="142.8" r="3.2"/></g><g data-from="1" data-to="9"><path d="M139,42 C239.32,42 266.68,42 367,42"/><circle cx="367" cy="42" r="3.2"/></g><g data-from="8" data-to="10"><path d="M321,142.8 C341.24,142.8 346.76,142.8 367,142.8"/><circle cx="367" cy="142.8" r="3.2"/></g><g data-from="4" data-to="11"><path d="M321,243.60000000000002 C421.32,243.60000000000002 448.68,344.4 549,344.4"/><circle cx="549" cy="344.4" r="3.2"/></g><g data-from="9" data-to="12"><path d="M503,42 C523.24,42 528.76,87.4 549,87.4"/><circle cx="549" cy="87.4" r="3.2"/></g><g data-from="10" data-to="12"><path d="M503,142.8 C523.24,142.8 528.76,97.4 549,97.4"/><circle cx="549" cy="97.4" r="3.2"/></g><g data-from="12" data-to="13"><path d="M685,92.4 C705.24,92.4 710.76,190.60000000000002 731,190.60000000000002"/><circle cx="731" cy="190.60000000000002" r="3.2"/></g><g data-from="11" data-to="13"><path d="M685,344.4 C705.24,344.4 710.76,200.60000000000002 731,200.60000000000002"/><circle cx="731" cy="200.60000000000002" r="3.2"/></g><g data-from="13" data-to="14"><path d="M867,195.60000000000002 C887.24,195.60000000000002 892.76,195.60000000000002 913,195.60000000000002"/><circle cx="913" cy="195.60000000000002" r="3.2"/></g></svg>
+      <button type="button" class="wire-terminal " data-node="1" aria-pressed="false" tabindex="-1" style="--column:6.749049429657794%;--row:10.880829015544041%" aria-label="Node 1: Base" data-label-en="Node 1: Base" data-label-ru="Узел 1: Основа">
+      <small>01</small><span data-en="Base" data-ru="Основа">Base</span>
+    </button><button type="button" class="wire-terminal " data-node="2" aria-pressed="false" tabindex="-1" style="--column:6.749049429657794%;--row:63.10880829015545%" aria-label="Node 2: Alternative" data-label-en="Node 2: Alternative" data-label-ru="Узел 2: Вариант">
+      <small>02</small><span data-en="Alternative" data-ru="Вариант">Alternative</span>
+    </button><button type="button" class="wire-terminal " data-node="3" aria-pressed="false" tabindex="-1" style="--column:6.749049429657794%;--row:36.994818652849744%" aria-label="Node 3: Matte" data-label-en="Node 3: Matte" data-label-ru="Узел 3: Маска">
+      <small>03</small><span data-en="Matte" data-ru="Маска">Matte</span>
+    </button><button type="button" class="wire-terminal " data-node="4" aria-pressed="false" tabindex="-1" style="--column:24.049429657794676%;--row:63.10880829015545%" aria-label="Node 4: Composite" data-label-en="Node 4: Composite" data-label-ru="Узел 4: Сборка">
+      <small>04</small><span data-en="Composite" data-ru="Сборка">Composite</span>
+    </button><button type="button" class="wire-terminal is-export" data-node="5" aria-pressed="false" tabindex="-1" style="--column:41.34980988593156%;--row:89.22279792746114%" aria-label="Node 5: Master" data-label-en="Node 5: Master" data-label-ru="Узел 5: Итог">
+      <small>05</small><span data-en="Master" data-ru="Итог">Master</span>
+    </button><button type="button" class="wire-terminal " data-node="6" aria-pressed="false" tabindex="-1" style="--column:41.34980988593156%;--row:63.10880829015545%" aria-label="Node 6: 480 px" data-label-en="Node 6: 480 px" data-label-ru="Узел 6: 480 px">
+      <small>06</small><span data-en="480 px" data-ru="480 px">480 px</span>
+    </button><button type="button" class="wire-terminal is-export" data-node="7" aria-pressed="false" tabindex="-1" style="--column:58.650190114068444%;--row:63.10880829015545%" aria-label="Node 7: Preview" data-label-en="Node 7: Preview" data-label-ru="Узел 7: Превью">
+      <small>07</small><span data-en="Preview" data-ru="Превью">Preview</span>
+    </button><button type="button" class="wire-terminal " data-node="8" aria-pressed="false" tabindex="-1" style="--column:24.049429657794676%;--row:36.994818652849744%" aria-label="Node 8: Mask to RGB" data-label-en="Node 8: Mask to RGB" data-label-ru="Узел 8: Маска в RGB">
+      <small>08</small><span data-en="Mask to RGB" data-ru="Маска в RGB">Mask to RGB</span>
+    </button><button type="button" class="wire-terminal " data-node="9" aria-pressed="false" tabindex="-1" style="--column:41.34980988593156%;--row:10.880829015544041%" aria-label="Node 9: Base · 400" data-label-en="Node 9: Base · 400" data-label-ru="Узел 9: Основа · 400">
+      <small>09</small><span data-en="Base · 400" data-ru="Основа · 400">Base · 400</span>
+    </button><button type="button" class="wire-terminal " data-node="10" aria-pressed="false" tabindex="-1" style="--column:41.34980988593156%;--row:36.994818652849744%" aria-label="Node 10: Matte · 400" data-label-en="Node 10: Matte · 400" data-label-ru="Узел 10: Маска · 400">
+      <small>10</small><span data-en="Matte · 400" data-ru="Маска · 400">Matte · 400</span>
+    </button><button type="button" class="wire-terminal " data-node="11" aria-pressed="false" tabindex="-1" style="--column:58.650190114068444%;--row:89.22279792746114%" aria-label="Node 11: Edit · 400" data-label-en="Node 11: Edit · 400" data-label-ru="Узел 11: Итог · 400">
+      <small>11</small><span data-en="Edit · 400" data-ru="Итог · 400">Edit · 400</span>
+    </button><button type="button" class="wire-terminal " data-node="12" aria-pressed="false" tabindex="-1" style="--column:58.650190114068444%;--row:23.93782383419689%" aria-label="Node 12: Pair" data-label-en="Node 12: Pair" data-label-ru="Узел 12: Склейка">
+      <small>12</small><span data-en="Pair" data-ru="Склейка">Pair</span>
+    </button><button type="button" class="wire-terminal " data-node="13" aria-pressed="false" tabindex="-1" style="--column:75.95057034220532%;--row:50.67357512953369%" aria-label="Node 13: Join" data-label-en="Node 13: Join" data-label-ru="Узел 13: Сравнение">
+      <small>13</small><span data-en="Join" data-ru="Сравнение">Join</span>
+    </button><button type="button" class="wire-terminal is-export" data-node="14" aria-pressed="false" tabindex="-1" style="--column:93.25095057034221%;--row:50.67357512953369%" aria-label="Node 14: Review" data-label-en="Node 14: Review" data-label-ru="Узел 14: Триптих">
+      <small>14</small><span data-en="Review" data-ru="Триптих">Review</span>
+    </button>
+    </div>
+    <p class="trace-hint"><span data-en="Choose a node to inspect its inputs. Use the arrow keys to step through the graph." data-ru="Выберите узел, чтобы увидеть его параметры. Между узлами можно перемещаться стрелками.">Choose a node to inspect its inputs. Use the arrow keys to step through the graph.</span></p>
+    <div class="trace-note">
+      <div aria-live="polite" aria-atomic="true"><div data-node-note="1" hidden>
+    <h3><span>01</span> LoadImage</h3>
+    <p><span data-en="Read the approved base plate without cropping it." data-ru="Загружаем исходное изображение без обрезки.">Read the approved base plate without cropping it.</span></p>
+  </div><div data-node-note="2" hidden>
+    <h3><span>02</span> LoadImage</h3>
+    <p><span data-en="Read the matching alternative rendered in Blender. In a product placement this is the separate product layer." data-ru="Загружаем второй вариант из Blender. При сборке рекламного кадра это отдельный слой товара.">Read the matching alternative rendered in Blender. In a product placement this is the separate product layer.</span></p>
+  </div><div data-node-note="3" hidden>
+    <h3><span>03</span> LoadImageMask</h3>
+    <p><span data-en="Read the red channel of the grayscale control image. Black protects the base; white admits the alternative." data-ru="Берём красный канал полутоновой маски. Чёрный сохраняет исходник, белый переносит замену.">Read the red channel of the grayscale control image. Black protects the base; white admits the alternative.</span></p>
+  </div><div data-node-note="4" hidden>
+    <h3><span>04</span> ImageCompositeMasked</h3>
+    <p><span data-en="Match the two renders at their original resolution. Gray edges receive a proportional mix of the two layers." data-ru="Совмещаем оба рендера в исходном разрешении. На серых краях доля каждого слоя зависит от значения маски.">Match the two renders at their original resolution. Gray edges receive a proportional mix of the two layers.</span></p>
+  </div><div data-node-note="5" hidden>
+    <h3><span>05</span> SaveImage</h3>
+    <p><span data-en="Keep the full-size PNG. The browser check compares its decoded RGB checksum and every protected pixel." data-ru="Сохраняем полноразмерный PNG. В браузере можно сверить контрольную сумму RGB и каждый защищённый пиксель.">Keep the full-size PNG. The browser check compares its decoded RGB checksum and every protected pixel.</span></p>
+  </div><div data-node-note="6" hidden>
+    <h3><span>06</span> ImageScale</h3>
+    <p><span data-en="Scale the composite to 480 pixels wide. A zero height keeps the original aspect ratio." data-ru="Уменьшаем результат до ширины 480 пикселей. Нулевая высота сохраняет исходные пропорции.">Scale the composite to 480 pixels wide. A zero height keeps the original aspect ratio.</span></p>
+  </div><div data-node-note="7" hidden>
+    <h3><span>07</span> SaveImage</h3>
+    <p><span data-en="Save a compact copy for review. The master remains at the source resolution." data-ru="Сохраняем компактный просмотр. Полноразмерный файл остаётся в исходном разрешении.">Save a compact copy for review. The master remains at the source resolution.</span></p>
+  </div><div data-node-note="8" hidden>
+    <h3><span>08</span> MaskToImage</h3>
+    <p><span data-en="Represent the mask as a grayscale RGB image so it can sit between the two views." data-ru="Преобразуем маску в нейтральное RGB-изображение для сравнения с двумя кадрами.">Represent the mask as a grayscale RGB image so it can sit between the two views.</span></p>
+  </div><div data-node-note="9" hidden>
+    <h3><span>09</span> ImageScale</h3>
+    <p><span data-en="Prepare a 400-pixel-wide base view for the left panel." data-ru="Уменьшаем исходник до 400 пикселей по ширине для левой части.">Prepare a 400-pixel-wide base view for the left panel.</span></p>
+  </div><div data-node-note="10" hidden>
+    <h3><span>10</span> ImageScale</h3>
+    <p><span data-en="Size the visible matte to match the left panel without changing the mask used for the edit." data-ru="Приводим изображение маски к размеру левого кадра. Маска, по которой сделана правка, не меняется.">Size the visible matte to match the left panel without changing the mask used for the edit.</span></p>
+  </div><div data-node-note="11" hidden>
+    <h3><span>11</span> ImageScale</h3>
+    <p><span data-en="Prepare the composite for the right panel using the same scale." data-ru="В том же масштабе готовим результат для правой части.">Prepare the composite for the right panel using the same scale.</span></p>
+  </div><div data-node-note="12" hidden>
+    <h3><span>12</span> ImageStitch</h3>
+    <p><span data-en="Join the base and matte with an eight-pixel white gutter." data-ru="Соединяем исходный кадр и маску, оставляя между ними восемь белых пикселей.">Join the base and matte with an eight-pixel white gutter.</span></p>
+  </div><div data-node-note="13" hidden>
+    <h3><span>13</span> ImageStitch</h3>
+    <p><span data-en="Append the edited view to the right. Three 400-pixel panels and two gutters make a 1,216-pixel strip." data-ru="Добавляем итог справа. Три кадра по 400 пикселей и два отступа дают полосу шириной 1216 пикселей.">Append the edited view to the right. Three 400-pixel panels and two gutters make a 1,216-pixel strip.</span></p>
+  </div><div data-node-note="14" hidden>
+    <h3><span>14</span> SaveImage</h3>
+    <p><span data-en="Write the three-panel strip for approval. Its RGB hash is recorded separately from the master and preview." data-ru="Сохраняем триптих для согласования. Контрольная сумма хранится отдельно от результата и превью.">Write the three-panel strip for approval. Its RGB hash is recorded separately from the master and preview.</span></p>
+  </div></div>
+      <dl class="trace-fields" data-parameters></dl>
+    </div>
+    <div class="trace-download">
+      <a class="text-link" download data-no-campaign data-canvas href="canvas/air.json"><span data-en="Canvas JSON" data-ru="JSON холста">Canvas JSON</span></a>
+      <a class="text-link" download data-no-campaign data-replay-source href="evidence/air/replay-air.zip"><span data-en="Inputs &amp; API runner" data-ru="Исходники и API-скрипт">Inputs &amp; API runner</span> · ZIP</a>
+      <a class="text-link" data-destination data-no-campaign href="evidence/air/master.png"><span data-en="Open selected output" data-ru="Открыть выбранный файл">Open selected output</span> <span data-resolution></span></a>
+    </div>
+  </section>
+    <div class="node-rail">
+      <div><div class="node-title"><small>01 · 02 · 03</small><span data-en="Read the layers" data-ru="Входные слои">Read the layers</span></div>
+        <p><span data-en="Two aligned PNGs and a grayscale mask, read from the red channel." data-ru="Два совмещённых по ракурсу PNG и маска в градациях серого. Берём красный канал маски.">Two aligned PNGs and a grayscale mask, read from the red channel.</span></p>
+        <code>LoadImage</code><code>LoadImageMask</code></div>
+      <div><div class="node-title"><small>04</small><span data-en="Protect the original" data-ru="Защита исходника">Protect the original</span></div>
+        <p><span data-en="Black preserves the base. White replaces it. Gray controls the blend along the edge." data-ru="Чёрный сохраняет основу, белый заменяет её, серый задаёт переход на границе.">Black preserves the base. White replaces it. Gray controls the blend along the edge.</span></p>
+        <code>ImageCompositeMasked</code></div>
+      <div><div class="node-title"><small>05 – 14</small><span data-en="Build the handoff" data-ru="Подготовка файлов">Build the handoff</span></div>
+        <p><span data-en="Save the master at source resolution, a 480 px preview and a strip for visual review." data-ru="Сохраняем исходное разрешение, превью шириной 480 пикселей и полосу для сверки.">Save the master at source resolution, a 480 px preview and a strip for visual review.</span></p>
+        <code>ImageScale</code><code>MaskToImage</code><code>ImageStitch</code><code>SaveImage</code></div>
+    </div>
+    <div class="lab-method">
+      <details><summary><span data-en="How the check works" data-ru="Что проверяет тест">How the check works</span></summary>
+        <p><span data-en="The replay script submits the API graph to a local ComfyUI instance, checks the job history and reads the three PNG exports. With the node cache disabled, each input set was run three times. The decoded RGB of every export was identical across those runs." data-ru="Скрипт передаёт граф локальному ComfyUI через API, проверяет статус задания и считывает три PNG. Каждый набор исходников прошёл три запуска без кэша. Значения RGB каждого из трёх файлов совпали во всех запусках.">The replay script submits the API graph to a local ComfyUI instance, checks the job history and reads the three PNG exports. With the node cache disabled, each input set was run three times. The decoded RGB of every export was identical across those runs.</span></p>
+        <p><span data-en="The replay checks every protected pixel against the base, every fully replaced pixel against the alternative and every soft edge against the blend equation. Only the edge allows one 8-bit code level of rounding. The browser check below compares the protected area and master checksum, not a new inference run." data-ru="Скрипт сверяет защищённые пиксели с основой, полностью заменённые с альтернативным слоем, а полупрозрачную границу с формулой смешивания. Только на границе допустимо округление на один уровень из 255. В браузере проверяются защищённая область и контрольная сумма готового кадра без нового запуска графа.">The replay checks every protected pixel against the base, every fully replaced pixel against the alternative and every soft edge against the blend equation. Only the edge allows one 8-bit code level of rounding. The browser check below compares the protected area and master checksum, not a new inference run.</span></p>
+        <code class="formula">RGB = base × (1 − mask / 255) + revision × mask / 255</code>
+        <p><span data-en="A matte checks only the designated region. It cannot certify garment fit, product dimensions, likeness or model quality." data-ru="Контроль по маске относится только к заданной области. Он не подтверждает посадку одежды, размеры товара, сходство человека или качество модели.">A matte checks only the designated region. It cannot certify garment fit, product dimensions, likeness or model quality.</span></p>
+        <div class="proof-downloads"><a class="text-link" href="https://github.com/Comfy-Org/ComfyUI/tree/6e6edc6617abd25c22ee730eee65404aa7dd7236" ><span data-en="ComfyUI source" data-ru="Исходный код ComfyUI">ComfyUI source</span></a><a class="text-link" href="https://docs.comfy.org/development/comfyui-server/comms_routes" ><span data-en="API routes" data-ru="Документация API">API routes</span></a></div>
+      </details>
+    </div>
+  </div></section>
+  <nav class="lab-nav" aria-label="Verified examples" data-label-en="Verified examples" data-label-ru="Проверенные примеры"><div class="wrap">
+    <a class="subnav-link" href="#proof-air" ><span data-en="Air · Zip" data-ru="Air · Молния">Air · Zip</span></a><a class="subnav-link" href="#proof-meringue" ><span data-en="Lunetta" data-ru="Lunetta">Lunetta</span></a><a class="subnav-link" href="#proof-vela" ><span data-en="Vela" data-ru="Vela">Vela</span></a><a class="subnav-link" href="#proof-pli" ><span data-en="Pli · Color" data-ru="Pli · Цвет">Pli · Color</span></a><a class="subnav-link" href="#proof-pli-clasp" ><span data-en="Pli · Clasp" data-ru="Pli · Застёжка">Pli · Clasp</span></a><a class="subnav-link" href="#proof-orelle" ><span data-en="Orelle" data-ru="Orelle">Orelle</span></a><a class="subnav-link" href="#proof-vyra-sleeve" ><span data-en="Vyra · Label" data-ru="Vyra · Печать">Vyra · Label</span></a><a class="subnav-link" href="#proof-vyra-cherry" ><span data-en="Vyra · Cherry" data-ru="Vyra · Вишня">Vyra · Cherry</span></a><a class="subnav-link" href="#proof-vyra-peach" ><span data-en="Vyra · Peach" data-ru="Vyra · Персик">Vyra · Peach</span></a>
+    <a class="subnav-link" href="case-pli.html#motion-study" ><span data-en="Motion · 24" data-ru="Движение · 24">Motion · 24</span></a>
+    <a class="subnav-link" href="#open-code" ><span data-en="Public code" data-ru="Открытый код">Public code</span></a>
+  </div></nav>
+  <article class="proof-study wrap" id="proof-air" data-replay data-title="Air / 04" data-protected="735134" data-rgb-sha="b19998095e44015dc41fa0e5e8f7458abebe1aded252dd724c31d269ebbb6d3f" data-changed="28707">
+      <div class="proof-visual">
+        <div class="proof-pane" data-layer="split" style="--wipe:27%;aspect-ratio:784/980">
+          <div class="proof-result"><img src="evidence/air/master.png" width="784" height="980" alt="ComfyUI composite: Air / 04" data-alt-en="ComfyUI composite: Air / 04" data-alt-ru="Композит ComfyUI: Air / 04" loading="lazy" decoding="async"></div>
+          <div class="proof-base"><img src="evidence/air/base.png" width="784" height="980" alt="Base plate: Air / 04" data-alt-en="Base plate: Air / 04" data-alt-ru="Исходный слой: Air / 04" loading="lazy" decoding="async"></div>
+          <div class="proof-mask"><img src="evidence/air/matte.png" width="784" height="980" alt="White edit area on black: Air / 04" data-alt-en="White edit area on black: Air / 04" data-alt-ru="Белая область правки на чёрном фоне: Air / 04" loading="lazy" decoding="async"></div>
+          <div class="scope-overlay" data-map-layer hidden>
+    <canvas width="1" height="1" tabindex="0" role="img"
+      aria-label="Pixel difference map. Tap or use the arrow keys to inspect a point. Shift moves ten pixels." data-label-en="Pixel difference map. Tap or use the arrow keys to inspect a point. Shift moves ten pixels." data-label-ru="Карта изменений. Коснитесь изображения или выберите пиксель стрелками. С клавишей Shift шаг составит десять пикселей."></canvas>
+    <i aria-hidden="true" data-reticle></i>
+  </div>
+          <i class="proof-seam" aria-hidden="true"><i></i></i>
+          <input class="js-only" type="range" min="0" max="100" step="1" value="27" aria-label="Compare base and composite: Air / 04" data-label-en="Compare base and composite: Air / 04" data-label-ru="Сравнить основу и результат: Air / 04">
+        </div>
+        <div class="layer-buttons js-only" role="group" aria-label="Inspect layers" data-label-en="Inspect layers" data-label-ru="Посмотреть слои">
+          <button type="button" data-layer-choice="split" aria-pressed="true"><span data-en="Compare" data-ru="До / после">Compare</span></button><button type="button" data-layer-choice="base" aria-pressed="false"><span data-en="Base" data-ru="Основа">Base</span></button><button type="button" data-layer-choice="mask" aria-pressed="false"><span data-en="Matte" data-ru="Маска">Matte</span></button><button type="button" data-layer-choice="result" aria-pressed="false"><span data-en="Output" data-ru="Итог">Output</span></button><button type="button" data-layer-choice="changes" aria-pressed="false"><span data-en="Changes" data-ru="Изменения">Changes</span></button>
+        </div>
+        <section class="scope-readings" hidden data-sample-panel aria-label="RGB sample" data-label-en="RGB sample" data-label-ru="Проба RGB">
+    <p><span data-en="Amber marks pixels that changed. Red would flag a change outside the matte. Tap the map or use the arrow keys." data-ru="Янтарным отмечены изменённые пиксели. Красный означал бы правку вне маски. Коснитесь карты или используйте стрелки.">Amber marks pixels that changed. Red would flag a change outside the matte. Tap the map or use the arrow keys.</span></p>
+    <div class="probe-chips">
+      <button type="button" data-spot="air" data-x="482" data-y="192" data-zone="held" aria-pressed="false"><span data-en="Collar stitch" data-ru="Стежок воротника">Collar stitch</span></button><button type="button" data-spot="air" data-x="325" data-y="446" data-zone="edit" aria-pressed="false"><span data-en="Orange cord" data-ru="Оранжевый шнур">Orange cord</span></button>
+    </div>
+    <div class="probe-values">
+      <figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="input"></canvas></div>
+        <figcaption><span data-en="Base" data-ru="Основа">Base</span> <b data-reading="input"></b></figcaption>
+      </figure><figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="matte"></canvas></div>
+        <figcaption><span data-en="Matte" data-ru="Маска">Matte</span> <b data-reading="matte"></b></figcaption>
+      </figure><figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="output"></canvas></div>
+        <figcaption><span data-en="Output" data-ru="Итог">Output</span> <b data-reading="output"></b></figcaption>
+      </figure>
+    </div>
+    <output class="sample-state" data-sample-state aria-live="polite"></output>
+  </section>
+      </div>
+      <div class="proof-copy">
+        <p class="eyebrow"><span data-en="Air / 04 · CPU replay" data-ru="Air / 04 · Проверка на CPU">Air / 04 · CPU replay</span></p>
+        <h2><span data-en="Zip pull" data-ru="Бегунок молнии">Zip pull</span></h2><p><span data-en="A short, dark pull becomes a brushed loop with an orange cord. The mask follows the new hardware rather than the whole gilet." data-ru="Короткий тёмный бегунок заменён петлёй с оранжевым шнуром. Маска повторяет контур фурнитуры, не затрагивая весь жилет.">A short, dark pull becomes a brushed loop with an orange cord. The mask follows the new hardware rather than the whole gilet.</span></p>
+        <dl class="audit-table">
+          <div><dt><span data-en="Master resolution" data-ru="Размер результата">Master resolution</span></dt><dd>784 × 980</dd></div>
+          <div><dt><span data-en="Protected pixels" data-ru="Пикселей вне маски">Protected pixels</span></dt><dd><span data-en="735,134" data-ru="735 134">735,134</span></dd></div>
+          <div><dt><span data-en="Changes outside the matte" data-ru="Изменений вне маски">Changes outside the matte</span></dt><dd>0</dd></div>
+          <div><dt><span data-en="Changed pixels in the edit" data-ru="Изменено в области правки">Changed pixels in the edit</span></dt><dd><span data-en="28,707" data-ru="28 707">28,707</span></dd></div>
+          <div><dt><span data-en="Identical runs, no cache" data-ru="Совпадений без кэша">Identical runs, no cache</span></dt><dd>3 / 3</dd></div>
+        </dl>
+        <div class="proof-actions">
+          <button type="button" class="button js-only" data-check-rgb><span data-en="Inspect pixels" data-ru="Проверить пиксели">Inspect pixels</span></button>
+          <a class="text-link" href="case-fashion-images.html" ><span data-en="View creative case" data-ru="Смотреть кейс">View creative case</span></a>
+        </div>
+        <p class="audit-note" role="status" aria-live="polite" data-check-result><span data-en="This checks the supplied PNGs locally. It does not send files or run a model." data-ru="Проверка готовых PNG проходит в браузере. Файлы никуда не отправляются, модель не запускается.">This checks the supplied PNGs locally. It does not send files or run a model.</span></p>
+        <details class="proof-details"><summary><span data-en="Graph &amp; files" data-ru="Граф и файлы">Graph &amp; files</span></summary>
+          <div class="proof-downloads">
+            <a class="text-link js-only" href="#wiring" ><span data-en="Trace nodes" data-ru="Разобрать связи">Trace nodes</span></a>
+            <a class="text-link" download href="evidence/air/replay-air.zip" data-no-campaign><span data-en="Replay kit" data-ru="Комплект для запуска">Replay kit</span> · ZIP 1.1 MB</a>
+            <a class="text-link" download href="canvas/air.json" data-no-campaign><span data-en="Canvas JSON" data-ru="JSON холста">Canvas JSON</span></a>
+            <a class="text-link" download href="evidence/air/graph-api.json" data-no-campaign>API JSON</a>
+            <a class="text-link" download href="evidence/air/verified.json" data-no-campaign><span data-en="Checksums" data-ru="Контрольные суммы">Checksums</span></a>
+            <a class="text-link" download href="evidence/air/README.md" data-no-campaign><span data-en="Instructions" data-ru="Инструкция">Instructions</span></a>
+            <a class="text-link" href="evidence/air/master.png" data-no-campaign><span data-en="Master PNG" data-ru="Итоговый PNG">Master PNG</span></a>
+            <a class="text-link" href="evidence/air/preview.png" data-no-campaign><span data-en="480 px preview" data-ru="Превью 480 px">480 px preview</span></a>
+            <a class="text-link" href="evidence/air/review.png" data-no-campaign><span data-en="Review sheet" data-ru="Лист проверки">Review sheet</span></a>
+          </div>
+          <p><span data-en="For the visual editor, use the canvas JSON with the matching inputs from the ZIP. The API file is the measured request." data-ru="Для редактора нужен JSON холста и исходники из соответствующего ZIP. Запрос, который прошёл проверку, сохранён в формате API.">For the visual editor, use the canvas JSON with the matching inputs from the ZIP. The API file is the measured request.</span> <a class="text-link" download data-no-campaign href="canvas/README.md"><span data-en="How to load it" data-ru="Как открыть">How to load it</span></a></p>
+          <p><span data-en="Master RGB · SHA-256" data-ru="RGB результата · SHA-256">Master RGB · SHA-256</span></p><code>b19998095e44015dc41fa0e5e8f7458abebe1aded252dd724c31d269ebbb6d3f</code>
+          <details class="proof-source"><summary><span data-en="Read the API graph" data-ru="Посмотреть API-граф">Read the API graph</span></summary><pre tabindex="0"><code>{
+  &quot;1&quot;: {
+    &quot;class_type&quot;: &quot;LoadImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-air-base.png&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;01 · Base plate&quot;
+    }
+  },
+  &quot;2&quot;: {
+    &quot;class_type&quot;: &quot;LoadImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-air-revision.png&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;02 · Alternative plate&quot;
+    }
+  },
+  &quot;3&quot;: {
+    &quot;class_type&quot;: &quot;LoadImageMask&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-air-mask.png&quot;,
+      &quot;channel&quot;: &quot;red&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;03 · Edit area (red channel)&quot;
+    }
+  },
+  &quot;4&quot;: {
+    &quot;class_type&quot;: &quot;ImageCompositeMasked&quot;,
+    &quot;inputs&quot;: {
+      &quot;destination&quot;: [
+        &quot;1&quot;,
+        0
+      ],
+      &quot;source&quot;: [
+        &quot;2&quot;,
+        0
+      ],
+      &quot;mask&quot;: [
+        &quot;3&quot;,
+        0
+      ],
+      &quot;x&quot;: 0,
+      &quot;y&quot;: 0,
+      &quot;resize_source&quot;: false
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;04 · Replace only inside matte&quot;
+    }
+  },
+  &quot;5&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-air-master&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · master&quot;
+    }
+  },
+  &quot;6&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 480,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;05 · 480 px preview&quot;
+    }
+  },
+  &quot;7&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;6&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-air-preview&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · preview&quot;
+    }
+  },
+  &quot;8&quot;: {
+    &quot;class_type&quot;: &quot;MaskToImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;mask&quot;: [
+        &quot;3&quot;,
+        0
+      ]
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;06 · Visualize matte&quot;
+    }
+  },
+  &quot;9&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;1&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;07 · Base proof&quot;
+    }
+  },
+  &quot;10&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;8&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;08 · Matte proof&quot;
+    }
+  },
+  &quot;11&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;09 · Composite proof&quot;
+    }
+  },
+  &quot;12&quot;: {
+    &quot;class_type&quot;: &quot;ImageStitch&quot;,
+    &quot;inputs&quot;: {
+      &quot;image1&quot;: [
+        &quot;9&quot;,
+        0
+      ],
+      &quot;image2&quot;: [
+        &quot;10&quot;,
+        0
+      ],
+      &quot;direction&quot;: &quot;right&quot;,
+      &quot;match_image_size&quot;: false,
+      &quot;spacing_width&quot;: 8,
+      &quot;spacing_color&quot;: &quot;white&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;10 · Pair base and matte&quot;
+    }
+  },
+  &quot;13&quot;: {
+    &quot;class_type&quot;: &quot;ImageStitch&quot;,
+    &quot;inputs&quot;: {
+      &quot;image1&quot;: [
+        &quot;12&quot;,
+        0
+      ],
+      &quot;image2&quot;: [
+        &quot;11&quot;,
+        0
+      ],
+      &quot;direction&quot;: &quot;right&quot;,
+      &quot;match_image_size&quot;: false,
+      &quot;spacing_width&quot;: 8,
+      &quot;spacing_color&quot;: &quot;white&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;11 · Append composite&quot;
+    }
+  },
+  &quot;14&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;13&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-air-review&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · review&quot;
+    }
+  }
+}
+</code></pre></details>
+        </details>
+        <noscript><p><a class="text-link" href="evidence/air/review.png" ><span data-en="Base, matte and output" data-ru="Исходный слой, маска и результат">Base, matte and output</span></a></p></noscript>
+      </div>
+    </article>
+<article class="proof-study wrap" id="proof-meringue" data-replay data-title="Lunetta" data-protected="1092559" data-rgb-sha="80ec51e28a807966771be09ca19346e7b7202e3a1de21d53a91a703601a176bd" data-changed="474812">
+      <div class="proof-visual">
+        <div class="proof-pane" data-layer="split" style="--wipe:48%;aspect-ratio:1120/1400">
+          <div class="proof-result"><img src="evidence/meringue/master.png" width="1120" height="1400" alt="ComfyUI composite: Lunetta" data-alt-en="ComfyUI composite: Lunetta" data-alt-ru="Композит ComfyUI: Lunetta" loading="lazy" decoding="async"></div>
+          <div class="proof-base"><img src="evidence/meringue/base.png" width="1120" height="1400" alt="Base plate: Lunetta" data-alt-en="Base plate: Lunetta" data-alt-ru="Исходный слой: Lunetta" loading="lazy" decoding="async"></div>
+          <div class="proof-mask"><img src="evidence/meringue/matte.png" width="1120" height="1400" alt="White edit area on black: Lunetta" data-alt-en="White edit area on black: Lunetta" data-alt-ru="Белая область правки на чёрном фоне: Lunetta" loading="lazy" decoding="async"></div>
+          <div class="scope-overlay" data-map-layer hidden>
+    <canvas width="1" height="1" tabindex="0" role="img"
+      aria-label="Pixel difference map. Tap or use the arrow keys to inspect a point. Shift moves ten pixels." data-label-en="Pixel difference map. Tap or use the arrow keys to inspect a point. Shift moves ten pixels." data-label-ru="Карта изменений. Коснитесь изображения или выберите пиксель стрелками. С клавишей Shift шаг составит десять пикселей."></canvas>
+    <i aria-hidden="true" data-reticle></i>
+  </div>
+          <i class="proof-seam" aria-hidden="true"><i></i></i>
+          <input class="js-only" type="range" min="0" max="100" step="1" value="48" aria-label="Compare base and composite: Lunetta" data-label-en="Compare base and composite: Lunetta" data-label-ru="Сравнить основу и результат: Lunetta">
+        </div>
+        <div class="layer-buttons js-only" role="group" aria-label="Inspect layers" data-label-en="Inspect layers" data-label-ru="Посмотреть слои">
+          <button type="button" data-layer-choice="split" aria-pressed="true"><span data-en="Compare" data-ru="До / после">Compare</span></button><button type="button" data-layer-choice="base" aria-pressed="false"><span data-en="Base" data-ru="Основа">Base</span></button><button type="button" data-layer-choice="mask" aria-pressed="false"><span data-en="Matte" data-ru="Маска">Matte</span></button><button type="button" data-layer-choice="result" aria-pressed="false"><span data-en="Output" data-ru="Итог">Output</span></button><button type="button" data-layer-choice="changes" aria-pressed="false"><span data-en="Changes" data-ru="Изменения">Changes</span></button>
+        </div>
+        <section class="scope-readings" hidden data-sample-panel aria-label="RGB sample" data-label-en="RGB sample" data-label-ru="Проба RGB">
+    <p><span data-en="Amber marks pixels that changed. Red would flag a change outside the matte. Tap the map or use the arrow keys." data-ru="Янтарным отмечены изменённые пиксели. Красный означал бы правку вне маски. Коснитесь карты или используйте стрелки.">Amber marks pixels that changed. Red would flag a change outside the matte. Tap the map or use the arrow keys.</span></p>
+    <div class="probe-chips">
+      <button type="button" data-spot="meringue" data-x="874" data-y="650" data-zone="held" aria-pressed="false"><span data-en="Lemon zest" data-ru="Полоска цедры">Lemon zest</span></button><button type="button" data-spot="meringue" data-x="652" data-y="568" data-zone="edit" aria-pressed="false"><span data-en="Toasted edge" data-ru="Румяный край">Toasted edge</span></button>
+    </div>
+    <div class="probe-values">
+      <figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="input"></canvas></div>
+        <figcaption><span data-en="Base" data-ru="Основа">Base</span> <b data-reading="input"></b></figcaption>
+      </figure><figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="matte"></canvas></div>
+        <figcaption><span data-en="Matte" data-ru="Маска">Matte</span> <b data-reading="matte"></b></figcaption>
+      </figure><figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="output"></canvas></div>
+        <figcaption><span data-en="Output" data-ru="Итог">Output</span> <b data-reading="output"></b></figcaption>
+      </figure>
+    </div>
+    <output class="sample-state" data-sample-state aria-live="polite"></output>
+  </section>
+      </div>
+      <div class="proof-copy">
+        <p class="eyebrow"><span data-en="Lunetta · CPU replay" data-ru="Lunetta · Проверка на CPU">Lunetta · CPU replay</span></p>
+        <h2><span data-en="Toasted tips" data-ru="Золотистая корочка">Toasted tips</span></h2><p><span data-en="Two renders of the same tart. The meringue changes color; the plate, surrounding crumbs and stone surface are held outside the edit." data-ru="Два рендера одного тарта. Меренга меняет цвет, а тарелка, крошки и поверхность стола остаются за пределами правки.">Two renders of the same tart. The meringue changes color; the plate, surrounding crumbs and stone surface are held outside the edit.</span></p>
+        <dl class="audit-table">
+          <div><dt><span data-en="Master resolution" data-ru="Размер результата">Master resolution</span></dt><dd>1120 × 1400</dd></div>
+          <div><dt><span data-en="Protected pixels" data-ru="Пикселей вне маски">Protected pixels</span></dt><dd><span data-en="1,092,559" data-ru="1 092 559">1,092,559</span></dd></div>
+          <div><dt><span data-en="Changes outside the matte" data-ru="Изменений вне маски">Changes outside the matte</span></dt><dd>0</dd></div>
+          <div><dt><span data-en="Changed pixels in the edit" data-ru="Изменено в области правки">Changed pixels in the edit</span></dt><dd><span data-en="474,812" data-ru="474 812">474,812</span></dd></div>
+          <div><dt><span data-en="Identical runs, no cache" data-ru="Совпадений без кэша">Identical runs, no cache</span></dt><dd>3 / 3</dd></div>
+        </dl>
+        <div class="proof-actions">
+          <button type="button" class="button js-only" data-check-rgb><span data-en="Inspect pixels" data-ru="Проверить пиксели">Inspect pixels</span></button>
+          <a class="text-link" href="case-food-campaign.html" ><span data-en="View creative case" data-ru="Смотреть кейс">View creative case</span></a>
+        </div>
+        <p class="audit-note" role="status" aria-live="polite" data-check-result><span data-en="This checks the supplied PNGs locally. It does not send files or run a model." data-ru="Проверка готовых PNG проходит в браузере. Файлы никуда не отправляются, модель не запускается.">This checks the supplied PNGs locally. It does not send files or run a model.</span></p>
+        <details class="proof-details"><summary><span data-en="Graph &amp; files" data-ru="Граф и файлы">Graph &amp; files</span></summary>
+          <div class="proof-downloads">
+            <a class="text-link js-only" href="#wiring" ><span data-en="Trace nodes" data-ru="Разобрать связи">Trace nodes</span></a>
+            <a class="text-link" download href="evidence/meringue/replay-meringue.zip" data-no-campaign><span data-en="Replay kit" data-ru="Комплект для запуска">Replay kit</span> · ZIP 2.7 MB</a>
+            <a class="text-link" download href="canvas/meringue.json" data-no-campaign><span data-en="Canvas JSON" data-ru="JSON холста">Canvas JSON</span></a>
+            <a class="text-link" download href="evidence/meringue/graph-api.json" data-no-campaign>API JSON</a>
+            <a class="text-link" download href="evidence/meringue/verified.json" data-no-campaign><span data-en="Checksums" data-ru="Контрольные суммы">Checksums</span></a>
+            <a class="text-link" download href="evidence/meringue/README.md" data-no-campaign><span data-en="Instructions" data-ru="Инструкция">Instructions</span></a>
+            <a class="text-link" href="evidence/meringue/master.png" data-no-campaign><span data-en="Master PNG" data-ru="Итоговый PNG">Master PNG</span></a>
+            <a class="text-link" href="evidence/meringue/preview.png" data-no-campaign><span data-en="480 px preview" data-ru="Превью 480 px">480 px preview</span></a>
+            <a class="text-link" href="evidence/meringue/review.png" data-no-campaign><span data-en="Review sheet" data-ru="Лист проверки">Review sheet</span></a>
+          </div>
+          <p><span data-en="For the visual editor, use the canvas JSON with the matching inputs from the ZIP. The API file is the measured request." data-ru="Для редактора нужен JSON холста и исходники из соответствующего ZIP. Запрос, который прошёл проверку, сохранён в формате API.">For the visual editor, use the canvas JSON with the matching inputs from the ZIP. The API file is the measured request.</span> <a class="text-link" download data-no-campaign href="canvas/README.md"><span data-en="How to load it" data-ru="Как открыть">How to load it</span></a></p>
+          <p><span data-en="Master RGB · SHA-256" data-ru="RGB результата · SHA-256">Master RGB · SHA-256</span></p><code>80ec51e28a807966771be09ca19346e7b7202e3a1de21d53a91a703601a176bd</code>
+          <details class="proof-source"><summary><span data-en="Read the API graph" data-ru="Посмотреть API-граф">Read the API graph</span></summary><pre tabindex="0"><code>{
+  &quot;1&quot;: {
+    &quot;class_type&quot;: &quot;LoadImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-meringue-base.png&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;01 · Base plate&quot;
+    }
+  },
+  &quot;2&quot;: {
+    &quot;class_type&quot;: &quot;LoadImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-meringue-revision.png&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;02 · Alternative plate&quot;
+    }
+  },
+  &quot;3&quot;: {
+    &quot;class_type&quot;: &quot;LoadImageMask&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-meringue-mask.png&quot;,
+      &quot;channel&quot;: &quot;red&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;03 · Edit area (red channel)&quot;
+    }
+  },
+  &quot;4&quot;: {
+    &quot;class_type&quot;: &quot;ImageCompositeMasked&quot;,
+    &quot;inputs&quot;: {
+      &quot;destination&quot;: [
+        &quot;1&quot;,
+        0
+      ],
+      &quot;source&quot;: [
+        &quot;2&quot;,
+        0
+      ],
+      &quot;mask&quot;: [
+        &quot;3&quot;,
+        0
+      ],
+      &quot;x&quot;: 0,
+      &quot;y&quot;: 0,
+      &quot;resize_source&quot;: false
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;04 · Replace only inside matte&quot;
+    }
+  },
+  &quot;5&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-meringue-master&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · master&quot;
+    }
+  },
+  &quot;6&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 480,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;05 · 480 px preview&quot;
+    }
+  },
+  &quot;7&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;6&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-meringue-preview&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · preview&quot;
+    }
+  },
+  &quot;8&quot;: {
+    &quot;class_type&quot;: &quot;MaskToImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;mask&quot;: [
+        &quot;3&quot;,
+        0
+      ]
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;06 · Visualize matte&quot;
+    }
+  },
+  &quot;9&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;1&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;07 · Base proof&quot;
+    }
+  },
+  &quot;10&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;8&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;08 · Matte proof&quot;
+    }
+  },
+  &quot;11&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;09 · Composite proof&quot;
+    }
+  },
+  &quot;12&quot;: {
+    &quot;class_type&quot;: &quot;ImageStitch&quot;,
+    &quot;inputs&quot;: {
+      &quot;image1&quot;: [
+        &quot;9&quot;,
+        0
+      ],
+      &quot;image2&quot;: [
+        &quot;10&quot;,
+        0
+      ],
+      &quot;direction&quot;: &quot;right&quot;,
+      &quot;match_image_size&quot;: false,
+      &quot;spacing_width&quot;: 8,
+      &quot;spacing_color&quot;: &quot;white&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;10 · Pair base and matte&quot;
+    }
+  },
+  &quot;13&quot;: {
+    &quot;class_type&quot;: &quot;ImageStitch&quot;,
+    &quot;inputs&quot;: {
+      &quot;image1&quot;: [
+        &quot;12&quot;,
+        0
+      ],
+      &quot;image2&quot;: [
+        &quot;11&quot;,
+        0
+      ],
+      &quot;direction&quot;: &quot;right&quot;,
+      &quot;match_image_size&quot;: false,
+      &quot;spacing_width&quot;: 8,
+      &quot;spacing_color&quot;: &quot;white&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;11 · Append composite&quot;
+    }
+  },
+  &quot;14&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;13&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-meringue-review&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · review&quot;
+    }
+  }
+}
+</code></pre></details>
+        </details>
+        <noscript><p><a class="text-link" href="evidence/meringue/review.png" ><span data-en="Base, matte and output" data-ru="Исходный слой, маска и результат">Base, matte and output</span></a></p></noscript>
+      </div>
+    </article>
+<article class="proof-study wrap" id="proof-vela" data-replay data-title="Vela 02" data-protected="1222140" data-rgb-sha="2806fe65cbe13ee4c003e0701a12ef3787e3fe062fd4c1f6f2efd0365a4c3b32" data-changed="774999">
+      <div class="proof-visual">
+        <div class="proof-pane" data-layer="split" style="--wipe:48%;aspect-ratio:1280/1600">
+          <div class="proof-result"><img src="evidence/vela/master.png" width="1280" height="1600" alt="ComfyUI composite: Vela 02" data-alt-en="ComfyUI composite: Vela 02" data-alt-ru="Композит ComfyUI: Vela 02" loading="lazy" decoding="async"></div>
+          <div class="proof-base"><img src="evidence/vela/base.png" width="1280" height="1600" alt="Base plate: Vela 02" data-alt-en="Base plate: Vela 02" data-alt-ru="Исходный слой: Vela 02" loading="lazy" decoding="async"></div>
+          <div class="proof-mask"><img src="evidence/vela/matte.png" width="1280" height="1600" alt="White edit area on black: Vela 02" data-alt-en="White edit area on black: Vela 02" data-alt-ru="Белая область правки на чёрном фоне: Vela 02" loading="lazy" decoding="async"></div>
+          <div class="scope-overlay" data-map-layer hidden>
+    <canvas width="1" height="1" tabindex="0" role="img"
+      aria-label="Pixel difference map. Tap or use the arrow keys to inspect a point. Shift moves ten pixels." data-label-en="Pixel difference map. Tap or use the arrow keys to inspect a point. Shift moves ten pixels." data-label-ru="Карта изменений. Коснитесь изображения или выберите пиксель стрелками. С клавишей Shift шаг составит десять пикселей."></canvas>
+    <i aria-hidden="true" data-reticle></i>
+  </div>
+          <i class="proof-seam" aria-hidden="true"><i></i></i>
+          <input class="js-only" type="range" min="0" max="100" step="1" value="48" aria-label="Compare base and composite: Vela 02" data-label-en="Compare base and composite: Vela 02" data-label-ru="Сравнить основу и результат: Vela 02">
+        </div>
+        <div class="layer-buttons js-only" role="group" aria-label="Inspect layers" data-label-en="Inspect layers" data-label-ru="Посмотреть слои">
+          <button type="button" data-layer-choice="split" aria-pressed="true"><span data-en="Compare" data-ru="До / после">Compare</span></button><button type="button" data-layer-choice="base" aria-pressed="false"><span data-en="Base" data-ru="Основа">Base</span></button><button type="button" data-layer-choice="mask" aria-pressed="false"><span data-en="Matte" data-ru="Маска">Matte</span></button><button type="button" data-layer-choice="result" aria-pressed="false"><span data-en="Output" data-ru="Итог">Output</span></button><button type="button" data-layer-choice="changes" aria-pressed="false"><span data-en="Changes" data-ru="Изменения">Changes</span></button>
+        </div>
+        <section class="scope-readings" hidden data-sample-panel aria-label="RGB sample" data-label-en="RGB sample" data-label-ru="Проба RGB">
+    <p><span data-en="Amber marks pixels that changed. Red would flag a change outside the matte. Tap the map or use the arrow keys." data-ru="Янтарным отмечены изменённые пиксели. Красный означал бы правку вне маски. Коснитесь карты или используйте стрелки.">Amber marks pixels that changed. Red would flag a change outside the matte. Tap the map or use the arrow keys.</span></p>
+    <div class="probe-chips">
+      <button type="button" data-spot="vela" data-x="982" data-y="1440" data-zone="held" aria-pressed="false"><span data-en="Contact shadow" data-ru="Контактная тень">Contact shadow</span></button><button type="button" data-spot="vela" data-x="285" data-y="742" data-zone="edit" aria-pressed="false"><span data-en="Stone arch" data-ru="Каменная арка">Stone arch</span></button>
+    </div>
+    <div class="probe-values">
+      <figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="input"></canvas></div>
+        <figcaption><span data-en="Base" data-ru="Основа">Base</span> <b data-reading="input"></b></figcaption>
+      </figure><figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="matte"></canvas></div>
+        <figcaption><span data-en="Matte" data-ru="Маска">Matte</span> <b data-reading="matte"></b></figcaption>
+      </figure><figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="output"></canvas></div>
+        <figcaption><span data-en="Output" data-ru="Итог">Output</span> <b data-reading="output"></b></figcaption>
+      </figure>
+    </div>
+    <output class="sample-state" data-sample-state aria-live="polite"></output>
+  </section>
+      </div>
+      <div class="proof-copy">
+        <p class="eyebrow"><span data-en="Vela 02 · CPU replay" data-ru="Vela 02 · Проверка на CPU">Vela 02 · CPU replay</span></p>
+        <h2><span data-en="Stone finish" data-ru="Отделка из камня">Stone finish</span></h2><p><span data-en="A matching view of the same lamp in two finishes. A separate object matte keeps the new finish inside the silhouette." data-ru="Светильник в двух вариантах отделки с одного ракурса. Маска удерживает обновлённый материал в границах силуэта.">A matching view of the same lamp in two finishes. A separate object matte keeps the new finish inside the silhouette.</span></p>
+        <dl class="audit-table">
+          <div><dt><span data-en="Master resolution" data-ru="Размер результата">Master resolution</span></dt><dd>1280 × 1600</dd></div>
+          <div><dt><span data-en="Protected pixels" data-ru="Пикселей вне маски">Protected pixels</span></dt><dd><span data-en="1,222,140" data-ru="1 222 140">1,222,140</span></dd></div>
+          <div><dt><span data-en="Changes outside the matte" data-ru="Изменений вне маски">Changes outside the matte</span></dt><dd>0</dd></div>
+          <div><dt><span data-en="Changed pixels in the edit" data-ru="Изменено в области правки">Changed pixels in the edit</span></dt><dd><span data-en="774,999" data-ru="774 999">774,999</span></dd></div>
+          <div><dt><span data-en="Identical runs, no cache" data-ru="Совпадений без кэша">Identical runs, no cache</span></dt><dd>3 / 3</dd></div>
+        </dl>
+        <div class="proof-actions">
+          <button type="button" class="button js-only" data-check-rgb><span data-en="Inspect pixels" data-ru="Проверить пиксели">Inspect pixels</span></button>
+          <a class="text-link" href="case-vela.html" ><span data-en="View creative case" data-ru="Смотреть кейс">View creative case</span></a>
+        </div>
+        <p class="audit-note" role="status" aria-live="polite" data-check-result><span data-en="This checks the supplied PNGs locally. It does not send files or run a model." data-ru="Проверка готовых PNG проходит в браузере. Файлы никуда не отправляются, модель не запускается.">This checks the supplied PNGs locally. It does not send files or run a model.</span></p>
+        <details class="proof-details"><summary><span data-en="Graph &amp; files" data-ru="Граф и файлы">Graph &amp; files</span></summary>
+          <div class="proof-downloads">
+            <a class="text-link js-only" href="#wiring" ><span data-en="Trace nodes" data-ru="Разобрать связи">Trace nodes</span></a>
+            <a class="text-link" download href="evidence/vela/replay-vela.zip" data-no-campaign><span data-en="Replay kit" data-ru="Комплект для запуска">Replay kit</span> · ZIP 2.3 MB</a>
+            <a class="text-link" download href="canvas/vela.json" data-no-campaign><span data-en="Canvas JSON" data-ru="JSON холста">Canvas JSON</span></a>
+            <a class="text-link" download href="evidence/vela/graph-api.json" data-no-campaign>API JSON</a>
+            <a class="text-link" download href="evidence/vela/verified.json" data-no-campaign><span data-en="Checksums" data-ru="Контрольные суммы">Checksums</span></a>
+            <a class="text-link" download href="evidence/vela/README.md" data-no-campaign><span data-en="Instructions" data-ru="Инструкция">Instructions</span></a>
+            <a class="text-link" href="evidence/vela/master.png" data-no-campaign><span data-en="Master PNG" data-ru="Итоговый PNG">Master PNG</span></a>
+            <a class="text-link" href="evidence/vela/preview.png" data-no-campaign><span data-en="480 px preview" data-ru="Превью 480 px">480 px preview</span></a>
+            <a class="text-link" href="evidence/vela/review.png" data-no-campaign><span data-en="Review sheet" data-ru="Лист проверки">Review sheet</span></a>
+          </div>
+          <p><span data-en="For the visual editor, use the canvas JSON with the matching inputs from the ZIP. The API file is the measured request." data-ru="Для редактора нужен JSON холста и исходники из соответствующего ZIP. Запрос, который прошёл проверку, сохранён в формате API.">For the visual editor, use the canvas JSON with the matching inputs from the ZIP. The API file is the measured request.</span> <a class="text-link" download data-no-campaign href="canvas/README.md"><span data-en="How to load it" data-ru="Как открыть">How to load it</span></a></p>
+          <p><span data-en="Master RGB · SHA-256" data-ru="RGB результата · SHA-256">Master RGB · SHA-256</span></p><code>2806fe65cbe13ee4c003e0701a12ef3787e3fe062fd4c1f6f2efd0365a4c3b32</code>
+          <details class="proof-source"><summary><span data-en="Read the API graph" data-ru="Посмотреть API-граф">Read the API graph</span></summary><pre tabindex="0"><code>{
+  &quot;1&quot;: {
+    &quot;class_type&quot;: &quot;LoadImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-vela-base.png&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;01 · Base plate&quot;
+    }
+  },
+  &quot;2&quot;: {
+    &quot;class_type&quot;: &quot;LoadImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-vela-revision.png&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;02 · Alternative plate&quot;
+    }
+  },
+  &quot;3&quot;: {
+    &quot;class_type&quot;: &quot;LoadImageMask&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-vela-mask.png&quot;,
+      &quot;channel&quot;: &quot;red&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;03 · Edit area (red channel)&quot;
+    }
+  },
+  &quot;4&quot;: {
+    &quot;class_type&quot;: &quot;ImageCompositeMasked&quot;,
+    &quot;inputs&quot;: {
+      &quot;destination&quot;: [
+        &quot;1&quot;,
+        0
+      ],
+      &quot;source&quot;: [
+        &quot;2&quot;,
+        0
+      ],
+      &quot;mask&quot;: [
+        &quot;3&quot;,
+        0
+      ],
+      &quot;x&quot;: 0,
+      &quot;y&quot;: 0,
+      &quot;resize_source&quot;: false
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;04 · Replace only inside matte&quot;
+    }
+  },
+  &quot;5&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-vela-master&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · master&quot;
+    }
+  },
+  &quot;6&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 480,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;05 · 480 px preview&quot;
+    }
+  },
+  &quot;7&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;6&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-vela-preview&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · preview&quot;
+    }
+  },
+  &quot;8&quot;: {
+    &quot;class_type&quot;: &quot;MaskToImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;mask&quot;: [
+        &quot;3&quot;,
+        0
+      ]
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;06 · Visualize matte&quot;
+    }
+  },
+  &quot;9&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;1&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;07 · Base proof&quot;
+    }
+  },
+  &quot;10&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;8&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;08 · Matte proof&quot;
+    }
+  },
+  &quot;11&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;09 · Composite proof&quot;
+    }
+  },
+  &quot;12&quot;: {
+    &quot;class_type&quot;: &quot;ImageStitch&quot;,
+    &quot;inputs&quot;: {
+      &quot;image1&quot;: [
+        &quot;9&quot;,
+        0
+      ],
+      &quot;image2&quot;: [
+        &quot;10&quot;,
+        0
+      ],
+      &quot;direction&quot;: &quot;right&quot;,
+      &quot;match_image_size&quot;: false,
+      &quot;spacing_width&quot;: 8,
+      &quot;spacing_color&quot;: &quot;white&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;10 · Pair base and matte&quot;
+    }
+  },
+  &quot;13&quot;: {
+    &quot;class_type&quot;: &quot;ImageStitch&quot;,
+    &quot;inputs&quot;: {
+      &quot;image1&quot;: [
+        &quot;12&quot;,
+        0
+      ],
+      &quot;image2&quot;: [
+        &quot;11&quot;,
+        0
+      ],
+      &quot;direction&quot;: &quot;right&quot;,
+      &quot;match_image_size&quot;: false,
+      &quot;spacing_width&quot;: 8,
+      &quot;spacing_color&quot;: &quot;white&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;11 · Append composite&quot;
+    }
+  },
+  &quot;14&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;13&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-vela-review&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · review&quot;
+    }
+  }
+}
+</code></pre></details>
+        </details>
+        <noscript><p><a class="text-link" href="evidence/vela/review.png" ><span data-en="Base, matte and output" data-ru="Исходный слой, маска и результат">Base, matte and output</span></a></p></noscript>
+      </div>
+    </article>
+<article class="proof-study wrap" id="proof-pli" data-replay data-title="Pli / 02" data-protected="871578" data-rgb-sha="18d1cc8dc198670a8b2ad13a1c0c83dff9a1793c8abefd0b22301e42f7636c7f" data-changed="131844">
+      <div class="proof-visual">
+        <div class="proof-pane" data-layer="split" style="--wipe:48%;aspect-ratio:896/1120">
+          <div class="proof-result"><img src="evidence/pli/master.png" width="896" height="1120" alt="ComfyUI composite: Pli / 02" data-alt-en="ComfyUI composite: Pli / 02" data-alt-ru="Композит ComfyUI: Pli / 02" loading="lazy" decoding="async"></div>
+          <div class="proof-base"><img src="evidence/pli/base.png" width="896" height="1120" alt="Base plate: Pli / 02" data-alt-en="Base plate: Pli / 02" data-alt-ru="Исходный слой: Pli / 02" loading="lazy" decoding="async"></div>
+          <div class="proof-mask"><img src="evidence/pli/matte.png" width="896" height="1120" alt="White edit area on black: Pli / 02" data-alt-en="White edit area on black: Pli / 02" data-alt-ru="Белая область правки на чёрном фоне: Pli / 02" loading="lazy" decoding="async"></div>
+          <div class="scope-overlay" data-map-layer hidden>
+    <canvas width="1" height="1" tabindex="0" role="img"
+      aria-label="Pixel difference map. Tap or use the arrow keys to inspect a point. Shift moves ten pixels." data-label-en="Pixel difference map. Tap or use the arrow keys to inspect a point. Shift moves ten pixels." data-label-ru="Карта изменений. Коснитесь изображения или выберите пиксель стрелками. С клавишей Shift шаг составит десять пикселей."></canvas>
+    <i aria-hidden="true" data-reticle></i>
+  </div>
+          <i class="proof-seam" aria-hidden="true"><i></i></i>
+          <input class="js-only" type="range" min="0" max="100" step="1" value="48" aria-label="Compare base and composite: Pli / 02" data-label-en="Compare base and composite: Pli / 02" data-label-ru="Сравнить основу и результат: Pli / 02">
+        </div>
+        <div class="layer-buttons js-only" role="group" aria-label="Inspect layers" data-label-en="Inspect layers" data-label-ru="Посмотреть слои">
+          <button type="button" data-layer-choice="split" aria-pressed="true"><span data-en="Compare" data-ru="До / после">Compare</span></button><button type="button" data-layer-choice="base" aria-pressed="false"><span data-en="Base" data-ru="Основа">Base</span></button><button type="button" data-layer-choice="mask" aria-pressed="false"><span data-en="Matte" data-ru="Маска">Matte</span></button><button type="button" data-layer-choice="result" aria-pressed="false"><span data-en="Output" data-ru="Итог">Output</span></button><button type="button" data-layer-choice="changes" aria-pressed="false"><span data-en="Changes" data-ru="Изменения">Changes</span></button>
+        </div>
+        <section class="scope-readings" hidden data-sample-panel aria-label="RGB sample" data-label-en="RGB sample" data-label-ru="Проба RGB">
+    <p><span data-en="Amber marks pixels that changed. Red would flag a change outside the matte. Tap the map or use the arrow keys." data-ru="Янтарным отмечены изменённые пиксели. Красный означал бы правку вне маски. Коснитесь карты или используйте стрелки.">Amber marks pixels that changed. Red would flag a change outside the matte. Tap the map or use the arrow keys.</span></p>
+    <div class="probe-chips">
+      <button type="button" data-spot="pli" data-x="399" data-y="417" data-zone="held" aria-pressed="false"><span data-en="Clasp stone" data-ru="Камень застёжки">Clasp stone</span></button><button type="button" data-spot="pli" data-x="428" data-y="591" data-zone="edit" aria-pressed="false"><span data-en="Pleated satin" data-ru="Складка атласа">Pleated satin</span></button>
+    </div>
+    <div class="probe-values">
+      <figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="input"></canvas></div>
+        <figcaption><span data-en="Base" data-ru="Основа">Base</span> <b data-reading="input"></b></figcaption>
+      </figure><figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="matte"></canvas></div>
+        <figcaption><span data-en="Matte" data-ru="Маска">Matte</span> <b data-reading="matte"></b></figcaption>
+      </figure><figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="output"></canvas></div>
+        <figcaption><span data-en="Output" data-ru="Итог">Output</span> <b data-reading="output"></b></figcaption>
+      </figure>
+    </div>
+    <output class="sample-state" data-sample-state aria-live="polite"></output>
+  </section>
+      </div>
+      <div class="proof-copy">
+        <p class="eyebrow"><span data-en="Pli / 02 · CPU replay" data-ru="Pli / 02 · Проверка на CPU">Pli / 02 · CPU replay</span></p>
+        <h2><span data-en="Fabric color" data-ru="Цвет ткани">Fabric color</span></h2><p><span data-en="The satin mask excludes the stitched gold trim, clasp, mannequin and studio. The fold pattern comes from the same geometry." data-ru="Маска атласа защищает золотистую отделку, застёжку, манекен и студийный фон. Геометрия складок одинакова в обоих вариантах.">The satin mask excludes the stitched gold trim, clasp, mannequin and studio. The fold pattern comes from the same geometry.</span></p>
+        <dl class="audit-table">
+          <div><dt><span data-en="Master resolution" data-ru="Размер результата">Master resolution</span></dt><dd>896 × 1120</dd></div>
+          <div><dt><span data-en="Protected pixels" data-ru="Пикселей вне маски">Protected pixels</span></dt><dd><span data-en="871,578" data-ru="871 578">871,578</span></dd></div>
+          <div><dt><span data-en="Changes outside the matte" data-ru="Изменений вне маски">Changes outside the matte</span></dt><dd>0</dd></div>
+          <div><dt><span data-en="Changed pixels in the edit" data-ru="Изменено в области правки">Changed pixels in the edit</span></dt><dd><span data-en="131,844" data-ru="131 844">131,844</span></dd></div>
+          <div><dt><span data-en="Identical runs, no cache" data-ru="Совпадений без кэша">Identical runs, no cache</span></dt><dd>3 / 3</dd></div>
+        </dl>
+        <div class="proof-actions">
+          <button type="button" class="button js-only" data-check-rgb><span data-en="Inspect pixels" data-ru="Проверить пиксели">Inspect pixels</span></button>
+          <a class="text-link" href="case-pli.html" ><span data-en="View creative case" data-ru="Смотреть кейс">View creative case</span></a>
+        </div>
+        <p class="audit-note" role="status" aria-live="polite" data-check-result><span data-en="This checks the supplied PNGs locally. It does not send files or run a model." data-ru="Проверка готовых PNG проходит в браузере. Файлы никуда не отправляются, модель не запускается.">This checks the supplied PNGs locally. It does not send files or run a model.</span></p>
+        <details class="proof-details"><summary><span data-en="Graph &amp; files" data-ru="Граф и файлы">Graph &amp; files</span></summary>
+          <div class="proof-downloads">
+            <a class="text-link js-only" href="#wiring" ><span data-en="Trace nodes" data-ru="Разобрать связи">Trace nodes</span></a>
+            <a class="text-link" download href="evidence/pli/replay-pli.zip" data-no-campaign><span data-en="Replay kit" data-ru="Комплект для запуска">Replay kit</span> · ZIP 1.2 MB</a>
+            <a class="text-link" download href="canvas/pli.json" data-no-campaign><span data-en="Canvas JSON" data-ru="JSON холста">Canvas JSON</span></a>
+            <a class="text-link" download href="evidence/pli/graph-api.json" data-no-campaign>API JSON</a>
+            <a class="text-link" download href="evidence/pli/verified.json" data-no-campaign><span data-en="Checksums" data-ru="Контрольные суммы">Checksums</span></a>
+            <a class="text-link" download href="evidence/pli/README.md" data-no-campaign><span data-en="Instructions" data-ru="Инструкция">Instructions</span></a>
+            <a class="text-link" href="evidence/pli/master.png" data-no-campaign><span data-en="Master PNG" data-ru="Итоговый PNG">Master PNG</span></a>
+            <a class="text-link" href="evidence/pli/preview.png" data-no-campaign><span data-en="480 px preview" data-ru="Превью 480 px">480 px preview</span></a>
+            <a class="text-link" href="evidence/pli/review.png" data-no-campaign><span data-en="Review sheet" data-ru="Лист проверки">Review sheet</span></a>
+          </div>
+          <p><span data-en="For the visual editor, use the canvas JSON with the matching inputs from the ZIP. The API file is the measured request." data-ru="Для редактора нужен JSON холста и исходники из соответствующего ZIP. Запрос, который прошёл проверку, сохранён в формате API.">For the visual editor, use the canvas JSON with the matching inputs from the ZIP. The API file is the measured request.</span> <a class="text-link" download data-no-campaign href="canvas/README.md"><span data-en="How to load it" data-ru="Как открыть">How to load it</span></a></p>
+          <p><span data-en="Master RGB · SHA-256" data-ru="RGB результата · SHA-256">Master RGB · SHA-256</span></p><code>18d1cc8dc198670a8b2ad13a1c0c83dff9a1793c8abefd0b22301e42f7636c7f</code>
+          <details class="proof-source"><summary><span data-en="Read the API graph" data-ru="Посмотреть API-граф">Read the API graph</span></summary><pre tabindex="0"><code>{
+  &quot;1&quot;: {
+    &quot;class_type&quot;: &quot;LoadImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-pli-base.png&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;01 · Base plate&quot;
+    }
+  },
+  &quot;2&quot;: {
+    &quot;class_type&quot;: &quot;LoadImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-pli-revision.png&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;02 · Alternative plate&quot;
+    }
+  },
+  &quot;3&quot;: {
+    &quot;class_type&quot;: &quot;LoadImageMask&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-pli-mask.png&quot;,
+      &quot;channel&quot;: &quot;red&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;03 · Edit area (red channel)&quot;
+    }
+  },
+  &quot;4&quot;: {
+    &quot;class_type&quot;: &quot;ImageCompositeMasked&quot;,
+    &quot;inputs&quot;: {
+      &quot;destination&quot;: [
+        &quot;1&quot;,
+        0
+      ],
+      &quot;source&quot;: [
+        &quot;2&quot;,
+        0
+      ],
+      &quot;mask&quot;: [
+        &quot;3&quot;,
+        0
+      ],
+      &quot;x&quot;: 0,
+      &quot;y&quot;: 0,
+      &quot;resize_source&quot;: false
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;04 · Replace only inside matte&quot;
+    }
+  },
+  &quot;5&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-pli-master&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · master&quot;
+    }
+  },
+  &quot;6&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 480,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;05 · 480 px preview&quot;
+    }
+  },
+  &quot;7&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;6&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-pli-preview&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · preview&quot;
+    }
+  },
+  &quot;8&quot;: {
+    &quot;class_type&quot;: &quot;MaskToImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;mask&quot;: [
+        &quot;3&quot;,
+        0
+      ]
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;06 · Visualize matte&quot;
+    }
+  },
+  &quot;9&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;1&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;07 · Base proof&quot;
+    }
+  },
+  &quot;10&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;8&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;08 · Matte proof&quot;
+    }
+  },
+  &quot;11&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;09 · Composite proof&quot;
+    }
+  },
+  &quot;12&quot;: {
+    &quot;class_type&quot;: &quot;ImageStitch&quot;,
+    &quot;inputs&quot;: {
+      &quot;image1&quot;: [
+        &quot;9&quot;,
+        0
+      ],
+      &quot;image2&quot;: [
+        &quot;10&quot;,
+        0
+      ],
+      &quot;direction&quot;: &quot;right&quot;,
+      &quot;match_image_size&quot;: false,
+      &quot;spacing_width&quot;: 8,
+      &quot;spacing_color&quot;: &quot;white&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;10 · Pair base and matte&quot;
+    }
+  },
+  &quot;13&quot;: {
+    &quot;class_type&quot;: &quot;ImageStitch&quot;,
+    &quot;inputs&quot;: {
+      &quot;image1&quot;: [
+        &quot;12&quot;,
+        0
+      ],
+      &quot;image2&quot;: [
+        &quot;11&quot;,
+        0
+      ],
+      &quot;direction&quot;: &quot;right&quot;,
+      &quot;match_image_size&quot;: false,
+      &quot;spacing_width&quot;: 8,
+      &quot;spacing_color&quot;: &quot;white&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;11 · Append composite&quot;
+    }
+  },
+  &quot;14&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;13&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-pli-review&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · review&quot;
+    }
+  }
+}
+</code></pre></details>
+        </details>
+        <noscript><p><a class="text-link" href="evidence/pli/review.png" ><span data-en="Base, matte and output" data-ru="Исходный слой, маска и результат">Base, matte and output</span></a></p></noscript>
+      </div>
+    </article>
+<article class="proof-study wrap" id="proof-pli-clasp" data-replay data-title="Pli · 02-B" data-protected="870102" data-rgb-sha="351c0e9ea0c42b395f6543a94a601c5361895fc8e6826bb1047f0b1eb69f0f7b" data-changed="121542">
+      <div class="proof-visual">
+        <div class="proof-pane" data-layer="split" style="--wipe:25%;aspect-ratio:896/1120">
+          <div class="proof-result"><img src="evidence/pli-clasp/master.png" width="896" height="1120" alt="ComfyUI composite: Pli · 02-B" data-alt-en="ComfyUI composite: Pli · 02-B" data-alt-ru="Композит ComfyUI: Pli · 02-B" loading="lazy" decoding="async"></div>
+          <div class="proof-base"><img src="evidence/pli-clasp/base.png" width="896" height="1120" alt="Base plate: Pli · 02-B" data-alt-en="Base plate: Pli · 02-B" data-alt-ru="Исходный слой: Pli · 02-B" loading="lazy" decoding="async"></div>
+          <div class="proof-mask"><img src="evidence/pli-clasp/matte.png" width="896" height="1120" alt="White edit area on black: Pli · 02-B" data-alt-en="White edit area on black: Pli · 02-B" data-alt-ru="Белая область правки на чёрном фоне: Pli · 02-B" loading="lazy" decoding="async"></div>
+          <div class="scope-overlay" data-map-layer hidden>
+    <canvas width="1" height="1" tabindex="0" role="img"
+      aria-label="Pixel difference map. Tap or use the arrow keys to inspect a point. Shift moves ten pixels." data-label-en="Pixel difference map. Tap or use the arrow keys to inspect a point. Shift moves ten pixels." data-label-ru="Карта изменений. Коснитесь изображения или выберите пиксель стрелками. С клавишей Shift шаг составит десять пикселей."></canvas>
+    <i aria-hidden="true" data-reticle></i>
+  </div>
+          <i class="proof-seam" aria-hidden="true"><i></i></i>
+          <input class="js-only" type="range" min="0" max="100" step="1" value="25" aria-label="Compare base and composite: Pli · 02-B" data-label-en="Compare base and composite: Pli · 02-B" data-label-ru="Сравнить основу и результат: Pli · 02-B">
+        </div>
+        <div class="layer-buttons js-only" role="group" aria-label="Inspect layers" data-label-en="Inspect layers" data-label-ru="Посмотреть слои">
+          <button type="button" data-layer-choice="split" aria-pressed="true"><span data-en="Compare" data-ru="До / после">Compare</span></button><button type="button" data-layer-choice="base" aria-pressed="false"><span data-en="Base" data-ru="Основа">Base</span></button><button type="button" data-layer-choice="mask" aria-pressed="false"><span data-en="Matte" data-ru="Маска">Matte</span></button><button type="button" data-layer-choice="result" aria-pressed="false"><span data-en="Output" data-ru="Итог">Output</span></button><button type="button" data-layer-choice="changes" aria-pressed="false"><span data-en="Changes" data-ru="Изменения">Changes</span></button>
+        </div>
+        <section class="scope-readings" hidden data-sample-panel aria-label="RGB sample" data-label-en="RGB sample" data-label-ru="Проба RGB">
+    <p><span data-en="Amber marks pixels that changed. Red would flag a change outside the matte. Tap the map or use the arrow keys." data-ru="Янтарным отмечены изменённые пиксели. Красный означал бы правку вне маски. Коснитесь карты или используйте стрелки.">Amber marks pixels that changed. Red would flag a change outside the matte. Tap the map or use the arrow keys.</span></p>
+    <div class="probe-chips">
+      <button type="button" data-spot="pli-clasp" data-x="473" data-y="562" data-zone="held" aria-pressed="false"><span data-en="Belt under the clasp" data-ru="Пояс в просвете">Belt under the clasp</span></button><button type="button" data-spot="pli-clasp" data-x="340" data-y="596" data-zone="edit" aria-pressed="false"><span data-en="Clasp stone" data-ru="Камень застёжки">Clasp stone</span></button>
+    </div>
+    <div class="probe-values">
+      <figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="input"></canvas></div>
+        <figcaption><span data-en="Base" data-ru="Основа">Base</span> <b data-reading="input"></b></figcaption>
+      </figure><figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="matte"></canvas></div>
+        <figcaption><span data-en="Matte" data-ru="Маска">Matte</span> <b data-reading="matte"></b></figcaption>
+      </figure><figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="output"></canvas></div>
+        <figcaption><span data-en="Output" data-ru="Итог">Output</span> <b data-reading="output"></b></figcaption>
+      </figure>
+    </div>
+    <output class="sample-state" data-sample-state aria-live="polite"></output>
+  </section>
+      </div>
+      <div class="proof-copy">
+        <p class="eyebrow"><span data-en="Pli · 02-B · CPU replay" data-ru="Pli · 02-B · Проверка на CPU">Pli · 02-B · CPU replay</span></p>
+        <h2><span data-en="Gilt clasp" data-ru="Золотистая застёжка">Gilt clasp</span></h2><p><span data-en="A removable clasp is added to the pleated waistband. The expanded mask includes the local contact shadow so the new hardware sits against the fabric." data-ru="На драпированный пояс добавляется съёмная застёжка. Расширенная маска захватывает контактную тень, чтобы фурнитура естественно легла на ткань.">A removable clasp is added to the pleated waistband. The expanded mask includes the local contact shadow so the new hardware sits against the fabric.</span></p>
+        <dl class="audit-table">
+          <div><dt><span data-en="Master resolution" data-ru="Размер результата">Master resolution</span></dt><dd>896 × 1120</dd></div>
+          <div><dt><span data-en="Protected pixels" data-ru="Пикселей вне маски">Protected pixels</span></dt><dd><span data-en="870,102" data-ru="870 102">870,102</span></dd></div>
+          <div><dt><span data-en="Changes outside the matte" data-ru="Изменений вне маски">Changes outside the matte</span></dt><dd>0</dd></div>
+          <div><dt><span data-en="Changed pixels in the edit" data-ru="Изменено в области правки">Changed pixels in the edit</span></dt><dd><span data-en="121,542" data-ru="121 542">121,542</span></dd></div>
+          <div><dt><span data-en="Identical runs, no cache" data-ru="Совпадений без кэша">Identical runs, no cache</span></dt><dd>3 / 3</dd></div>
+        </dl>
+        <div class="proof-actions">
+          <button type="button" class="button js-only" data-check-rgb><span data-en="Inspect pixels" data-ru="Проверить пиксели">Inspect pixels</span></button>
+          <a class="text-link" href="case-pli.html" ><span data-en="View creative case" data-ru="Смотреть кейс">View creative case</span></a>
+        </div>
+        <p class="audit-note" role="status" aria-live="polite" data-check-result><span data-en="This checks the supplied PNGs locally. It does not send files or run a model." data-ru="Проверка готовых PNG проходит в браузере. Файлы никуда не отправляются, модель не запускается.">This checks the supplied PNGs locally. It does not send files or run a model.</span></p>
+        <details class="proof-details"><summary><span data-en="Graph &amp; files" data-ru="Граф и файлы">Graph &amp; files</span></summary>
+          <div class="proof-downloads">
+            <a class="text-link js-only" href="#wiring" ><span data-en="Trace nodes" data-ru="Разобрать связи">Trace nodes</span></a>
+            <a class="text-link" download href="evidence/pli-clasp/replay-pli-clasp.zip" data-no-campaign><span data-en="Replay kit" data-ru="Комплект для запуска">Replay kit</span> · ZIP 1.7 MB</a>
+            <a class="text-link" download href="canvas/pli-clasp.json" data-no-campaign><span data-en="Canvas JSON" data-ru="JSON холста">Canvas JSON</span></a>
+            <a class="text-link" download href="evidence/pli-clasp/graph-api.json" data-no-campaign>API JSON</a>
+            <a class="text-link" download href="evidence/pli-clasp/verified.json" data-no-campaign><span data-en="Checksums" data-ru="Контрольные суммы">Checksums</span></a>
+            <a class="text-link" download href="evidence/pli-clasp/README.md" data-no-campaign><span data-en="Instructions" data-ru="Инструкция">Instructions</span></a>
+            <a class="text-link" href="evidence/pli-clasp/master.png" data-no-campaign><span data-en="Master PNG" data-ru="Итоговый PNG">Master PNG</span></a>
+            <a class="text-link" href="evidence/pli-clasp/preview.png" data-no-campaign><span data-en="480 px preview" data-ru="Превью 480 px">480 px preview</span></a>
+            <a class="text-link" href="evidence/pli-clasp/review.png" data-no-campaign><span data-en="Review sheet" data-ru="Лист проверки">Review sheet</span></a>
+          </div>
+          <p><span data-en="For the visual editor, use the canvas JSON with the matching inputs from the ZIP. The API file is the measured request." data-ru="Для редактора нужен JSON холста и исходники из соответствующего ZIP. Запрос, который прошёл проверку, сохранён в формате API.">For the visual editor, use the canvas JSON with the matching inputs from the ZIP. The API file is the measured request.</span> <a class="text-link" download data-no-campaign href="canvas/README.md"><span data-en="How to load it" data-ru="Как открыть">How to load it</span></a></p>
+          <p><span data-en="Master RGB · SHA-256" data-ru="RGB результата · SHA-256">Master RGB · SHA-256</span></p><code>351c0e9ea0c42b395f6543a94a601c5361895fc8e6826bb1047f0b1eb69f0f7b</code>
+          <details class="proof-source"><summary><span data-en="Read the API graph" data-ru="Посмотреть API-граф">Read the API graph</span></summary><pre tabindex="0"><code>{
+  &quot;1&quot;: {
+    &quot;class_type&quot;: &quot;LoadImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-pli-clasp-base.png&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;01 · Base plate&quot;
+    }
+  },
+  &quot;2&quot;: {
+    &quot;class_type&quot;: &quot;LoadImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-pli-clasp-revision.png&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;02 · Alternative plate&quot;
+    }
+  },
+  &quot;3&quot;: {
+    &quot;class_type&quot;: &quot;LoadImageMask&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-pli-clasp-mask.png&quot;,
+      &quot;channel&quot;: &quot;red&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;03 · Edit area (red channel)&quot;
+    }
+  },
+  &quot;4&quot;: {
+    &quot;class_type&quot;: &quot;ImageCompositeMasked&quot;,
+    &quot;inputs&quot;: {
+      &quot;destination&quot;: [
+        &quot;1&quot;,
+        0
+      ],
+      &quot;source&quot;: [
+        &quot;2&quot;,
+        0
+      ],
+      &quot;mask&quot;: [
+        &quot;3&quot;,
+        0
+      ],
+      &quot;x&quot;: 0,
+      &quot;y&quot;: 0,
+      &quot;resize_source&quot;: false
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;04 · Replace only inside matte&quot;
+    }
+  },
+  &quot;5&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-pli-clasp-master&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · master&quot;
+    }
+  },
+  &quot;6&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 480,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;05 · 480 px preview&quot;
+    }
+  },
+  &quot;7&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;6&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-pli-clasp-preview&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · preview&quot;
+    }
+  },
+  &quot;8&quot;: {
+    &quot;class_type&quot;: &quot;MaskToImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;mask&quot;: [
+        &quot;3&quot;,
+        0
+      ]
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;06 · Visualize matte&quot;
+    }
+  },
+  &quot;9&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;1&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;07 · Base proof&quot;
+    }
+  },
+  &quot;10&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;8&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;08 · Matte proof&quot;
+    }
+  },
+  &quot;11&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;09 · Composite proof&quot;
+    }
+  },
+  &quot;12&quot;: {
+    &quot;class_type&quot;: &quot;ImageStitch&quot;,
+    &quot;inputs&quot;: {
+      &quot;image1&quot;: [
+        &quot;9&quot;,
+        0
+      ],
+      &quot;image2&quot;: [
+        &quot;10&quot;,
+        0
+      ],
+      &quot;direction&quot;: &quot;right&quot;,
+      &quot;match_image_size&quot;: false,
+      &quot;spacing_width&quot;: 8,
+      &quot;spacing_color&quot;: &quot;white&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;10 · Pair base and matte&quot;
+    }
+  },
+  &quot;13&quot;: {
+    &quot;class_type&quot;: &quot;ImageStitch&quot;,
+    &quot;inputs&quot;: {
+      &quot;image1&quot;: [
+        &quot;12&quot;,
+        0
+      ],
+      &quot;image2&quot;: [
+        &quot;11&quot;,
+        0
+      ],
+      &quot;direction&quot;: &quot;right&quot;,
+      &quot;match_image_size&quot;: false,
+      &quot;spacing_width&quot;: 8,
+      &quot;spacing_color&quot;: &quot;white&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;11 · Append composite&quot;
+    }
+  },
+  &quot;14&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;13&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-pli-clasp-review&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · review&quot;
+    }
+  }
+}
+</code></pre></details>
+        </details>
+        <noscript><p><a class="text-link" href="evidence/pli-clasp/review.png" ><span data-en="Base, matte and output" data-ru="Исходный слой, маска и результат">Base, matte and output</span></a></p></noscript>
+      </div>
+    </article>
+<article class="proof-study wrap" id="proof-orelle" data-replay data-title="Orelle / 08" data-protected="1830804" data-rgb-sha="3e2c34693908edc379441610cdde13e97a91923004c3fcac4189e143f39f21dd" data-changed="652775">
+      <div class="proof-visual">
+        <div class="proof-pane" data-layer="split" style="--wipe:48%;aspect-ratio:1440/1800">
+          <div class="proof-result"><img src="evidence/orelle/master.png" width="1440" height="1800" alt="ComfyUI composite: Orelle / 08" data-alt-en="ComfyUI composite: Orelle / 08" data-alt-ru="Композит ComfyUI: Orelle / 08" loading="lazy" decoding="async"></div>
+          <div class="proof-base"><img src="evidence/orelle/base.png" width="1440" height="1800" alt="Base plate: Orelle / 08" data-alt-en="Base plate: Orelle / 08" data-alt-ru="Исходный слой: Orelle / 08" loading="lazy" decoding="async"></div>
+          <div class="proof-mask"><img src="evidence/orelle/matte.png" width="1440" height="1800" alt="White edit area on black: Orelle / 08" data-alt-en="White edit area on black: Orelle / 08" data-alt-ru="Белая область правки на чёрном фоне: Orelle / 08" loading="lazy" decoding="async"></div>
+          <div class="scope-overlay" data-map-layer hidden>
+    <canvas width="1" height="1" tabindex="0" role="img"
+      aria-label="Pixel difference map. Tap or use the arrow keys to inspect a point. Shift moves ten pixels." data-label-en="Pixel difference map. Tap or use the arrow keys to inspect a point. Shift moves ten pixels." data-label-ru="Карта изменений. Коснитесь изображения или выберите пиксель стрелками. С клавишей Shift шаг составит десять пикселей."></canvas>
+    <i aria-hidden="true" data-reticle></i>
+  </div>
+          <i class="proof-seam" aria-hidden="true"><i></i></i>
+          <input class="js-only" type="range" min="0" max="100" step="1" value="48" aria-label="Compare base and composite: Orelle / 08" data-label-en="Compare base and composite: Orelle / 08" data-label-ru="Сравнить основу и результат: Orelle / 08">
+        </div>
+        <div class="layer-buttons js-only" role="group" aria-label="Inspect layers" data-label-en="Inspect layers" data-label-ru="Посмотреть слои">
+          <button type="button" data-layer-choice="split" aria-pressed="true"><span data-en="Compare" data-ru="До / после">Compare</span></button><button type="button" data-layer-choice="base" aria-pressed="false"><span data-en="Base" data-ru="Основа">Base</span></button><button type="button" data-layer-choice="mask" aria-pressed="false"><span data-en="Matte" data-ru="Маска">Matte</span></button><button type="button" data-layer-choice="result" aria-pressed="false"><span data-en="Output" data-ru="Итог">Output</span></button><button type="button" data-layer-choice="changes" aria-pressed="false"><span data-en="Changes" data-ru="Изменения">Changes</span></button>
+        </div>
+        <section class="scope-readings" hidden data-sample-panel aria-label="RGB sample" data-label-en="RGB sample" data-label-ru="Проба RGB">
+    <p><span data-en="Amber marks pixels that changed. Red would flag a change outside the matte. Tap the map or use the arrow keys." data-ru="Янтарным отмечены изменённые пиксели. Красный означал бы правку вне маски. Коснитесь карты или используйте стрелки.">Amber marks pixels that changed. Red would flag a change outside the matte. Tap the map or use the arrow keys.</span></p>
+    <div class="probe-chips">
+      <button type="button" data-spot="orelle" data-x="623" data-y="1073" data-zone="held" aria-pressed="false"><span data-en="Printed letter" data-ru="Буква на этикетке">Printed letter</span></button><button type="button" data-spot="orelle" data-x="1040" data-y="1199" data-zone="edit" aria-pressed="false"><span data-en="Tinted glass" data-ru="Цвет стекла">Tinted glass</span></button>
+    </div>
+    <div class="probe-values">
+      <figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="input"></canvas></div>
+        <figcaption><span data-en="Base" data-ru="Основа">Base</span> <b data-reading="input"></b></figcaption>
+      </figure><figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="matte"></canvas></div>
+        <figcaption><span data-en="Matte" data-ru="Маска">Matte</span> <b data-reading="matte"></b></figcaption>
+      </figure><figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="output"></canvas></div>
+        <figcaption><span data-en="Output" data-ru="Итог">Output</span> <b data-reading="output"></b></figcaption>
+      </figure>
+    </div>
+    <output class="sample-state" data-sample-state aria-live="polite"></output>
+  </section>
+      </div>
+      <div class="proof-copy">
+        <p class="eyebrow"><span data-en="Orelle / 08 · CPU replay" data-ru="Orelle / 08 · Проверка на CPU">Orelle / 08 · CPU replay</span></p>
+        <h2><span data-en="Liquid tint" data-ru="Цвет парфюма">Liquid tint</span></h2><p><span data-en="Two versions of a fragrance bottle from one camera. A matte constrains the shift from amber to garnet without tinting the set." data-ru="Два варианта флакона при неизменном ракурсе. Маска ограничивает смену оттенка с янтарного на гранатовый, не затрагивая фон.">Two versions of a fragrance bottle from one camera. A matte constrains the shift from amber to garnet without tinting the set.</span></p>
+        <dl class="audit-table">
+          <div><dt><span data-en="Master resolution" data-ru="Размер результата">Master resolution</span></dt><dd>1440 × 1800</dd></div>
+          <div><dt><span data-en="Protected pixels" data-ru="Пикселей вне маски">Protected pixels</span></dt><dd><span data-en="1,830,804" data-ru="1 830 804">1,830,804</span></dd></div>
+          <div><dt><span data-en="Changes outside the matte" data-ru="Изменений вне маски">Changes outside the matte</span></dt><dd>0</dd></div>
+          <div><dt><span data-en="Changed pixels in the edit" data-ru="Изменено в области правки">Changed pixels in the edit</span></dt><dd><span data-en="652,775" data-ru="652 775">652,775</span></dd></div>
+          <div><dt><span data-en="Identical runs, no cache" data-ru="Совпадений без кэша">Identical runs, no cache</span></dt><dd>3 / 3</dd></div>
+        </dl>
+        <div class="proof-actions">
+          <button type="button" class="button js-only" data-check-rgb><span data-en="Inspect pixels" data-ru="Проверить пиксели">Inspect pixels</span></button>
+          <a class="text-link" href="case-orelle.html" ><span data-en="View creative case" data-ru="Смотреть кейс">View creative case</span></a>
+        </div>
+        <p class="audit-note" role="status" aria-live="polite" data-check-result><span data-en="This checks the supplied PNGs locally. It does not send files or run a model." data-ru="Проверка готовых PNG проходит в браузере. Файлы никуда не отправляются, модель не запускается.">This checks the supplied PNGs locally. It does not send files or run a model.</span></p>
+        <details class="proof-details"><summary><span data-en="Graph &amp; files" data-ru="Граф и файлы">Graph &amp; files</span></summary>
+          <div class="proof-downloads">
+            <a class="text-link js-only" href="#wiring" ><span data-en="Trace nodes" data-ru="Разобрать связи">Trace nodes</span></a>
+            <a class="text-link" download href="evidence/orelle/replay-orelle.zip" data-no-campaign><span data-en="Replay kit" data-ru="Комплект для запуска">Replay kit</span> · ZIP 5.0 MB</a>
+            <a class="text-link" download href="canvas/orelle.json" data-no-campaign><span data-en="Canvas JSON" data-ru="JSON холста">Canvas JSON</span></a>
+            <a class="text-link" download href="evidence/orelle/graph-api.json" data-no-campaign>API JSON</a>
+            <a class="text-link" download href="evidence/orelle/verified.json" data-no-campaign><span data-en="Checksums" data-ru="Контрольные суммы">Checksums</span></a>
+            <a class="text-link" download href="evidence/orelle/README.md" data-no-campaign><span data-en="Instructions" data-ru="Инструкция">Instructions</span></a>
+            <a class="text-link" href="evidence/orelle/master.png" data-no-campaign><span data-en="Master PNG" data-ru="Итоговый PNG">Master PNG</span></a>
+            <a class="text-link" href="evidence/orelle/preview.png" data-no-campaign><span data-en="480 px preview" data-ru="Превью 480 px">480 px preview</span></a>
+            <a class="text-link" href="evidence/orelle/review.png" data-no-campaign><span data-en="Review sheet" data-ru="Лист проверки">Review sheet</span></a>
+          </div>
+          <p><span data-en="For the visual editor, use the canvas JSON with the matching inputs from the ZIP. The API file is the measured request." data-ru="Для редактора нужен JSON холста и исходники из соответствующего ZIP. Запрос, который прошёл проверку, сохранён в формате API.">For the visual editor, use the canvas JSON with the matching inputs from the ZIP. The API file is the measured request.</span> <a class="text-link" download data-no-campaign href="canvas/README.md"><span data-en="How to load it" data-ru="Как открыть">How to load it</span></a></p>
+          <p><span data-en="Master RGB · SHA-256" data-ru="RGB результата · SHA-256">Master RGB · SHA-256</span></p><code>3e2c34693908edc379441610cdde13e97a91923004c3fcac4189e143f39f21dd</code>
+          <details class="proof-source"><summary><span data-en="Read the API graph" data-ru="Посмотреть API-граф">Read the API graph</span></summary><pre tabindex="0"><code>{
+  &quot;1&quot;: {
+    &quot;class_type&quot;: &quot;LoadImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-orelle-base.png&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;01 · Base plate&quot;
+    }
+  },
+  &quot;2&quot;: {
+    &quot;class_type&quot;: &quot;LoadImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-orelle-revision.png&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;02 · Alternative plate&quot;
+    }
+  },
+  &quot;3&quot;: {
+    &quot;class_type&quot;: &quot;LoadImageMask&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-orelle-mask.png&quot;,
+      &quot;channel&quot;: &quot;red&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;03 · Edit area (red channel)&quot;
+    }
+  },
+  &quot;4&quot;: {
+    &quot;class_type&quot;: &quot;ImageCompositeMasked&quot;,
+    &quot;inputs&quot;: {
+      &quot;destination&quot;: [
+        &quot;1&quot;,
+        0
+      ],
+      &quot;source&quot;: [
+        &quot;2&quot;,
+        0
+      ],
+      &quot;mask&quot;: [
+        &quot;3&quot;,
+        0
+      ],
+      &quot;x&quot;: 0,
+      &quot;y&quot;: 0,
+      &quot;resize_source&quot;: false
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;04 · Replace only inside matte&quot;
+    }
+  },
+  &quot;5&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-orelle-master&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · master&quot;
+    }
+  },
+  &quot;6&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 480,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;05 · 480 px preview&quot;
+    }
+  },
+  &quot;7&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;6&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-orelle-preview&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · preview&quot;
+    }
+  },
+  &quot;8&quot;: {
+    &quot;class_type&quot;: &quot;MaskToImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;mask&quot;: [
+        &quot;3&quot;,
+        0
+      ]
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;06 · Visualize matte&quot;
+    }
+  },
+  &quot;9&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;1&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;07 · Base proof&quot;
+    }
+  },
+  &quot;10&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;8&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;08 · Matte proof&quot;
+    }
+  },
+  &quot;11&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;09 · Composite proof&quot;
+    }
+  },
+  &quot;12&quot;: {
+    &quot;class_type&quot;: &quot;ImageStitch&quot;,
+    &quot;inputs&quot;: {
+      &quot;image1&quot;: [
+        &quot;9&quot;,
+        0
+      ],
+      &quot;image2&quot;: [
+        &quot;10&quot;,
+        0
+      ],
+      &quot;direction&quot;: &quot;right&quot;,
+      &quot;match_image_size&quot;: false,
+      &quot;spacing_width&quot;: 8,
+      &quot;spacing_color&quot;: &quot;white&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;10 · Pair base and matte&quot;
+    }
+  },
+  &quot;13&quot;: {
+    &quot;class_type&quot;: &quot;ImageStitch&quot;,
+    &quot;inputs&quot;: {
+      &quot;image1&quot;: [
+        &quot;12&quot;,
+        0
+      ],
+      &quot;image2&quot;: [
+        &quot;11&quot;,
+        0
+      ],
+      &quot;direction&quot;: &quot;right&quot;,
+      &quot;match_image_size&quot;: false,
+      &quot;spacing_width&quot;: 8,
+      &quot;spacing_color&quot;: &quot;white&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;11 · Append composite&quot;
+    }
+  },
+  &quot;14&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;13&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-orelle-review&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · review&quot;
+    }
+  }
+}
+</code></pre></details>
+        </details>
+        <noscript><p><a class="text-link" href="evidence/orelle/review.png" ><span data-en="Base, matte and output" data-ru="Исходный слой, маска и результат">Base, matte and output</span></a></p></noscript>
+      </div>
+    </article>
+<article class="proof-study wrap" id="proof-vyra-sleeve" data-replay data-title="Vyra · Label" data-protected="1544986" data-rgb-sha="129824c51494ff3aba3694c46111b517378665a6fcdef5a4be36a385e733a19e" data-changed="502565">
+      <div class="proof-visual">
+        <div class="proof-pane" data-layer="split" style="--wipe:48%;aspect-ratio:1280/1600">
+          <div class="proof-result"><img src="evidence/vyra-sleeve/master.png" width="1280" height="1600" alt="ComfyUI composite: Vyra · Label" data-alt-en="ComfyUI composite: Vyra · Label" data-alt-ru="Композит ComfyUI: Vyra · Label" loading="lazy" decoding="async"></div>
+          <div class="proof-base"><img src="evidence/vyra-sleeve/base.png" width="1280" height="1600" alt="Base plate: Vyra · Label" data-alt-en="Base plate: Vyra · Label" data-alt-ru="Исходный слой: Vyra · Label" loading="lazy" decoding="async"></div>
+          <div class="proof-mask"><img src="evidence/vyra-sleeve/matte.png" width="1280" height="1600" alt="White edit area on black: Vyra · Label" data-alt-en="White edit area on black: Vyra · Label" data-alt-ru="Белая область правки на чёрном фоне: Vyra · Label" loading="lazy" decoding="async"></div>
+          <div class="scope-overlay" data-map-layer hidden>
+    <canvas width="1" height="1" tabindex="0" role="img"
+      aria-label="Pixel difference map. Tap or use the arrow keys to inspect a point. Shift moves ten pixels." data-label-en="Pixel difference map. Tap or use the arrow keys to inspect a point. Shift moves ten pixels." data-label-ru="Карта изменений. Коснитесь изображения или выберите пиксель стрелками. С клавишей Shift шаг составит десять пикселей."></canvas>
+    <i aria-hidden="true" data-reticle></i>
+  </div>
+          <i class="proof-seam" aria-hidden="true"><i></i></i>
+          <input class="js-only" type="range" min="0" max="100" step="1" value="48" aria-label="Compare base and composite: Vyra · Label" data-label-en="Compare base and composite: Vyra · Label" data-label-ru="Сравнить основу и результат: Vyra · Label">
+        </div>
+        <div class="layer-buttons js-only" role="group" aria-label="Inspect layers" data-label-en="Inspect layers" data-label-ru="Посмотреть слои">
+          <button type="button" data-layer-choice="split" aria-pressed="true"><span data-en="Compare" data-ru="До / после">Compare</span></button><button type="button" data-layer-choice="base" aria-pressed="false"><span data-en="Base" data-ru="Основа">Base</span></button><button type="button" data-layer-choice="mask" aria-pressed="false"><span data-en="Matte" data-ru="Маска">Matte</span></button><button type="button" data-layer-choice="result" aria-pressed="false"><span data-en="Output" data-ru="Итог">Output</span></button><button type="button" data-layer-choice="changes" aria-pressed="false"><span data-en="Changes" data-ru="Изменения">Changes</span></button>
+        </div>
+        <section class="scope-readings" hidden data-sample-panel aria-label="RGB sample" data-label-en="RGB sample" data-label-ru="Проба RGB">
+    <p><span data-en="Amber marks pixels that changed. Red would flag a change outside the matte. Tap the map or use the arrow keys." data-ru="Янтарным отмечены изменённые пиксели. Красный означал бы правку вне маски. Коснитесь карты или используйте стрелки.">Amber marks pixels that changed. Red would flag a change outside the matte. Tap the map or use the arrow keys.</span></p>
+    <div class="probe-chips">
+      <button type="button" data-spot="vyra-sleeve" data-x="675" data-y="230" data-zone="held" aria-pressed="false"><span data-en="Metal rim" data-ru="Край крышки">Metal rim</span></button><button type="button" data-spot="vyra-sleeve" data-x="675" data-y="771" data-zone="edit" aria-pressed="false"><span data-en="Can lettering" data-ru="Надпись на банке">Can lettering</span></button>
+    </div>
+    <div class="probe-values">
+      <figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="input"></canvas></div>
+        <figcaption><span data-en="Base" data-ru="Основа">Base</span> <b data-reading="input"></b></figcaption>
+      </figure><figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="matte"></canvas></div>
+        <figcaption><span data-en="Matte" data-ru="Маска">Matte</span> <b data-reading="matte"></b></figcaption>
+      </figure><figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="output"></canvas></div>
+        <figcaption><span data-en="Output" data-ru="Итог">Output</span> <b data-reading="output"></b></figcaption>
+      </figure>
+    </div>
+    <output class="sample-state" data-sample-state aria-live="polite"></output>
+  </section>
+      </div>
+      <div class="proof-copy">
+        <p class="eyebrow"><span data-en="Vyra · Label · CPU replay" data-ru="Vyra · Label · Проверка на CPU">Vyra · Label · CPU replay</span></p>
+        <h2><span data-en="Print area only" data-ru="Только этикетка">Print area only</span></h2><p><span data-en="Two Blender cans were composited over one neutral set in ComfyUI. A tighter print mask admits the peach artwork without changing the metal or background. This differs from the physically relit studio views." data-ru="Две банки из Blender помещены на один нейтральный фон в ComfyUI. Узкая маска печати позволяет заменить рисунок на персиковый, не меняя металл и фон. Это отдельная проверка, а не физический пересчёт отражений.">Two Blender cans were composited over one neutral set in ComfyUI. A tighter print mask admits the peach artwork without changing the metal or background. This differs from the physically relit studio views.</span></p>
+        <dl class="audit-table">
+          <div><dt><span data-en="Master resolution" data-ru="Размер результата">Master resolution</span></dt><dd>1280 × 1600</dd></div>
+          <div><dt><span data-en="Protected pixels" data-ru="Пикселей вне маски">Protected pixels</span></dt><dd><span data-en="1,544,986" data-ru="1 544 986">1,544,986</span></dd></div>
+          <div><dt><span data-en="Changes outside the matte" data-ru="Изменений вне маски">Changes outside the matte</span></dt><dd>0</dd></div>
+          <div><dt><span data-en="Changed pixels in the edit" data-ru="Изменено в области правки">Changed pixels in the edit</span></dt><dd><span data-en="502,565" data-ru="502 565">502,565</span></dd></div>
+          <div><dt><span data-en="Identical runs, no cache" data-ru="Совпадений без кэша">Identical runs, no cache</span></dt><dd>3 / 3</dd></div>
+        </dl>
+        <div class="proof-actions">
+          <button type="button" class="button js-only" data-check-rgb><span data-en="Inspect pixels" data-ru="Проверить пиксели">Inspect pixels</span></button>
+          <a class="text-link" href="case-vyra.html" ><span data-en="View creative case" data-ru="Смотреть кейс">View creative case</span></a>
+        </div>
+        <p class="audit-note" role="status" aria-live="polite" data-check-result><span data-en="This checks the supplied PNGs locally. It does not send files or run a model." data-ru="Проверка готовых PNG проходит в браузере. Файлы никуда не отправляются, модель не запускается.">This checks the supplied PNGs locally. It does not send files or run a model.</span></p>
+        <details class="proof-details"><summary><span data-en="Graph &amp; files" data-ru="Граф и файлы">Graph &amp; files</span></summary>
+          <div class="proof-downloads">
+            <a class="text-link js-only" href="#wiring" ><span data-en="Trace nodes" data-ru="Разобрать связи">Trace nodes</span></a>
+            <a class="text-link" download href="evidence/vyra-sleeve/replay-vyra-sleeve.zip" data-no-campaign><span data-en="Replay kit" data-ru="Комплект для запуска">Replay kit</span> · ZIP 1.9 MB</a>
+            <a class="text-link" download href="canvas/vyra-sleeve.json" data-no-campaign><span data-en="Canvas JSON" data-ru="JSON холста">Canvas JSON</span></a>
+            <a class="text-link" download href="evidence/vyra-sleeve/graph-api.json" data-no-campaign>API JSON</a>
+            <a class="text-link" download href="evidence/vyra-sleeve/verified.json" data-no-campaign><span data-en="Checksums" data-ru="Контрольные суммы">Checksums</span></a>
+            <a class="text-link" download href="evidence/vyra-sleeve/README.md" data-no-campaign><span data-en="Instructions" data-ru="Инструкция">Instructions</span></a>
+            <a class="text-link" href="evidence/vyra-sleeve/master.png" data-no-campaign><span data-en="Master PNG" data-ru="Итоговый PNG">Master PNG</span></a>
+            <a class="text-link" href="evidence/vyra-sleeve/preview.png" data-no-campaign><span data-en="480 px preview" data-ru="Превью 480 px">480 px preview</span></a>
+            <a class="text-link" href="evidence/vyra-sleeve/review.png" data-no-campaign><span data-en="Review sheet" data-ru="Лист проверки">Review sheet</span></a>
+          </div>
+          <p><span data-en="For the visual editor, use the canvas JSON with the matching inputs from the ZIP. The API file is the measured request." data-ru="Для редактора нужен JSON холста и исходники из соответствующего ZIP. Запрос, который прошёл проверку, сохранён в формате API.">For the visual editor, use the canvas JSON with the matching inputs from the ZIP. The API file is the measured request.</span> <a class="text-link" download data-no-campaign href="canvas/README.md"><span data-en="How to load it" data-ru="Как открыть">How to load it</span></a></p>
+          <p><span data-en="Master RGB · SHA-256" data-ru="RGB результата · SHA-256">Master RGB · SHA-256</span></p><code>129824c51494ff3aba3694c46111b517378665a6fcdef5a4be36a385e733a19e</code>
+          <details class="proof-source"><summary><span data-en="Read the API graph" data-ru="Посмотреть API-граф">Read the API graph</span></summary><pre tabindex="0"><code>{
+  &quot;1&quot;: {
+    &quot;class_type&quot;: &quot;LoadImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-vyra-sleeve-base.png&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;01 · Base plate&quot;
+    }
+  },
+  &quot;2&quot;: {
+    &quot;class_type&quot;: &quot;LoadImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-vyra-sleeve-revision.png&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;02 · Alternative plate&quot;
+    }
+  },
+  &quot;3&quot;: {
+    &quot;class_type&quot;: &quot;LoadImageMask&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-vyra-sleeve-mask.png&quot;,
+      &quot;channel&quot;: &quot;red&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;03 · Edit area (red channel)&quot;
+    }
+  },
+  &quot;4&quot;: {
+    &quot;class_type&quot;: &quot;ImageCompositeMasked&quot;,
+    &quot;inputs&quot;: {
+      &quot;destination&quot;: [
+        &quot;1&quot;,
+        0
+      ],
+      &quot;source&quot;: [
+        &quot;2&quot;,
+        0
+      ],
+      &quot;mask&quot;: [
+        &quot;3&quot;,
+        0
+      ],
+      &quot;x&quot;: 0,
+      &quot;y&quot;: 0,
+      &quot;resize_source&quot;: false
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;04 · Replace only inside matte&quot;
+    }
+  },
+  &quot;5&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-vyra-sleeve-master&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · master&quot;
+    }
+  },
+  &quot;6&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 480,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;05 · 480 px preview&quot;
+    }
+  },
+  &quot;7&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;6&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-vyra-sleeve-preview&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · preview&quot;
+    }
+  },
+  &quot;8&quot;: {
+    &quot;class_type&quot;: &quot;MaskToImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;mask&quot;: [
+        &quot;3&quot;,
+        0
+      ]
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;06 · Visualize matte&quot;
+    }
+  },
+  &quot;9&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;1&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;07 · Base proof&quot;
+    }
+  },
+  &quot;10&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;8&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;08 · Matte proof&quot;
+    }
+  },
+  &quot;11&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;09 · Composite proof&quot;
+    }
+  },
+  &quot;12&quot;: {
+    &quot;class_type&quot;: &quot;ImageStitch&quot;,
+    &quot;inputs&quot;: {
+      &quot;image1&quot;: [
+        &quot;9&quot;,
+        0
+      ],
+      &quot;image2&quot;: [
+        &quot;10&quot;,
+        0
+      ],
+      &quot;direction&quot;: &quot;right&quot;,
+      &quot;match_image_size&quot;: false,
+      &quot;spacing_width&quot;: 8,
+      &quot;spacing_color&quot;: &quot;white&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;10 · Pair base and matte&quot;
+    }
+  },
+  &quot;13&quot;: {
+    &quot;class_type&quot;: &quot;ImageStitch&quot;,
+    &quot;inputs&quot;: {
+      &quot;image1&quot;: [
+        &quot;12&quot;,
+        0
+      ],
+      &quot;image2&quot;: [
+        &quot;11&quot;,
+        0
+      ],
+      &quot;direction&quot;: &quot;right&quot;,
+      &quot;match_image_size&quot;: false,
+      &quot;spacing_width&quot;: 8,
+      &quot;spacing_color&quot;: &quot;white&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;11 · Append composite&quot;
+    }
+  },
+  &quot;14&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;13&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-vyra-sleeve-review&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · review&quot;
+    }
+  }
+}
+</code></pre></details>
+        </details>
+        <noscript><p><a class="text-link" href="evidence/vyra-sleeve/review.png" ><span data-en="Base, matte and output" data-ru="Исходный слой, маска и результат">Base, matte and output</span></a></p></noscript>
+      </div>
+    </article>
+<article class="proof-study wrap" id="proof-vyra-cherry" data-replay data-title="Vyra · Cherry" data-protected="1512846" data-rgb-sha="c06e79001d0bf31ea9b80082b7b7c37724b6c0f54d72f5240a05f5b655f62502" data-changed="535154">
+      <div class="proof-visual">
+        <div class="proof-pane" data-layer="split" style="--wipe:48%;aspect-ratio:1280/1600">
+          <div class="proof-result"><img src="evidence/vyra-cherry/master.png" width="1280" height="1600" alt="ComfyUI composite: Vyra · Cherry" data-alt-en="ComfyUI composite: Vyra · Cherry" data-alt-ru="Композит ComfyUI: Vyra · Cherry" loading="lazy" decoding="async"></div>
+          <div class="proof-base"><img src="evidence/vyra-cherry/base.png" width="1280" height="1600" alt="Base plate: Vyra · Cherry" data-alt-en="Base plate: Vyra · Cherry" data-alt-ru="Исходный слой: Vyra · Cherry" loading="lazy" decoding="async"></div>
+          <div class="proof-mask"><img src="evidence/vyra-cherry/matte.png" width="1280" height="1600" alt="White edit area on black: Vyra · Cherry" data-alt-en="White edit area on black: Vyra · Cherry" data-alt-ru="Белая область правки на чёрном фоне: Vyra · Cherry" loading="lazy" decoding="async"></div>
+          <div class="scope-overlay" data-map-layer hidden>
+    <canvas width="1" height="1" tabindex="0" role="img"
+      aria-label="Pixel difference map. Tap or use the arrow keys to inspect a point. Shift moves ten pixels." data-label-en="Pixel difference map. Tap or use the arrow keys to inspect a point. Shift moves ten pixels." data-label-ru="Карта изменений. Коснитесь изображения или выберите пиксель стрелками. С клавишей Shift шаг составит десять пикселей."></canvas>
+    <i aria-hidden="true" data-reticle></i>
+  </div>
+          <i class="proof-seam" aria-hidden="true"><i></i></i>
+          <input class="js-only" type="range" min="0" max="100" step="1" value="48" aria-label="Compare base and composite: Vyra · Cherry" data-label-en="Compare base and composite: Vyra · Cherry" data-label-ru="Сравнить основу и результат: Vyra · Cherry">
+        </div>
+        <div class="layer-buttons js-only" role="group" aria-label="Inspect layers" data-label-en="Inspect layers" data-label-ru="Посмотреть слои">
+          <button type="button" data-layer-choice="split" aria-pressed="true"><span data-en="Compare" data-ru="До / после">Compare</span></button><button type="button" data-layer-choice="base" aria-pressed="false"><span data-en="Base" data-ru="Основа">Base</span></button><button type="button" data-layer-choice="mask" aria-pressed="false"><span data-en="Matte" data-ru="Маска">Matte</span></button><button type="button" data-layer-choice="result" aria-pressed="false"><span data-en="Output" data-ru="Итог">Output</span></button><button type="button" data-layer-choice="changes" aria-pressed="false"><span data-en="Changes" data-ru="Изменения">Changes</span></button>
+        </div>
+        <section class="scope-readings" hidden data-sample-panel aria-label="RGB sample" data-label-en="RGB sample" data-label-ru="Проба RGB">
+    <p><span data-en="Amber marks pixels that changed. Red would flag a change outside the matte. Tap the map or use the arrow keys." data-ru="Янтарным отмечены изменённые пиксели. Красный означал бы правку вне маски. Коснитесь карты или используйте стрелки.">Amber marks pixels that changed. Red would flag a change outside the matte. Tap the map or use the arrow keys.</span></p>
+    <div class="probe-chips">
+      <button type="button" data-spot="vyra-cherry" data-x="208" data-y="355" data-zone="held" aria-pressed="false"><span data-en="Hibiscus" data-ru="Гибискус">Hibiscus</span></button><button type="button" data-spot="vyra-cherry" data-x="675" data-y="771" data-zone="edit" aria-pressed="false"><span data-en="Can lettering" data-ru="Надпись на банке">Can lettering</span></button>
+    </div>
+    <div class="probe-values">
+      <figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="input"></canvas></div>
+        <figcaption><span data-en="Base" data-ru="Основа">Base</span> <b data-reading="input"></b></figcaption>
+      </figure><figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="matte"></canvas></div>
+        <figcaption><span data-en="Matte" data-ru="Маска">Matte</span> <b data-reading="matte"></b></figcaption>
+      </figure><figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="output"></canvas></div>
+        <figcaption><span data-en="Output" data-ru="Итог">Output</span> <b data-reading="output"></b></figcaption>
+      </figure>
+    </div>
+    <output class="sample-state" data-sample-state aria-live="polite"></output>
+  </section>
+      </div>
+      <div class="proof-copy">
+        <p class="eyebrow"><span data-en="Vyra · Cherry · CPU replay" data-ru="Vyra · Cherry · Проверка на CPU">Vyra · Cherry · CPU replay</span></p>
+        <h2><span data-en="A new set" data-ru="Сборка сцены">A new set</span></h2><p><span data-en="A clean set, a separate product layer and an aligned matte. The graph places the cherry can without redrawing the label." data-ru="Чистый фон, отдельный слой банки и точная маска. Граф совмещает их без перерисовки вишнёвой этикетки.">A clean set, a separate product layer and an aligned matte. The graph places the cherry can without redrawing the label.</span></p>
+        <dl class="audit-table">
+          <div><dt><span data-en="Master resolution" data-ru="Размер результата">Master resolution</span></dt><dd>1280 × 1600</dd></div>
+          <div><dt><span data-en="Protected pixels" data-ru="Пикселей вне маски">Protected pixels</span></dt><dd><span data-en="1,512,846" data-ru="1 512 846">1,512,846</span></dd></div>
+          <div><dt><span data-en="Changes outside the matte" data-ru="Изменений вне маски">Changes outside the matte</span></dt><dd>0</dd></div>
+          <div><dt><span data-en="Changed pixels in the edit" data-ru="Изменено в области правки">Changed pixels in the edit</span></dt><dd><span data-en="535,154" data-ru="535 154">535,154</span></dd></div>
+          <div><dt><span data-en="Identical runs, no cache" data-ru="Совпадений без кэша">Identical runs, no cache</span></dt><dd>3 / 3</dd></div>
+        </dl>
+        <div class="proof-actions">
+          <button type="button" class="button js-only" data-check-rgb><span data-en="Inspect pixels" data-ru="Проверить пиксели">Inspect pixels</span></button>
+          <a class="text-link" href="case-vyra.html" ><span data-en="View creative case" data-ru="Смотреть кейс">View creative case</span></a>
+        </div>
+        <p class="audit-note" role="status" aria-live="polite" data-check-result><span data-en="This checks the supplied PNGs locally. It does not send files or run a model." data-ru="Проверка готовых PNG проходит в браузере. Файлы никуда не отправляются, модель не запускается.">This checks the supplied PNGs locally. It does not send files or run a model.</span></p>
+        <details class="proof-details"><summary><span data-en="Graph &amp; files" data-ru="Граф и файлы">Graph &amp; files</span></summary>
+          <div class="proof-downloads">
+            <a class="text-link js-only" href="#wiring" ><span data-en="Trace nodes" data-ru="Разобрать связи">Trace nodes</span></a>
+            <a class="text-link" download href="evidence/vyra-cherry/replay-vyra-cherry.zip" data-no-campaign><span data-en="Replay kit" data-ru="Комплект для запуска">Replay kit</span> · ZIP 1.7 MB</a>
+            <a class="text-link" download href="canvas/vyra-cherry.json" data-no-campaign><span data-en="Canvas JSON" data-ru="JSON холста">Canvas JSON</span></a>
+            <a class="text-link" download href="evidence/vyra-cherry/graph-api.json" data-no-campaign>API JSON</a>
+            <a class="text-link" download href="evidence/vyra-cherry/verified.json" data-no-campaign><span data-en="Checksums" data-ru="Контрольные суммы">Checksums</span></a>
+            <a class="text-link" download href="evidence/vyra-cherry/README.md" data-no-campaign><span data-en="Instructions" data-ru="Инструкция">Instructions</span></a>
+            <a class="text-link" href="evidence/vyra-cherry/master.png" data-no-campaign><span data-en="Master PNG" data-ru="Итоговый PNG">Master PNG</span></a>
+            <a class="text-link" href="evidence/vyra-cherry/preview.png" data-no-campaign><span data-en="480 px preview" data-ru="Превью 480 px">480 px preview</span></a>
+            <a class="text-link" href="evidence/vyra-cherry/review.png" data-no-campaign><span data-en="Review sheet" data-ru="Лист проверки">Review sheet</span></a>
+          </div>
+          <p><span data-en="For the visual editor, use the canvas JSON with the matching inputs from the ZIP. The API file is the measured request." data-ru="Для редактора нужен JSON холста и исходники из соответствующего ZIP. Запрос, который прошёл проверку, сохранён в формате API.">For the visual editor, use the canvas JSON with the matching inputs from the ZIP. The API file is the measured request.</span> <a class="text-link" download data-no-campaign href="canvas/README.md"><span data-en="How to load it" data-ru="Как открыть">How to load it</span></a></p>
+          <p><span data-en="Master RGB · SHA-256" data-ru="RGB результата · SHA-256">Master RGB · SHA-256</span></p><code>c06e79001d0bf31ea9b80082b7b7c37724b6c0f54d72f5240a05f5b655f62502</code>
+          <details class="proof-source"><summary><span data-en="Read the API graph" data-ru="Посмотреть API-граф">Read the API graph</span></summary><pre tabindex="0"><code>{
+  &quot;1&quot;: {
+    &quot;class_type&quot;: &quot;LoadImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-vyra-cherry-base.png&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;01 · Base plate&quot;
+    }
+  },
+  &quot;2&quot;: {
+    &quot;class_type&quot;: &quot;LoadImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-vyra-cherry-revision.png&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;02 · Alternative plate&quot;
+    }
+  },
+  &quot;3&quot;: {
+    &quot;class_type&quot;: &quot;LoadImageMask&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-vyra-cherry-mask.png&quot;,
+      &quot;channel&quot;: &quot;red&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;03 · Edit area (red channel)&quot;
+    }
+  },
+  &quot;4&quot;: {
+    &quot;class_type&quot;: &quot;ImageCompositeMasked&quot;,
+    &quot;inputs&quot;: {
+      &quot;destination&quot;: [
+        &quot;1&quot;,
+        0
+      ],
+      &quot;source&quot;: [
+        &quot;2&quot;,
+        0
+      ],
+      &quot;mask&quot;: [
+        &quot;3&quot;,
+        0
+      ],
+      &quot;x&quot;: 0,
+      &quot;y&quot;: 0,
+      &quot;resize_source&quot;: false
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;04 · Replace only inside matte&quot;
+    }
+  },
+  &quot;5&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-vyra-cherry-master&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · master&quot;
+    }
+  },
+  &quot;6&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 480,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;05 · 480 px preview&quot;
+    }
+  },
+  &quot;7&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;6&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-vyra-cherry-preview&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · preview&quot;
+    }
+  },
+  &quot;8&quot;: {
+    &quot;class_type&quot;: &quot;MaskToImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;mask&quot;: [
+        &quot;3&quot;,
+        0
+      ]
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;06 · Visualize matte&quot;
+    }
+  },
+  &quot;9&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;1&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;07 · Base proof&quot;
+    }
+  },
+  &quot;10&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;8&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;08 · Matte proof&quot;
+    }
+  },
+  &quot;11&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;09 · Composite proof&quot;
+    }
+  },
+  &quot;12&quot;: {
+    &quot;class_type&quot;: &quot;ImageStitch&quot;,
+    &quot;inputs&quot;: {
+      &quot;image1&quot;: [
+        &quot;9&quot;,
+        0
+      ],
+      &quot;image2&quot;: [
+        &quot;10&quot;,
+        0
+      ],
+      &quot;direction&quot;: &quot;right&quot;,
+      &quot;match_image_size&quot;: false,
+      &quot;spacing_width&quot;: 8,
+      &quot;spacing_color&quot;: &quot;white&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;10 · Pair base and matte&quot;
+    }
+  },
+  &quot;13&quot;: {
+    &quot;class_type&quot;: &quot;ImageStitch&quot;,
+    &quot;inputs&quot;: {
+      &quot;image1&quot;: [
+        &quot;12&quot;,
+        0
+      ],
+      &quot;image2&quot;: [
+        &quot;11&quot;,
+        0
+      ],
+      &quot;direction&quot;: &quot;right&quot;,
+      &quot;match_image_size&quot;: false,
+      &quot;spacing_width&quot;: 8,
+      &quot;spacing_color&quot;: &quot;white&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;11 · Append composite&quot;
+    }
+  },
+  &quot;14&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;13&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-vyra-cherry-review&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · review&quot;
+    }
+  }
+}
+</code></pre></details>
+        </details>
+        <noscript><p><a class="text-link" href="evidence/vyra-cherry/review.png" ><span data-en="Base, matte and output" data-ru="Исходный слой, маска и результат">Base, matte and output</span></a></p></noscript>
+      </div>
+    </article>
+<article class="proof-study wrap" id="proof-vyra-peach" data-replay data-title="Vyra · Peach" data-protected="1512846" data-rgb-sha="eff6492c5e2b9b73e6248799d5bf41ba087a354b89798c5ee86f67e76b08a744" data-changed="535154">
+      <div class="proof-visual">
+        <div class="proof-pane" data-layer="split" style="--wipe:48%;aspect-ratio:1280/1600">
+          <div class="proof-result"><img src="evidence/vyra-peach/master.png" width="1280" height="1600" alt="ComfyUI composite: Vyra · Peach" data-alt-en="ComfyUI composite: Vyra · Peach" data-alt-ru="Композит ComfyUI: Vyra · Peach" loading="lazy" decoding="async"></div>
+          <div class="proof-base"><img src="evidence/vyra-peach/base.png" width="1280" height="1600" alt="Base plate: Vyra · Peach" data-alt-en="Base plate: Vyra · Peach" data-alt-ru="Исходный слой: Vyra · Peach" loading="lazy" decoding="async"></div>
+          <div class="proof-mask"><img src="evidence/vyra-peach/matte.png" width="1280" height="1600" alt="White edit area on black: Vyra · Peach" data-alt-en="White edit area on black: Vyra · Peach" data-alt-ru="Белая область правки на чёрном фоне: Vyra · Peach" loading="lazy" decoding="async"></div>
+          <div class="scope-overlay" data-map-layer hidden>
+    <canvas width="1" height="1" tabindex="0" role="img"
+      aria-label="Pixel difference map. Tap or use the arrow keys to inspect a point. Shift moves ten pixels." data-label-en="Pixel difference map. Tap or use the arrow keys to inspect a point. Shift moves ten pixels." data-label-ru="Карта изменений. Коснитесь изображения или выберите пиксель стрелками. С клавишей Shift шаг составит десять пикселей."></canvas>
+    <i aria-hidden="true" data-reticle></i>
+  </div>
+          <i class="proof-seam" aria-hidden="true"><i></i></i>
+          <input class="js-only" type="range" min="0" max="100" step="1" value="48" aria-label="Compare base and composite: Vyra · Peach" data-label-en="Compare base and composite: Vyra · Peach" data-label-ru="Сравнить основу и результат: Vyra · Peach">
+        </div>
+        <div class="layer-buttons js-only" role="group" aria-label="Inspect layers" data-label-en="Inspect layers" data-label-ru="Посмотреть слои">
+          <button type="button" data-layer-choice="split" aria-pressed="true"><span data-en="Compare" data-ru="До / после">Compare</span></button><button type="button" data-layer-choice="base" aria-pressed="false"><span data-en="Base" data-ru="Основа">Base</span></button><button type="button" data-layer-choice="mask" aria-pressed="false"><span data-en="Matte" data-ru="Маска">Matte</span></button><button type="button" data-layer-choice="result" aria-pressed="false"><span data-en="Output" data-ru="Итог">Output</span></button><button type="button" data-layer-choice="changes" aria-pressed="false"><span data-en="Changes" data-ru="Изменения">Changes</span></button>
+        </div>
+        <section class="scope-readings" hidden data-sample-panel aria-label="RGB sample" data-label-en="RGB sample" data-label-ru="Проба RGB">
+    <p><span data-en="Amber marks pixels that changed. Red would flag a change outside the matte. Tap the map or use the arrow keys." data-ru="Янтарным отмечены изменённые пиксели. Красный означал бы правку вне маски. Коснитесь карты или используйте стрелки.">Amber marks pixels that changed. Red would flag a change outside the matte. Tap the map or use the arrow keys.</span></p>
+    <div class="probe-chips">
+      <button type="button" data-spot="vyra-peach" data-x="1011" data-y="1098" data-zone="held" aria-pressed="false"><span data-en="Jasmine" data-ru="Жасмин">Jasmine</span></button><button type="button" data-spot="vyra-peach" data-x="675" data-y="771" data-zone="edit" aria-pressed="false"><span data-en="Can lettering" data-ru="Надпись на банке">Can lettering</span></button>
+    </div>
+    <div class="probe-values">
+      <figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="input"></canvas></div>
+        <figcaption><span data-en="Base" data-ru="Основа">Base</span> <b data-reading="input"></b></figcaption>
+      </figure><figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="matte"></canvas></div>
+        <figcaption><span data-en="Matte" data-ru="Маска">Matte</span> <b data-reading="matte"></b></figcaption>
+      </figure><figure>
+        <div class="sample-tile" aria-hidden="true"><canvas width="35" height="35" data-swatch="output"></canvas></div>
+        <figcaption><span data-en="Output" data-ru="Итог">Output</span> <b data-reading="output"></b></figcaption>
+      </figure>
+    </div>
+    <output class="sample-state" data-sample-state aria-live="polite"></output>
+  </section>
+      </div>
+      <div class="proof-copy">
+        <p class="eyebrow"><span data-en="Vyra · Peach · CPU replay" data-ru="Vyra · Peach · Проверка на CPU">Vyra · Peach · CPU replay</span></p>
+        <h2><span data-en="A second SKU" data-ru="Второй вкус">A second SKU</span></h2><p><span data-en="Repeat the same assembly with the peach can and a new background. The same export rules apply to both flavors." data-ru="Та же сборка с персиковой банкой на другом фоне. Для обоих вкусов действуют одинаковые правила экспорта.">Repeat the same assembly with the peach can and a new background. The same export rules apply to both flavors.</span></p>
+        <dl class="audit-table">
+          <div><dt><span data-en="Master resolution" data-ru="Размер результата">Master resolution</span></dt><dd>1280 × 1600</dd></div>
+          <div><dt><span data-en="Protected pixels" data-ru="Пикселей вне маски">Protected pixels</span></dt><dd><span data-en="1,512,846" data-ru="1 512 846">1,512,846</span></dd></div>
+          <div><dt><span data-en="Changes outside the matte" data-ru="Изменений вне маски">Changes outside the matte</span></dt><dd>0</dd></div>
+          <div><dt><span data-en="Changed pixels in the edit" data-ru="Изменено в области правки">Changed pixels in the edit</span></dt><dd><span data-en="535,154" data-ru="535 154">535,154</span></dd></div>
+          <div><dt><span data-en="Identical runs, no cache" data-ru="Совпадений без кэша">Identical runs, no cache</span></dt><dd>3 / 3</dd></div>
+        </dl>
+        <div class="proof-actions">
+          <button type="button" class="button js-only" data-check-rgb><span data-en="Inspect pixels" data-ru="Проверить пиксели">Inspect pixels</span></button>
+          <a class="text-link" href="case-vyra.html" ><span data-en="View creative case" data-ru="Смотреть кейс">View creative case</span></a>
+        </div>
+        <p class="audit-note" role="status" aria-live="polite" data-check-result><span data-en="This checks the supplied PNGs locally. It does not send files or run a model." data-ru="Проверка готовых PNG проходит в браузере. Файлы никуда не отправляются, модель не запускается.">This checks the supplied PNGs locally. It does not send files or run a model.</span></p>
+        <details class="proof-details"><summary><span data-en="Graph &amp; files" data-ru="Граф и файлы">Graph &amp; files</span></summary>
+          <div class="proof-downloads">
+            <a class="text-link js-only" href="#wiring" ><span data-en="Trace nodes" data-ru="Разобрать связи">Trace nodes</span></a>
+            <a class="text-link" download href="evidence/vyra-peach/replay-vyra-peach.zip" data-no-campaign><span data-en="Replay kit" data-ru="Комплект для запуска">Replay kit</span> · ZIP 1.7 MB</a>
+            <a class="text-link" download href="canvas/vyra-peach.json" data-no-campaign><span data-en="Canvas JSON" data-ru="JSON холста">Canvas JSON</span></a>
+            <a class="text-link" download href="evidence/vyra-peach/graph-api.json" data-no-campaign>API JSON</a>
+            <a class="text-link" download href="evidence/vyra-peach/verified.json" data-no-campaign><span data-en="Checksums" data-ru="Контрольные суммы">Checksums</span></a>
+            <a class="text-link" download href="evidence/vyra-peach/README.md" data-no-campaign><span data-en="Instructions" data-ru="Инструкция">Instructions</span></a>
+            <a class="text-link" href="evidence/vyra-peach/master.png" data-no-campaign><span data-en="Master PNG" data-ru="Итоговый PNG">Master PNG</span></a>
+            <a class="text-link" href="evidence/vyra-peach/preview.png" data-no-campaign><span data-en="480 px preview" data-ru="Превью 480 px">480 px preview</span></a>
+            <a class="text-link" href="evidence/vyra-peach/review.png" data-no-campaign><span data-en="Review sheet" data-ru="Лист проверки">Review sheet</span></a>
+          </div>
+          <p><span data-en="For the visual editor, use the canvas JSON with the matching inputs from the ZIP. The API file is the measured request." data-ru="Для редактора нужен JSON холста и исходники из соответствующего ZIP. Запрос, который прошёл проверку, сохранён в формате API.">For the visual editor, use the canvas JSON with the matching inputs from the ZIP. The API file is the measured request.</span> <a class="text-link" download data-no-campaign href="canvas/README.md"><span data-en="How to load it" data-ru="Как открыть">How to load it</span></a></p>
+          <p><span data-en="Master RGB · SHA-256" data-ru="RGB результата · SHA-256">Master RGB · SHA-256</span></p><code>eff6492c5e2b9b73e6248799d5bf41ba087a354b89798c5ee86f67e76b08a744</code>
+          <details class="proof-source"><summary><span data-en="Read the API graph" data-ru="Посмотреть API-граф">Read the API graph</span></summary><pre tabindex="0"><code>{
+  &quot;1&quot;: {
+    &quot;class_type&quot;: &quot;LoadImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-vyra-peach-base.png&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;01 · Base plate&quot;
+    }
+  },
+  &quot;2&quot;: {
+    &quot;class_type&quot;: &quot;LoadImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-vyra-peach-revision.png&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;02 · Alternative plate&quot;
+    }
+  },
+  &quot;3&quot;: {
+    &quot;class_type&quot;: &quot;LoadImageMask&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: &quot;northstar-vyra-peach-mask.png&quot;,
+      &quot;channel&quot;: &quot;red&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;03 · Edit area (red channel)&quot;
+    }
+  },
+  &quot;4&quot;: {
+    &quot;class_type&quot;: &quot;ImageCompositeMasked&quot;,
+    &quot;inputs&quot;: {
+      &quot;destination&quot;: [
+        &quot;1&quot;,
+        0
+      ],
+      &quot;source&quot;: [
+        &quot;2&quot;,
+        0
+      ],
+      &quot;mask&quot;: [
+        &quot;3&quot;,
+        0
+      ],
+      &quot;x&quot;: 0,
+      &quot;y&quot;: 0,
+      &quot;resize_source&quot;: false
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;04 · Replace only inside matte&quot;
+    }
+  },
+  &quot;5&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-vyra-peach-master&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · master&quot;
+    }
+  },
+  &quot;6&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 480,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;05 · 480 px preview&quot;
+    }
+  },
+  &quot;7&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;6&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-vyra-peach-preview&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · preview&quot;
+    }
+  },
+  &quot;8&quot;: {
+    &quot;class_type&quot;: &quot;MaskToImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;mask&quot;: [
+        &quot;3&quot;,
+        0
+      ]
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;06 · Visualize matte&quot;
+    }
+  },
+  &quot;9&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;1&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;07 · Base proof&quot;
+    }
+  },
+  &quot;10&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;8&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;08 · Matte proof&quot;
+    }
+  },
+  &quot;11&quot;: {
+    &quot;class_type&quot;: &quot;ImageScale&quot;,
+    &quot;inputs&quot;: {
+      &quot;image&quot;: [
+        &quot;4&quot;,
+        0
+      ],
+      &quot;upscale_method&quot;: &quot;lanczos&quot;,
+      &quot;width&quot;: 400,
+      &quot;height&quot;: 0,
+      &quot;crop&quot;: &quot;disabled&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;09 · Composite proof&quot;
+    }
+  },
+  &quot;12&quot;: {
+    &quot;class_type&quot;: &quot;ImageStitch&quot;,
+    &quot;inputs&quot;: {
+      &quot;image1&quot;: [
+        &quot;9&quot;,
+        0
+      ],
+      &quot;image2&quot;: [
+        &quot;10&quot;,
+        0
+      ],
+      &quot;direction&quot;: &quot;right&quot;,
+      &quot;match_image_size&quot;: false,
+      &quot;spacing_width&quot;: 8,
+      &quot;spacing_color&quot;: &quot;white&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;10 · Pair base and matte&quot;
+    }
+  },
+  &quot;13&quot;: {
+    &quot;class_type&quot;: &quot;ImageStitch&quot;,
+    &quot;inputs&quot;: {
+      &quot;image1&quot;: [
+        &quot;12&quot;,
+        0
+      ],
+      &quot;image2&quot;: [
+        &quot;11&quot;,
+        0
+      ],
+      &quot;direction&quot;: &quot;right&quot;,
+      &quot;match_image_size&quot;: false,
+      &quot;spacing_width&quot;: 8,
+      &quot;spacing_color&quot;: &quot;white&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;11 · Append composite&quot;
+    }
+  },
+  &quot;14&quot;: {
+    &quot;class_type&quot;: &quot;SaveImage&quot;,
+    &quot;inputs&quot;: {
+      &quot;images&quot;: [
+        &quot;13&quot;,
+        0
+      ],
+      &quot;filename_prefix&quot;: &quot;northstar-vyra-peach-review&quot;
+    },
+    &quot;_meta&quot;: {
+      &quot;title&quot;: &quot;Export · review&quot;
+    }
+  }
+}
+</code></pre></details>
+        </details>
+        <noscript><p><a class="text-link" href="evidence/vyra-peach/review.png" ><span data-en="Base, matte and output" data-ru="Исходный слой, маска и результат">Base, matte and output</span></a></p></noscript>
+      </div>
+    </article>
+  <aside class="batch-teaser wrap"><div><p class="eyebrow"><span data-en="ComfyUI · Sequence" data-ru="ComfyUI · Последовательность">ComfyUI · Sequence</span></p><h2><span data-en="A revision in motion." data-ru="Правка в движении.">A revision in motion.</span></h2></div><div><p><span data-en="Check every fifth pose in the Pli film against a second render. The separate 15-node graph writes 24 composites and four review sheets." data-ru="Сопоставьте каждую пятую позу из ролика Pli с другим вариантом ткани. Отдельный граф из 15 узлов собирает 24 кадра и четыре листа для проверки.">Check every fifth pose in the Pli film against a second render. The separate 15-node graph writes 24 composites and four review sheets.</span></p><a class="text-link" href="case-pli.html#motion-study" ><span data-en="Inspect the 24 samples" data-ru="Сравнить 24 кадра">Inspect the 24 samples</span></a></div></aside>
+  <section class="open-code" id="open-code"><div class="wrap">
+    <div><p class="eyebrow"><span data-en="Public repository · Google Colab" data-ru="Открытый репозиторий · Google Colab">Public repository · Google Colab</span></p><h2>Free ComfyUI<br>Colab Pack</h2></div>
+    <div>
+      <p><span data-en="My public notebook collection shows another part of the job: adapting existing workflows to limited VRAM, connecting GGUF loaders and checking graph links before handing them over." data-ru="В моей открытой подборке блокнотов показана другая часть работы: адаптация готовых графов под ограниченную видеопамять, подключение загрузчиков GGUF и проверка связей перед передачей.">My public notebook collection shows another part of the job: adapting existing workflows to limited VRAM, connecting GGUF loaders and checking graph links before handing them over.</span></p>
+      <p><span data-en="The linked revision contains 14 workflow files. Nine use a GGUF UNet loader. Those are code counts, not a claim that all models were benchmarked on this machine. Sources and adaptations are credited in the repository." data-ru="В этой версии 14 файлов графов. В девяти есть загрузчик GGUF для UNet. Это данные по коду, а не результаты нового теста всех моделей на одном компьютере. В репозитории указаны первоисточники и изменения.">The linked revision contains 14 workflow files. Nine use a GGUF UNet loader. Those are code counts, not a claim that all models were benchmarked on this machine. Sources and adaptations are credited in the repository.</span></p>
+      <div class="proof-downloads">
+        <a class="text-link" href="https://github.com/ekkonwork/free-comfyui-colab-pack/tree/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756" ><span data-en="Explore repository" data-ru="Открыть репозиторий">Explore repository</span></a>
+        <a class="text-link" href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/docs/WORKFLOW_SOURCES.md" ><span data-en="Graph sources" data-ru="Источники графов">Graph sources</span></a>
+        <a class="text-link" href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/scripts/check_workflows.py" ><span data-en="Static QA script" data-ru="Скрипт проверки">Static QA script</span></a>
+      </div>
+    </div>
+  </div>
+  <section class="wrap pack-traces" id="code-map">
+    <p class="eyebrow"><span data-en="Source review · No model run" data-ru="Анализ кода · Без запуска моделей">Source review · No model run</span></p>
+    <h3><span data-en="Inside three generation graphs" data-ru="Как устроены три графа генерации">Inside three generation graphs</span></h3>
+    <p><span data-en="These are my adaptations of Comfy-Org templates. Open a row to trace two paths through the JSON. Each node links to its source line. File totals include notes, bypassed nodes and nested graphs." data-ru="Это мои адаптации шаблонов Comfy-Org. Раскройте строку, чтобы проследить два пути в графе. Каждый узел ведёт к строке JSON. В общие числа входят заметки, отключённые узлы и подграфы.">These are my adaptations of Comfy-Org templates. Open a row to trace two paths through the JSON. Each node links to its source line. File totals include notes, bypassed nodes and nested graphs.</span></p>
+    <details name="source-trace" data-trace-entry="qwen_image_edit_2511">
+      <summary><span>Qwen Image Edit 2511</span>
+        <small><span data-en="26 nodes · 40 links" data-ru="26 узлов · 40 связей">26 nodes · 40 links</span></small>
+        <span class="expand-source" aria-hidden="true"></span>
+      </summary>
+      <div class="source-body">
+        <p><span data-en="Two image inputs feed a single edit graph. The reference and model paths meet at sampler 169. I switched both loaders to GGUF." data-ru="Два изображения входят в один граф правки. Ветви референсов и модели сходятся в семплере № 169. Оба загрузчика я заменил на GGUF.">Two image inputs feed a single edit graph. The reference and model paths meet at sampler 169. I switched both loaders to GGUF.</span></p>
+        <div class="code-columns"><div class="code-branch">
+      <h4><span data-en="Reference conditioning" data-ru="Обработка референсов">Reference conditioning</span></h4>
+      <ol><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/qwen_image_edit_2511/workflow.json#L1224" data-no-campaign aria-label="View node 162, CLIPLoaderGGUF, line 1224 on GitHub" data-label-en="View node 162, CLIPLoaderGGUF, line 1224 on GitHub" data-label-ru="Открыть узел 162, CLIPLoaderGGUF, строка 1224 на GitHub">
+          <span class="code-node-id">162</span>
+          <code>CLIPLoaderGGUF</code>
+          <span class="code-line" aria-hidden="true">L1224 ↗</span>
+        </a>
+      </li><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/qwen_image_edit_2511/workflow.json#L766" data-no-campaign aria-label="View node 149, TextEncodeQwenImageEditPlus, line 766 on GitHub" data-label-en="View node 149, TextEncodeQwenImageEditPlus, line 766 on GitHub" data-label-ru="Открыть узел 149, TextEncodeQwenImageEditPlus, строка 766 на GitHub">
+          <span class="code-node-id">149</span>
+          <code>TextEncodeQwenImageEditPlus</code>
+          <span class="code-line" aria-hidden="true">L766 ↗</span>
+        </a>
+      </li><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/qwen_image_edit_2511/workflow.json#L662" data-no-campaign aria-label="View node 147, FluxKontextMultiReferenceLatentMethod, line 662 on GitHub" data-label-en="View node 147, FluxKontextMultiReferenceLatentMethod, line 662 on GitHub" data-label-ru="Открыть узел 147, FluxKontextMultiReferenceLatentMethod, строка 662 на GitHub">
+          <span class="code-node-id">147</span>
+          <code>FluxKontextMultiReferenceLatentMethod</code>
+          <span class="code-line" aria-hidden="true">L662 ↗</span>
+        </a>
+      </li><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/qwen_image_edit_2511/workflow.json#L1320" data-no-campaign aria-label="View node 169, KSampler, line 1320 on GitHub" data-label-en="View node 169, KSampler, line 1320 on GitHub" data-label-ru="Открыть узел 169, KSampler, строка 1320 на GitHub">
+          <span class="code-node-id">169</span>
+          <code>KSampler</code>
+          <span class="code-line" aria-hidden="true">L1320 ↗</span>
+        </a>
+      </li></ol>
+    </div><div class="code-branch">
+      <h4><span data-en="Model to decode" data-ru="От модели к изображению">Model to decode</span></h4>
+      <ol><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/qwen_image_edit_2511/workflow.json#L1172" data-no-campaign aria-label="View node 161, UnetLoaderGGUF, line 1172 on GitHub" data-label-en="View node 161, UnetLoaderGGUF, line 1172 on GitHub" data-label-ru="Открыть узел 161, UnetLoaderGGUF, строка 1172 на GitHub">
+          <span class="code-node-id">161</span>
+          <code>UnetLoaderGGUF</code>
+          <span class="code-line" aria-hidden="true">L1172 ↗</span>
+        </a>
+      </li><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/qwen_image_edit_2511/workflow.json#L552" data-no-campaign aria-label="View node 145, ModelSamplingAuraFlow, line 552 on GitHub" data-label-en="View node 145, ModelSamplingAuraFlow, line 552 on GitHub" data-label-ru="Открыть узел 145, ModelSamplingAuraFlow, строка 552 на GitHub">
+          <span class="code-node-id">145</span>
+          <code>ModelSamplingAuraFlow</code>
+          <span class="code-line" aria-hidden="true">L552 ↗</span>
+        </a>
+      </li><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/qwen_image_edit_2511/workflow.json#L964" data-no-campaign aria-label="View node 152, CFGNorm, line 964 on GitHub" data-label-en="View node 152, CFGNorm, line 964 on GitHub" data-label-ru="Открыть узел 152, CFGNorm, строка 964 на GitHub">
+          <span class="code-node-id">152</span>
+          <code>CFGNorm</code>
+          <span class="code-line" aria-hidden="true">L964 ↗</span>
+        </a>
+      </li><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/qwen_image_edit_2511/workflow.json#L1013" data-no-campaign aria-label="View node 153, LoraLoaderModelOnly, line 1013 on GitHub" data-label-en="View node 153, LoraLoaderModelOnly, line 1013 on GitHub" data-label-ru="Открыть узел 153, LoraLoaderModelOnly, строка 1013 на GitHub">
+          <span class="code-node-id">153</span>
+          <code>LoraLoaderModelOnly</code>
+          <span class="code-line" aria-hidden="true">L1013 ↗</span>
+        </a>
+      </li><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/qwen_image_edit_2511/workflow.json#L1320" data-no-campaign aria-label="View node 169, KSampler, line 1320 on GitHub" data-label-en="View node 169, KSampler, line 1320 on GitHub" data-label-ru="Открыть узел 169, KSampler, строка 1320 на GitHub">
+          <span class="code-node-id">169</span>
+          <code>KSampler</code>
+          <span class="code-line" aria-hidden="true">L1320 ↗</span>
+        </a>
+      </li><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/qwen_image_edit_2511/workflow.json#L1412" data-no-campaign aria-label="View node 158, VAEDecode, line 1412 on GitHub" data-label-en="View node 158, VAEDecode, line 1412 on GitHub" data-label-ru="Открыть узел 158, VAEDecode, строка 1412 на GitHub">
+          <span class="code-node-id">158</span>
+          <code>VAEDecode</code>
+          <span class="code-line" aria-hidden="true">L1412 ↗</span>
+        </a>
+      </li></ol>
+    </div></div>
+        <div class="source-citations">
+          <a class="text-link" href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/qwen_image_edit_2511/workflow.json" data-no-campaign><span data-en="Source JSON" data-ru="Исходный JSON">Source JSON</span></a>
+          <a class="text-link" href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/notebooks/qwen_image_edit_2511/comfy_qwen_image_edit_2511.ipynb" data-no-campaign><span data-en="Colab notebook" data-ru="Блокнот Colab">Colab notebook</span></a>
+          <code>SHA-256 · f0c67f2eb46d…</code>
+        </div>
+      </div>
+    </details>
+<details name="source-trace" data-trace-entry="flux2_klein9b_gguf">
+      <summary><span>FLUX.2 Klein 9B</span>
+        <small><span data-en="39 nodes · 56 links" data-ru="39 узлов · 56 связей">39 nodes · 56 links</span></small>
+        <span class="expand-source" aria-hidden="true"></span>
+      </summary>
+      <div class="source-body">
+        <p><span data-en="Base and Distilled each have their own sampler and output. I adapted the UNet and Qwen3 loaders for GGUF in both branches." data-ru="У Base и Distilled отдельные семплеры и выходы. В обеих ветвях я адаптировал загрузчики UNet и Qwen3 под формат GGUF.">Base and Distilled each have their own sampler and output. I adapted the UNet and Qwen3 loaders for GGUF in both branches.</span></p>
+        <div class="code-columns"><div class="code-branch">
+      <h4><span data-en="Base · 9B" data-ru="Base · 9B">Base · 9B</span></h4>
+      <ol><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/flux2_klein9b_gguf/workflow.json#L1090" data-no-campaign aria-label="View node 70, UnetLoaderGGUF, line 1090 on GitHub" data-label-en="View node 70, UnetLoaderGGUF, line 1090 on GitHub" data-label-ru="Открыть узел 70, UnetLoaderGGUF, строка 1090 на GitHub">
+          <span class="code-node-id">70</span>
+          <code>UnetLoaderGGUF</code>
+          <span class="code-line" aria-hidden="true">L1090 ↗</span>
+        </a>
+      </li><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/flux2_klein9b_gguf/workflow.json#L587" data-no-campaign aria-label="View node 63, CFGGuider, line 587 on GitHub" data-label-en="View node 63, CFGGuider, line 587 on GitHub" data-label-ru="Открыть узел 63, CFGGuider, строка 587 на GitHub">
+          <span class="code-node-id">63</span>
+          <code>CFGGuider</code>
+          <span class="code-line" aria-hidden="true">L587 ↗</span>
+        </a>
+      </li><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/flux2_klein9b_gguf/workflow.json#L652" data-no-campaign aria-label="View node 64, SamplerCustomAdvanced, line 652 on GitHub" data-label-en="View node 64, SamplerCustomAdvanced, line 652 on GitHub" data-label-ru="Открыть узел 64, SamplerCustomAdvanced, строка 652 на GitHub">
+          <span class="code-node-id">64</span>
+          <code>SamplerCustomAdvanced</code>
+          <span class="code-line" aria-hidden="true">L652 ↗</span>
+        </a>
+      </li><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/flux2_klein9b_gguf/workflow.json#L733" data-no-campaign aria-label="View node 65, VAEDecode, line 733 on GitHub" data-label-en="View node 65, VAEDecode, line 733 on GitHub" data-label-ru="Открыть узел 65, VAEDecode, строка 733 на GitHub">
+          <span class="code-node-id">65</span>
+          <code>VAEDecode</code>
+          <span class="code-line" aria-hidden="true">L733 ↗</span>
+        </a>
+      </li></ol>
+    </div><div class="code-branch">
+      <h4><span data-en="Distilled · 9B" data-ru="Distilled · 9B">Distilled · 9B</span></h4>
+      <ol><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/flux2_klein9b_gguf/workflow.json#L2779" data-no-campaign aria-label="View node 127, UnetLoaderGGUF, line 2779 on GitHub" data-label-en="View node 127, UnetLoaderGGUF, line 2779 on GitHub" data-label-ru="Открыть узел 127, UnetLoaderGGUF, строка 2779 на GitHub">
+          <span class="code-node-id">127</span>
+          <code>UnetLoaderGGUF</code>
+          <span class="code-line" aria-hidden="true">L2779 ↗</span>
+        </a>
+      </li><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/flux2_klein9b_gguf/workflow.json#L2276" data-no-campaign aria-label="View node 119, CFGGuider, line 2276 on GitHub" data-label-en="View node 119, CFGGuider, line 2276 on GitHub" data-label-ru="Открыть узел 119, CFGGuider, строка 2276 на GitHub">
+          <span class="code-node-id">119</span>
+          <code>CFGGuider</code>
+          <span class="code-line" aria-hidden="true">L2276 ↗</span>
+        </a>
+      </li><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/flux2_klein9b_gguf/workflow.json#L2341" data-no-campaign aria-label="View node 120, SamplerCustomAdvanced, line 2341 on GitHub" data-label-en="View node 120, SamplerCustomAdvanced, line 2341 on GitHub" data-label-ru="Открыть узел 120, SamplerCustomAdvanced, строка 2341 на GitHub">
+          <span class="code-node-id">120</span>
+          <code>SamplerCustomAdvanced</code>
+          <span class="code-line" aria-hidden="true">L2341 ↗</span>
+        </a>
+      </li><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/flux2_klein9b_gguf/workflow.json#L2422" data-no-campaign aria-label="View node 121, VAEDecode, line 2422 on GitHub" data-label-en="View node 121, VAEDecode, line 2422 on GitHub" data-label-ru="Открыть узел 121, VAEDecode, строка 2422 на GitHub">
+          <span class="code-node-id">121</span>
+          <code>VAEDecode</code>
+          <span class="code-line" aria-hidden="true">L2422 ↗</span>
+        </a>
+      </li></ol>
+    </div></div>
+        <div class="source-citations">
+          <a class="text-link" href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/flux2_klein9b_gguf/workflow.json" data-no-campaign><span data-en="Source JSON" data-ru="Исходный JSON">Source JSON</span></a>
+          <a class="text-link" href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/notebooks/flux2_klein9b_gguf/comfy_flux2_klein9b_gguf.ipynb" data-no-campaign><span data-en="Colab notebook" data-ru="Блокнот Colab">Colab notebook</span></a>
+          <code>SHA-256 · 60f6c9a3f4c7…</code>
+        </div>
+      </div>
+    </details>
+<details name="source-trace" data-trace-entry="zimage_turbo_base">
+      <summary><span>Z-Image Turbo + Base</span>
+        <small><span data-en="45 nodes · 97 links" data-ru="45 узлов · 97 связей">45 nodes · 97 links</span></small>
+        <span class="expand-source" aria-hidden="true"></span>
+      </summary>
+      <div class="source-body">
+        <p><span data-en="I brought two templates onto one canvas. Each keeps its own two-stage sampling chain. The numbers below stop at the VAE decoder, before detail refinement." data-ru="Я объединил два шаблона на одном холсте. У каждого сохранилась своя пара последовательно связанных семплеров. Ниже показан путь до декодера VAE, перед уточнением деталей.">I brought two templates onto one canvas. Each keeps its own two-stage sampling chain. The numbers below stop at the VAE decoder, before detail refinement.</span></p>
+        <div class="code-columns"><div class="code-branch">
+      <h4><span data-en="Turbo · Two samplers" data-ru="Turbo · Два семплера">Turbo · Two samplers</span></h4>
+      <ol><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/zimage_turbo_base/workflow.json#L855" data-no-campaign aria-label="View node 28, UnetLoaderGGUF, line 855 on GitHub" data-label-en="View node 28, UnetLoaderGGUF, line 855 on GitHub" data-label-ru="Открыть узел 28, UnetLoaderGGUF, строка 855 на GitHub">
+          <span class="code-node-id">28</span>
+          <code>UnetLoaderGGUF</code>
+          <span class="code-line" aria-hidden="true">L855 ↗</span>
+        </a>
+      </li><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/zimage_turbo_base/workflow.json#L1030" data-no-campaign aria-label="View node 11, ModelSamplingAuraFlow, line 1030 on GitHub" data-label-en="View node 11, ModelSamplingAuraFlow, line 1030 on GitHub" data-label-ru="Открыть узел 11, ModelSamplingAuraFlow, строка 1030 на GitHub">
+          <span class="code-node-id">11</span>
+          <code>ModelSamplingAuraFlow</code>
+          <span class="code-line" aria-hidden="true">L1030 ↗</span>
+        </a>
+      </li><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/zimage_turbo_base/workflow.json#L1082" data-no-campaign aria-label="View node 3, KSampler, line 1082 on GitHub" data-label-en="View node 3, KSampler, line 1082 on GitHub" data-label-ru="Открыть узел 3, KSampler, строка 1082 на GitHub">
+          <span class="code-node-id">3</span>
+          <code>KSampler</code>
+          <span class="code-line" aria-hidden="true">L1082 ↗</span>
+        </a>
+      </li><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/zimage_turbo_base/workflow.json#L1173" data-no-campaign aria-label="View node 62, KSampler, line 1173 on GitHub" data-label-en="View node 62, KSampler, line 1173 on GitHub" data-label-ru="Открыть узел 62, KSampler, строка 1173 на GitHub">
+          <span class="code-node-id">62</span>
+          <code>KSampler</code>
+          <span class="code-line" aria-hidden="true">L1173 ↗</span>
+        </a>
+      </li><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/zimage_turbo_base/workflow.json#L802" data-no-campaign aria-label="View node 8, VAEDecode, line 802 on GitHub" data-label-en="View node 8, VAEDecode, line 802 on GitHub" data-label-ru="Открыть узел 8, VAEDecode, строка 802 на GitHub">
+          <span class="code-node-id">8</span>
+          <code>VAEDecode</code>
+          <span class="code-line" aria-hidden="true">L802 ↗</span>
+        </a>
+      </li></ol>
+    </div><div class="code-branch">
+      <h4><span data-en="Base · Two samplers" data-ru="Base · Два семплера">Base · Two samplers</span></h4>
+      <ol><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/zimage_turbo_base/workflow.json#L3073" data-no-campaign aria-label="View node 66, UnetLoaderGGUF, line 3073 on GitHub" data-label-en="View node 66, UnetLoaderGGUF, line 3073 on GitHub" data-label-ru="Открыть узел 66, UnetLoaderGGUF, строка 3073 на GitHub">
+          <span class="code-node-id">66</span>
+          <code>UnetLoaderGGUF</code>
+          <span class="code-line" aria-hidden="true">L3073 ↗</span>
+        </a>
+      </li><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/zimage_turbo_base/workflow.json#L3021" data-no-campaign aria-label="View node 70, ModelSamplingAuraFlow, line 3021 on GitHub" data-label-en="View node 70, ModelSamplingAuraFlow, line 3021 on GitHub" data-label-ru="Открыть узел 70, ModelSamplingAuraFlow, строка 3021 на GitHub">
+          <span class="code-node-id">70</span>
+          <code>ModelSamplingAuraFlow</code>
+          <span class="code-line" aria-hidden="true">L3021 ↗</span>
+        </a>
+      </li><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/zimage_turbo_base/workflow.json#L3188" data-no-campaign aria-label="View node 69, KSampler, line 3188 on GitHub" data-label-en="View node 69, KSampler, line 3188 on GitHub" data-label-ru="Открыть узел 69, KSampler, строка 3188 на GitHub">
+          <span class="code-node-id">69</span>
+          <code>KSampler</code>
+          <span class="code-line" aria-hidden="true">L3188 ↗</span>
+        </a>
+      </li><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/zimage_turbo_base/workflow.json#L3312" data-no-campaign aria-label="View node 96, KSampler, line 3312 on GitHub" data-label-en="View node 96, KSampler, line 3312 on GitHub" data-label-ru="Открыть узел 96, KSampler, строка 3312 на GitHub">
+          <span class="code-node-id">96</span>
+          <code>KSampler</code>
+          <span class="code-line" aria-hidden="true">L3312 ↗</span>
+        </a>
+      </li><li>
+        <a href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/zimage_turbo_base/workflow.json#L2968" data-no-campaign aria-label="View node 65, VAEDecode, line 2968 on GitHub" data-label-en="View node 65, VAEDecode, line 2968 on GitHub" data-label-ru="Открыть узел 65, VAEDecode, строка 2968 на GitHub">
+          <span class="code-node-id">65</span>
+          <code>VAEDecode</code>
+          <span class="code-line" aria-hidden="true">L2968 ↗</span>
+        </a>
+      </li></ol>
+    </div></div>
+        <div class="source-citations">
+          <a class="text-link" href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/workflows/zimage_turbo_base/workflow.json" data-no-campaign><span data-en="Source JSON" data-ru="Исходный JSON">Source JSON</span></a>
+          <a class="text-link" href="https://github.com/ekkonwork/free-comfyui-colab-pack/blob/9efd4c8ca7e3e845f6b74b2a2553f8f21ab4f756/notebooks/zimage_turbo_base/comfy_zimage_turbo_base.ipynb" data-no-campaign><span data-en="Colab notebook" data-ru="Блокнот Colab">Colab notebook</span></a>
+          <code>SHA-256 · 57b029295dbd…</code>
+        </div>
+      </div>
+    </details>
+  </section>
+  </section>
+  <section class="lab-ending wrap"><h2><span data-en="A workflow for your team" data-ru="Процесс для вашей команды">A workflow for your team</span></h2>
+    <div><p><span data-en="Send a sample input, the expected outputs and the deployment constraints. I can scope the graph, reference checks, API integration and documentation separately from image production." data-ru="Пришлите пример исходника, ожидаемые результаты и ограничения по запуску. Отдельно от производства изображений можно согласовать граф, контроль по референсу, API и документацию.">Send a sample input, the expected outputs and the deployment constraints. I can scope the graph, reference checks, API integration and documentation separately from image production.</span></p>
+      <div class="actions"><a class="button" href="contact.html#brief-workflow" data-contact-link data-cta-position="case"><span data-en="Discuss a workflow" data-ru="Обсудить ComfyUI">Discuss a workflow</span></a><a class="text-link" href="process.html" ><span data-en="How I work" data-ru="Как я работаю">How I work</span></a></div></div>
+  </section>
+  </main>
+  <footer class="footer"><div class="wrap">
+    <div class="foot-top"><a class="brand" href="index.html" aria-label="Mikhail">mikhail<svg class="mark" aria-hidden="true" viewBox="0 0 40 40"><g fill="currentColor"><path transform="rotate(0 20 20)" d="M18 1h4l-1 18 1 20h-4l1-20Z"/><path transform="rotate(30 20 20)" d="M18 1h4l-1 18 1 20h-4l1-20Z"/><path transform="rotate(60 20 20)" d="M18 1h4l-1 18 1 20h-4l1-20Z"/><path transform="rotate(90 20 20)" d="M18 1h4l-1 18 1 20h-4l1-20Z"/><path transform="rotate(120 20 20)" d="M18 1h4l-1 18 1 20h-4l1-20Z"/><path transform="rotate(150 20 20)" d="M18 1h4l-1 18 1 20h-4l1-20Z"/></g></svg></a><nav aria-label="Work" data-label-en="Work" data-label-ru="Работы"><a class="sector-link" href="jewelry.html" ><span data-en="Accessories &amp; beauty" data-ru="Аксессуары и красота">Accessories &amp; beauty</span></a><a class="sector-link" href="vton.html" ><span data-en="Fashion &amp; try-on" data-ru="Одежда и примерка">Fashion &amp; try-on</span></a><a class="sector-link" href="food.html" ><span data-en="Food &amp; drink" data-ru="Еда и напитки">Food &amp; drink</span></a><a class="sector-link" href="furniture.html" ><span data-en="Furniture &amp; lighting" data-ru="Мебель и свет">Furniture &amp; lighting</span></a></nav><nav aria-label="Explore" data-label-en="Explore" data-label-ru="Другие страницы"><a class="text-link" href="campaigns.html" ><span data-en="Projects" data-ru="Проекты">Projects</span></a><a class="text-link" href="motion.html" ><span data-en="Films" data-ru="Ролики">Films</span></a><a class="text-link" href="workflow.html" ><span data-en="ComfyUI" data-ru="ComfyUI">ComfyUI</span></a><a class="text-link" href="process.html" ><span data-en="Process" data-ru="Процесс">Process</span></a><a class="text-link" href="contact.html" data-contact-link data-cta-position="footer"><span data-en="Contact" data-ru="Контакты">Contact</span></a></nav></div>
+    <div data-consent-slot></div>
+    <div class="legal"><span>© Mikhail, 2026</span><a class="subtle" href="privacy.html" ><span data-en="Privacy" data-ru="Конфиденциальность">Privacy</span></a><button type="button" class="js-only" data-privacy-settings><span data-en="Privacy settings" data-ru="Настройки приватности">Privacy settings</span></button><a class="subtle" href="#top" ><span data-en="Back to top" data-ru="Наверх">Back to top</span></a></div>
+  </div></footer>
+  
+</body>
+</html>

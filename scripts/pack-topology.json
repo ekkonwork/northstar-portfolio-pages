@@ -1,0 +1,206 @@
+[
+  {
+    "slug": "qwen_image_edit_2511",
+    "sha256": "f0c67f2eb46d1d27e614e1384242c646aa99031f52782cf69d540b6c66471a17",
+    "nodes": 26,
+    "links": 40,
+    "legs": [
+      [
+        {
+          "id": 162,
+          "type": "CLIPLoaderGGUF",
+          "line": 1224,
+          "via": null
+        },
+        {
+          "id": 149,
+          "type": "TextEncodeQwenImageEditPlus",
+          "line": 766,
+          "via": 320
+        },
+        {
+          "id": 147,
+          "type": "FluxKontextMultiReferenceLatentMethod",
+          "line": 662,
+          "via": 318
+        },
+        {
+          "id": 169,
+          "type": "KSampler",
+          "line": 1320,
+          "via": 353
+        }
+      ],
+      [
+        {
+          "id": 161,
+          "type": "UnetLoaderGGUF",
+          "line": 1172,
+          "via": null
+        },
+        {
+          "id": 145,
+          "type": "ModelSamplingAuraFlow",
+          "line": 552,
+          "via": 317
+        },
+        {
+          "id": 152,
+          "type": "CFGNorm",
+          "line": 964,
+          "via": 326
+        },
+        {
+          "id": 153,
+          "type": "LoraLoaderModelOnly",
+          "line": 1013,
+          "via": 327
+        },
+        {
+          "id": 169,
+          "type": "KSampler",
+          "line": 1320,
+          "via": 388
+        },
+        {
+          "id": 158,
+          "type": "VAEDecode",
+          "line": 1412,
+          "via": 357
+        }
+      ]
+    ]
+  },
+  {
+    "slug": "flux2_klein9b_gguf",
+    "sha256": "60f6c9a3f4c756b1566c872d036ef354341a205dbca45d7093b4a7e026e97157",
+    "nodes": 39,
+    "links": 56,
+    "legs": [
+      [
+        {
+          "id": 70,
+          "type": "UnetLoaderGGUF",
+          "line": 1090,
+          "via": null
+        },
+        {
+          "id": 63,
+          "type": "CFGGuider",
+          "line": 587,
+          "via": 139
+        },
+        {
+          "id": 64,
+          "type": "SamplerCustomAdvanced",
+          "line": 652,
+          "via": 143
+        },
+        {
+          "id": 65,
+          "type": "VAEDecode",
+          "line": 733,
+          "via": 147
+        }
+      ],
+      [
+        {
+          "id": 127,
+          "type": "UnetLoaderGGUF",
+          "line": 2779,
+          "via": null
+        },
+        {
+          "id": 119,
+          "type": "CFGGuider",
+          "line": 2276,
+          "via": 181
+        },
+        {
+          "id": 120,
+          "type": "SamplerCustomAdvanced",
+          "line": 2341,
+          "via": 185
+        },
+        {
+          "id": 121,
+          "type": "VAEDecode",
+          "line": 2422,
+          "via": 189
+        }
+      ]
+    ]
+  },
+  {
+    "slug": "zimage_turbo_base",
+    "sha256": "57b029295dbdeef3eae554c35d21e2dba28af16e68402776d3fb531ab60388de",
+    "nodes": 45,
+    "links": 97,
+    "legs": [
+      [
+        {
+          "id": 28,
+          "type": "UnetLoaderGGUF",
+          "line": 855,
+          "via": null
+        },
+        {
+          "id": 11,
+          "type": "ModelSamplingAuraFlow",
+          "line": 1030,
+          "via": 26
+        },
+        {
+          "id": 3,
+          "type": "KSampler",
+          "line": 1082,
+          "via": 13
+        },
+        {
+          "id": 62,
+          "type": "KSampler",
+          "line": 1173,
+          "via": 81
+        },
+        {
+          "id": 8,
+          "type": "VAEDecode",
+          "line": 802,
+          "via": 82
+        }
+      ],
+      [
+        {
+          "id": 66,
+          "type": "UnetLoaderGGUF",
+          "line": 3073,
+          "via": null
+        },
+        {
+          "id": 70,
+          "type": "ModelSamplingAuraFlow",
+          "line": 3021,
+          "via": 109
+        },
+        {
+          "id": 69,
+          "type": "KSampler",
+          "line": 3188,
+          "via": 74
+        },
+        {
+          "id": 96,
+          "type": "KSampler",
+          "line": 3312,
+          "via": 142
+        },
+        {
+          "id": 65,
+          "type": "VAEDecode",
+          "line": 2968,
+          "via": 143
+        }
+      ]
+    ]
+  }
+]

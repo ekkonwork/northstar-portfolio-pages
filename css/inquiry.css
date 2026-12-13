@@ -1,0 +1,30 @@
+
+/* Optional draft, outside the real contact form. */
+.draft-kit{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 0 1.65rem;scroll-margin-top:1rem}
+.chosen:not([hidden])+.draft-kit{border-top:0;margin-top:-1.6rem}
+.draft-kit summary{display:flex;align-items:center;justify-content:space-between;font-size:1rem;letter-spacing:-.02em;gap:1rem;font-weight:600;min-height:3.65rem;padding-block:.75rem}
+.draft-kit summary::after{content:'+';font-size:1.55rem;font-weight:400;line-height:1}
+.draft-kit[open] summary::after{content:'−'}
+.draft-switch,.draft-use{display:flex;flex-flow:row wrap;align-items:center;gap:.45rem}
+.draft-switch{margin:.25rem 0 1.3rem}
+.draft-chip{font-size:.875rem;letter-spacing:-.018em;border:1px solid #939b96;border-radius:4rem;padding:.45rem .88rem;min-height:2.55rem;scroll-margin-block:6rem}
+.draft-chip[aria-pressed=true],.draft-chip:hover{color:#fff;background:var(--ink);border-color:var(--ink)}
+.draft-kit [data-preview-text]{border-left:2px solid #365348;white-space:pre-line;font-size:1rem;line-height:1.53;letter-spacing:-.02em;padding-left:1rem;max-width:39em;user-select:text}
+.draft-use{padding-block:1.25rem 1.6rem;gap:.85rem 1.15rem}
+.draft-use p{flex:1 1 12rem;max-width:24rem;font-size:.88rem;line-height:1.4;color:var(--muted)}
+.draft-use .button{font-size:.92rem;min-height:2.75rem;background:#204f43;color:#fff}
+.draft-use .button:not(:disabled):hover{background:#122d26}
+.draft-use .button:disabled{background:#d5d9d4;color:#36453e;cursor:not-allowed}
+
+/* On a phone the chosen example and the form precede the secondary payment note. */
+@media(max-width:860px){
+ .contact-grid{grid-template-columns:minmax(0,1fr);gap:0;align-items:start}
+ .contact-intro{display:contents}
+ .contact-intro .payment{order:10;margin-top:2.5rem;padding-top:1.55rem}
+ .contact-intro .copy-email-row{margin-bottom:1.25rem}
+ .contact-intro .lede{margin-top:1.35rem}
+ .contact-intro [data-copy-status]:empty{display:none}
+ .contact-form{margin-top:.8rem}
+ .draft-switch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .draft-chip{font-size:.92rem;min-height:2.8rem;padding:.38rem}
+}

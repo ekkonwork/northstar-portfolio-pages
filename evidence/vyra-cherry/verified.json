@@ -1,0 +1,54 @@
+{
+  "case": "vyra-cherry",
+  "comfyui": "0.48.0",
+  "torch": "2.15.0+cpu",
+  "graph_sha256": "658a1c422b6d619b30545c7ff9813ba59a77f49781341adafb2b2c7f9364fa4b",
+  "replays": 3,
+  "repeatable_rgb": true,
+  "has_cache_hits": false,
+  "width": 1280,
+  "height": 1600,
+  "pixels": 2048000,
+  "fully_protected": 1512846,
+  "protected_changed": 0,
+  "fully_replaced": 529546,
+  "replacement_errors": 0,
+  "feathered": 5608,
+  "pixels_different_to_base": 535154,
+  "peak_abs_error_8bit": 1.0,
+  "outputs": {
+    "master": {
+      "dimensions": [
+        1280,
+        1600
+      ],
+      "rgb_sha256": "c06e79001d0bf31ea9b80082b7b7c37724b6c0f54d72f5240a05f5b655f62502"
+    },
+    "preview": {
+      "dimensions": [
+        480,
+        600
+      ],
+      "rgb_sha256": "83419e76b76676af26ae7e9d6ad6188d7ae73ea0ea5a0a2933b96d1e68b2b383"
+    },
+    "review": {
+      "dimensions": [
+        1216,
+        500
+      ],
+      "rgb_sha256": "c5bdffe8ce28be4c24de0f746e12d6ffc15b482ac2e6ac08d1e75f4e21e5208d"
+    }
+  },
+  "node_count": 14,
+  "node_types": [
+    "ImageCompositeMasked",
+    "ImageScale",
+    "ImageStitch",
+    "LoadImage",
+    "LoadImageMask",
+    "MaskToImage",
+    "SaveImage"
+  ],
+  "comfyui_commit": "6e6edc6617abd25c22ee730eee65404aa7dd7236",
+  "purpose": "mask_composite_and_review"
+}

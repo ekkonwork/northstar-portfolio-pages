@@ -1,0 +1,54 @@
+{
+  "case": "vyra-sleeve",
+  "comfyui": "0.48.0",
+  "torch": "2.15.0+cpu",
+  "graph_sha256": "4e4dad5d3aa3900218a2a5fefc978bc99d4ae63193905bd45e172fe602b8c0cd",
+  "replays": 3,
+  "repeatable_rgb": true,
+  "has_cache_hits": false,
+  "width": 1280,
+  "height": 1600,
+  "pixels": 2048000,
+  "fully_protected": 1544986,
+  "protected_changed": 0,
+  "fully_replaced": 498022,
+  "replacement_errors": 0,
+  "feathered": 4992,
+  "pixels_different_to_base": 502565,
+  "peak_abs_error_8bit": 1.0,
+  "outputs": {
+    "master": {
+      "dimensions": [
+        1280,
+        1600
+      ],
+      "rgb_sha256": "129824c51494ff3aba3694c46111b517378665a6fcdef5a4be36a385e733a19e"
+    },
+    "preview": {
+      "dimensions": [
+        480,
+        600
+      ],
+      "rgb_sha256": "7dbd67d83df44c32478fdd0655ccdd6003eecea3aacf5bff67f35f409a194641"
+    },
+    "review": {
+      "dimensions": [
+        1216,
+        500
+      ],
+      "rgb_sha256": "081fdf9de3e70beb8a233b2b0f14c62608b1cf2c6e5fca63543e6d66b3a83d1f"
+    }
+  },
+  "node_count": 14,
+  "node_types": [
+    "ImageCompositeMasked",
+    "ImageScale",
+    "ImageStitch",
+    "LoadImage",
+    "LoadImageMask",
+    "MaskToImage",
+    "SaveImage"
+  ],
+  "comfyui_commit": "6e6edc6617abd25c22ee730eee65404aa7dd7236",
+  "purpose": "mask_composite_and_review"
+}
