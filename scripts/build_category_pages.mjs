@@ -95,11 +95,37 @@ function hourBeanSection() {
   </section>
   `;
 }
+function streetFoodSection() {
+  const film = 'media/street-food/four-cities.mp4', still = 'media/street-food/four-cities.webp';
+  for (const asset of [film,still]) {
+    if (!fs.existsSync(path.join(root,asset))) throw new Error('Missing video asset: ' + asset);
+  }
+  return `
+  <section class="project-group" id="street-food" aria-labelledby="street-food-title" tabindex="-1">
+    <div class="group-header">
+      <span aria-hidden="true">▶</span>
+      <h2 id="street-food-title" data-en="Street Food" data-ru="Стритфуд">Street Food</h2>
+      <small class="group-count">0:28</small>
+    </div>
+    <figure style="margin:0;max-width:960px">
+      <video controls playsinline preload="none" width="1280" height="720" style="display:block;width:100%;height:auto" poster="${still}" src="${film}" aria-labelledby="street-food-title" aria-describedby="street-food-caption street-food-note"></video>
+      <figcaption class="card-caption">
+        <span>
+          <strong id="street-food-caption" data-en="Saigon · Mexico City · Istanbul · Osaka" data-ru="Сайгон · Мехико · Стамбул · Осака">Saigon · Mexico City · Istanbul · Osaka</strong>
+          <small id="street-food-note" data-en="Four fictional food brands · Blender animation and original sound" data-ru="Четыре вымышленные марки · Анимация Blender и авторский звук">Four fictional food brands · Blender animation and original sound</small>
+        </span>
+        <a class="back-link" style="white-space:nowrap" href="${film}" aria-labelledby="street-food-title street-food-mp4"><span id="street-food-mp4">MP4 ↗</span></a>
+      </figcaption>
+    </figure>
+  </section>
+  `;
+}
 function filmLink(series) {
   if (!series) return '';
   const en = 'Video · ' + series.title + ' ↓', ru = 'Видео · ' + series.title + ' ↓';
   return ` <a class="back-link" style="margin-inline-start:1.5rem;text-decoration:underline;text-underline-offset:.25em" href="#${series.id}" ${attr(en,ru)}>${en}</a>` + (series === films['food-design'] ? `
-    <a class="back-link" style="margin-inline-start:1.5rem;text-decoration:underline;text-underline-offset:.25em" href="#hour-bean" data-en="Video · HOUR &amp; BEAN ↓" data-ru="Видео · HOUR &amp; BEAN ↓">Video · HOUR &amp; BEAN ↓</a>` : '');
+    <a class="back-link" style="margin-inline-start:1.5rem;text-decoration:underline;text-underline-offset:.25em" href="#hour-bean" data-en="Video · HOUR &amp; BEAN ↓" data-ru="Видео · HOUR &amp; BEAN ↓">Video · HOUR &amp; BEAN ↓</a>
+    <a class="back-link" style="margin-inline-start:1.5rem;text-decoration:underline;text-underline-offset:.25em" href="#street-food" data-en="Video · Street Food ↓" data-ru="Видео · Стритфуд ↓">Video · Street Food ↓</a>` : '');
 }
 function filmSection(series) {
   if (!series) return '';
@@ -118,7 +144,7 @@ function filmSection(series) {
   return `<section class="project-group" id="${id}" aria-labelledby="${id}-title" tabindex="-1">
     <div class="group-header"><span aria-hidden="true">▶</span><h2 id="${id}-title">${title}</h2><small class="group-count" ${attr('3D study · Silent','3D-этюд · Без звука')}>3D study · Silent</small></div>
     <div style="display:flex;flex-wrap:wrap;gap:26px;align-items:flex-start">${cards}</div>
-  </section>` + (series === films['food-design'] ? hourBeanSection() : '');
+  </section>` + (series === films['food-design'] ? hourBeanSection() + streetFoodSection() : '');
 }
 function categoryMarkup(section) {
   const groupsForSection = groups[section.id] || [];
